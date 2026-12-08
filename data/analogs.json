@@ -1,0 +1,918 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-21",
+  "analogs": [
+    {
+      "company": "Braintrust",
+      "does": "Evaluation and observability platform for AI applications.",
+      "how": "Captures agent traces, runs automated evals in CI and can block a merge when evals fail (company-reported), plus production monitoring.",
+      "unique": "Evals, traces and release gating in one workflow, aimed at teams shipping agents.",
+      "why_funded": "Press frames it as the observability layer for AI quality; Gartner (via MarkTechPost) expects LLM observability in half of GenAI deployments by 2028.",
+      "funding": "USD 80M Series B at USD 800M post-money, Feb 2026, led by Iconiq with a16z and Greylock.",
+      "val_b": 0.8,
+      "raised_m": 80,
+      "exit": false,
+      "as_of": "2026-02",
+      "urls": [
+        "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
+        "https://thereliabilitylayer.substack.com/p/the-reliability-layer-has-a-map-now"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "braintrust",
+      "claim_id": "CLM-0271",
+      "source_ids": [
+        "SRC-0281",
+        "SRC-0282"
+      ],
+      "base_points": 10
+    },
+    {
+      "company": "Arize AI",
+      "does": "AI observability and evaluation platform (founded 2020).",
+      "how": "Monitors models and LLM apps in production.",
+      "unique": "Long-running ML observability vendor that extended into LLM evaluation.",
+      "why_funded": "Enterprises moving ML and LLM apps into production need monitoring.",
+      "funding": "USD 131M raised in total; USD 70M Series C in Feb 2025 led by Adams Street.",
+      "val_b": null,
+      "raised_m": 131,
+      "exit": false,
+      "as_of": "2025-02",
+      "urls": [
+        "https://www.voiceflow.com/blog/what-is-arize-ai"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "arize",
+      "claim_id": "CLM-0272",
+      "source_ids": [
+        "SRC-0283"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Langfuse",
+      "does": "Open-source LLM engineering platform (tracing, prompts, evals).",
+      "how": "Self-hosted or cloud tracing for LLM apps.",
+      "unique": "Open source with a large self-host base.",
+      "why_funded": "Developer-led adoption; seed from Lightspeed, La Famiglia and Y Combinator.",
+      "funding": "USD 4M seed; later acquired by ClickHouse (ACQ-016 in this project, Jan 2026, price not disclosed).",
+      "val_b": null,
+      "raised_m": 4,
+      "exit": true,
+      "as_of": "2026-01",
+      "urls": [
+        "https://langfuse.com/blog/announcing-our-seed-round"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "langfuse",
+      "claim_id": "CLM-0273",
+      "source_ids": [
+        "SRC-0284"
+      ],
+      "base_points": 8
+    },
+    {
+      "company": "Rillet",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "raised_m": 200,
+      "exit": false,
+      "as_of": "2026-08",
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "rillet",
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Basis",
+      "does": "AI agent platform for accounting firms across accounting, tax and audit.",
+      "how": "Deploys agents that do the firm's close, tax and audit tasks end to end.",
+      "unique": "Sold to accounting firms (the labour pool) rather than to the finance teams they serve.",
+      "why_funded": "Accounting firms are adopting agents for routine work; the round was described as the first pure-play AI accounting unicorn.",
+      "funding": "USD 100M Series B at USD 1.15B, Feb 2026 (Accel and GV per Business Wire; one source names a16z, so the lead is reported inconsistently).",
+      "val_b": 1.15,
+      "raised_m": 100,
+      "exit": false,
+      "as_of": "2026-02",
+      "urls": [
+        "https://www.businesswire.com/news/home/20260224020999/en/Basis-Raises-$100M-at-a-$1.15B-Valuation-as-Accounting-Firms-Adopt-End-to-End-Agents-Across-Accounting-Tax-and-Audit",
+        "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "basis",
+      "claim_id": "CLM-0275",
+      "source_ids": [
+        "SRC-0287",
+        "SRC-0288"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Ramp",
+      "does": "Corporate cards and spend management with automated controls.",
+      "how": "Software layer over card spend that auto-categorises, enforces policy and closes books faster.",
+      "unique": "Finance automation sold on savings; expanded from cards into procurement and bill pay.",
+      "why_funded": "Large, recurring finance-ops spend with measurable savings.",
+      "funding": "USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'.",
+      "val_b": 44.0,
+      "raised_m": 750,
+      "exit": false,
+      "as_of": "2026-06",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/ramp-raises-series-f-44-120000632.html"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "ramp",
+      "claim_id": "CLM-0276",
+      "source_ids": [
+        "SRC-0289"
+      ],
+      "base_points": 20
+    },
+    {
+      "company": "Harvey",
+      "does": "AI platform for law firms and legal departments.",
+      "how": "Assistants and agents for drafting, research and review, sold enterprise-wide to firms.",
+      "unique": "Vertical AI with domain workflows; four raises in 14 months.",
+      "why_funded": "Legal work is high-value, text-heavy and billed by the hour, so time saved converts to money.",
+      "funding": "USD 550M at USD 15.6B, Sep 2026; USD 200M at USD 11B in Mar 2026.",
+      "val_b": 15.6,
+      "raised_m": 550,
+      "exit": false,
+      "as_of": "2026-09",
+      "urls": [
+        "https://allthingsai.org/ai-industry/companies/harvey",
+        "https://greyjournal.net/hustle/work-tech/vertical-ai-startups-rebuilding-industries-2026/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "harvey",
+      "claim_id": "CLM-0277",
+      "source_ids": [
+        "SRC-0290",
+        "SRC-0291"
+      ],
+      "base_points": 20
+    },
+    {
+      "company": "Sierra",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "raised_m": 950,
+      "exit": false,
+      "as_of": "2026-05",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "sierra",
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "base_points": 20
+    },
+    {
+      "company": "Decagon",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "raised_m": null,
+      "exit": false,
+      "as_of": "2026-01",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "decagon",
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Glean",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "raised_m": null,
+      "exit": false,
+      "as_of": "2026",
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "glean",
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Resolve AI",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "raised_m": 190,
+      "exit": false,
+      "as_of": "2026-04",
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "resolve",
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Traversal",
+      "does": "AI SRE that diagnoses and resolves production outages.",
+      "how": "Autonomous investigation of incidents.",
+      "unique": "Second AI-SRE unicorn within nine months of the first.",
+      "why_funded": "Same on-call cost thesis; co-led by Kleiner Perkins, Redpoint and Khosla.",
+      "funding": "USD 120M Series B at USD 1B, Nov 2026.",
+      "val_b": 1.0,
+      "raised_m": 120,
+      "exit": false,
+      "as_of": "2026-11",
+      "urls": [
+        "https://techstartups.com/2026/11/03/traversal-raises-120m-at-1b-valuation-to-build-ai-engineers-that-tackle-software-outages/",
+        "https://theaiinsider.tech/2026/11/12/traversal-hits-1b-valuation-with-120m-series-b-to-build-self-driving-production/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "traversal",
+      "claim_id": "CLM-0282",
+      "source_ids": [
+        "SRC-0297",
+        "SRC-0298"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Dash0 and Observe (observability)",
+      "does": "Observability platforms (Dash0 OpenTelemetry-native; Observe data-lake based).",
+      "how": "Telemetry storage and analysis at lower cost.",
+      "unique": "Cheaper, newer architectures than the incumbents.",
+      "why_funded": "Observability bills are large; Snowflake agreed to pay about USD 1B for Observe.",
+      "funding": "Dash0 USD 110M at USD 1B (Mar 2026); Snowflake agreed to pay about USD 1B for Observe (Jan 2026).",
+      "val_b": 1.0,
+      "raised_m": 110,
+      "exit": true,
+      "as_of": "2026-03",
+      "urls": [
+        "https://bronto.io/resources/articles/ai-sre-landscape-2026-66-tools-evaluated"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "dash0",
+      "claim_id": "CLM-0283",
+      "source_ids": [
+        "SRC-0299"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Cyera",
+      "does": "Data security: discovers and classifies sensitive data across cloud, SaaS and AI systems.",
+      "how": "Scans data stores and applies AI classification to show where sensitive data sits and who can reach it.",
+      "unique": "Data-centric security posture; also buying agent-identity vendor Oasis.",
+      "why_funded": "AI adoption made 'where is our sensitive data' urgent; priced at about 80x ARR per TechCrunch, a bubble risk.",
+      "funding": "USD 600M at USD 12B, Jun 2026; over USD 2B raised in total.",
+      "val_b": 12.0,
+      "raised_m": 600,
+      "exit": false,
+      "as_of": "2026-06",
+      "urls": [
+        "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+        "https://techcrunch.com/2026/06/02/cyera-eyes-12b-valuation-at-80x-arr-multiple-despite-operating-losses"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "cyera",
+      "claim_id": "CLM-0284",
+      "source_ids": [
+        "SRC-0300",
+        "SRC-0301"
+      ],
+      "base_points": 20
+    },
+    {
+      "company": "Torq",
+      "does": "Security operations automation using autonomous AI agents.",
+      "how": "Agents triage and respond to SOC alerts.",
+      "unique": "Hyper-automation for SOC workflows.",
+      "why_funded": "SOC analyst shortage and alert volume.",
+      "funding": "USD 140M Series D at USD 1.2B, Jan 2026.",
+      "val_b": 1.2,
+      "raised_m": 140,
+      "exit": false,
+      "as_of": "2026-01",
+      "urls": [
+        "https://www.calcalistech.com/ctechnews/article/bkaxxwwhzx"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "torq",
+      "claim_id": "CLM-0285",
+      "source_ids": [
+        "SRC-0302"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Oasis Security",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "raised_m": 195,
+      "exit": true,
+      "as_of": "2026-07",
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "oasis",
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Astrix Security",
+      "does": "Non-human identity security for API keys, service accounts and OAuth tokens.",
+      "how": "Maps and secures machine credentials.",
+      "unique": "Early NHI vendor.",
+      "why_funded": "Cisco announced intent to acquire it in May 2026.",
+      "funding": "Cisco acquisition about USD 400M (announced 4 May 2026).",
+      "val_b": 0.4,
+      "raised_m": null,
+      "exit": true,
+      "as_of": "2026-05",
+      "urls": [
+        "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/05/CSA_research_note_cisco_astrix_AI_agent_identity_market_consolidation_20260506-csa-styled.pdf",
+        "https://convergedigest.com/cisco-to-acquire-astrix-security-to-address-ai-agent-identity-risks/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "astrix",
+      "claim_id": "CLM-0287",
+      "source_ids": [
+        "SRC-0305",
+        "SRC-0306"
+      ],
+      "base_points": 10
+    },
+    {
+      "company": "Sarvam AI",
+      "does": "Indian foundation models and enterprise language AI.",
+      "how": "Models and voice stacks tuned for Indian languages.",
+      "unique": "India-focused models; HCLTech-led round.",
+      "why_funded": "Sovereign and Indic-language AI demand.",
+      "funding": "USD 234M at USD 1.5B, Jun 2026.",
+      "val_b": 1.5,
+      "raised_m": 234,
+      "exit": false,
+      "as_of": "2026-06",
+      "urls": [
+        "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "sarvam",
+      "claim_id": "CLM-0288",
+      "source_ids": [
+        "SRC-0307"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Emergent",
+      "does": "AI software-creation platform from India.",
+      "how": "Generates working software from prompts.",
+      "unique": "Indian AI app builder that reached unicorn status.",
+      "why_funded": "Demand for faster software creation.",
+      "funding": "USD 130M Series C at USD 1.5B (2026).",
+      "val_b": 1.5,
+      "raised_m": 130,
+      "exit": false,
+      "as_of": "2026",
+      "urls": [
+        "https://indianstartupnews.com/funding/ai-software-creation-startup-emergent-becomes-indias-newest-unicorn-after-raising-130-million-12167445"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "emergent",
+      "claim_id": "CLM-0289",
+      "source_ids": [
+        "SRC-0308"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Commure",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "raised_m": 70,
+      "exit": false,
+      "as_of": "2026-05",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "commure",
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Abridge",
+      "does": "Turns clinical conversations into structured medical records.",
+      "how": "Ambient capture of doctor-patient conversation, then structured notes.",
+      "unique": "Multi-billion-dollar business in clinical documentation.",
+      "why_funded": "Clinician documentation burden is a measurable pain.",
+      "funding": "USD 300M Series E at USD 5.3B (Jun 2025, a16z); USD 316M extension in Apr 2026.",
+      "val_b": 5.3,
+      "raised_m": 300,
+      "exit": false,
+      "as_of": "2026-04",
+      "urls": [
+        "https://sacra.com/c/abridge/",
+        "https://thenextweb.com/news/vertical-ai-agriculture-next-10-billion-winner-after-harvey"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "abridge",
+      "claim_id": "CLM-0291",
+      "source_ids": [
+        "SRC-0311",
+        "SRC-0312"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Vanta",
+      "does": "Compliance automation (SOC 2, ISO 27001 and 35+ frameworks).",
+      "how": "Integrates with 300+ systems, collects evidence continuously and maps controls.",
+      "unique": "Turned a compliance chore into a recurring subscription; added AI features and government/enterprise sales.",
+      "why_funded": "Compliance is a purchase trigger for every B2B software seller; USD 300M ARR (Sacra estimate, Apr 2026).",
+      "funding": "USD 150M Series D at USD 4.15B, Jul 2025.",
+      "val_b": 4.15,
+      "raised_m": 150,
+      "exit": false,
+      "as_of": "2025-07",
+      "urls": [
+        "https://www.cnbc.com/2026/05/19/vanta-cnbc-disruptor-50-ranking.html",
+        "https://sacra.com/c/vanta/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "vanta",
+      "claim_id": "CLM-0292",
+      "source_ids": [
+        "SRC-0313",
+        "SRC-0314"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Drata",
+      "does": "Compliance automation competitor to Vanta.",
+      "how": "Evidence collection and control mapping; bought trust-centre startup SafeBase.",
+      "unique": "Buy-and-bundle strategy.",
+      "why_funded": "Same trigger as Vanta.",
+      "funding": "Paid about USD 250M for SafeBase (Feb 2025).",
+      "val_b": 0.25,
+      "raised_m": null,
+      "exit": false,
+      "as_of": "2025-02",
+      "urls": [
+        "https://devtoollab.com/blog/best-soc2-compliance-automation-platforms"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "drata",
+      "claim_id": "CLM-0293",
+      "source_ids": [
+        "SRC-0315"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Flexport",
+      "does": "Freight forwarding and logistics platform.",
+      "how": "Software-led forwarder.",
+      "unique": "Digital-first forwarder; revenue fell after the 2022 rate normalisation.",
+      "why_funded": "Freight is a huge, paper-heavy market.",
+      "funding": "Last primary valuation about USD 8B (2022); valuation reported near USD 3.5B after 2023 revenue halved.",
+      "val_b": 8.0,
+      "raised_m": null,
+      "exit": false,
+      "as_of": "2022",
+      "urls": [
+        "https://www.forbes.com/sites/jodiecook/2026/10/08/how-ryan-petersen-finds-billion-dollar-ideas-everyone-else-ignores/",
+        "https://www.failory.com/startups/shipping-unicorns"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "flexport",
+      "claim_id": "CLM-0294",
+      "source_ids": [
+        "SRC-0316",
+        "SRC-0317"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "HappyRobot",
+      "does": "AI agents for freight operations (calls and workflow).",
+      "how": "Voice and workflow agents handle brokerage and carrier tasks.",
+      "unique": "Reached unicorn level 20 months after its first institutional round.",
+      "why_funded": "Freight brokers run on phone calls and email.",
+      "funding": "USD 150M Series C at USD 1.2B (2026).",
+      "val_b": 1.2,
+      "raised_m": 150,
+      "exit": false,
+      "as_of": "2026",
+      "urls": [
+        "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "happyrobot",
+      "claim_id": "CLM-0295",
+      "source_ids": [
+        "SRC-0318"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Augment (logistics)",
+      "does": "AI trained on logistics workflows.",
+      "how": "Assistant for logistics teams.",
+      "unique": "Launched in 2024 with large seed funding.",
+      "why_funded": "Logistics paperwork and communication volume.",
+      "funding": "USD 85M Series A, USD 110M total.",
+      "val_b": null,
+      "raised_m": 110,
+      "exit": false,
+      "as_of": "2025-09",
+      "urls": [
+        "https://techfundingnews.com/with-85m-funding-augment-develops-chatgpt-like-ai-trained-on-logistics-workflows/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "augment",
+      "claim_id": "CLM-0296",
+      "source_ids": [
+        "SRC-0319"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "ElevenLabs",
+      "does": "Voice AI: speech synthesis and conversational voice agents.",
+      "how": "Models plus an agent platform.",
+      "unique": "Quality voice models with a large developer base; over USD 500M ARR in early 2026.",
+      "why_funded": "Voice is the interface for support, sales and media.",
+      "funding": "USD 500M at USD 11B, Feb 2026; USD 300M tender at USD 22B, Sep 2026.",
+      "val_b": 11.0,
+      "raised_m": 500,
+      "exit": false,
+      "as_of": "2026-02",
+      "urls": [
+        "https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation",
+        "https://www.unite.ai/elevenlabs-closes-300m-employee-tender-offer-at-22b-valuation/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "elevenlabs",
+      "claim_id": "CLM-0297",
+      "source_ids": [
+        "SRC-0320",
+        "SRC-0321"
+      ],
+      "base_points": 20
+    },
+    {
+      "company": "Vapi",
+      "does": "Voice-agent developer platform.",
+      "how": "Infrastructure for building phone agents; chosen by Amazon Ring over 40 rivals.",
+      "unique": "Developer-first voice agent stack.",
+      "why_funded": "Enterprise voice-agent rollouts.",
+      "funding": "USD 50M Series B at about USD 500M, May 2026, led by Peak XV.",
+      "val_b": 0.5,
+      "raised_m": 50,
+      "exit": false,
+      "as_of": "2026-05",
+      "urls": [
+        "https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "vapi",
+      "claim_id": "CLM-0298",
+      "source_ids": [
+        "SRC-0322"
+      ],
+      "base_points": 10
+    },
+    {
+      "company": "Reducto",
+      "does": "AI document parsing and extraction.",
+      "how": "Turns messy documents into structured data for AI systems.",
+      "unique": "Accuracy-focused parsing used by AI startups and enterprises.",
+      "why_funded": "Every AI workflow starts with a document.",
+      "funding": "USD 75M Series B (a16z), USD 108M total, Oct 2025.",
+      "val_b": null,
+      "raised_m": 108,
+      "exit": false,
+      "as_of": "2025-10",
+      "urls": [
+        "https://reducto.ai/blog/reducto-series-b-funding"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "reducto",
+      "claim_id": "CLM-0299",
+      "source_ids": [
+        "SRC-0323"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Federato",
+      "does": "AI-native underwriting platform for insurers.",
+      "how": "Risk-selection workflow across the policy lifecycle.",
+      "unique": "Used by large insurers and MGAs.",
+      "why_funded": "Underwriters spend time on submission handling.",
+      "funding": "USD 40M Series C, USD 80M total.",
+      "val_b": null,
+      "raised_m": 80,
+      "exit": false,
+      "as_of": "2025-12",
+      "urls": [
+        "https://www.federato.ai/articles/federato-raises-80-million-to-date-with-series-c-accelerating-ai-era-for-insurance"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "federato",
+      "claim_id": "CLM-0300",
+      "source_ids": [
+        "SRC-0324"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Zip",
+      "does": "Procurement orchestration platform.",
+      "how": "Intake-to-pay workflow with approvals, vendor and contract steps.",
+      "unique": "Single intake front door for purchase requests; launched AI contract orchestration.",
+      "why_funded": "Procurement teams lack one place to start a purchase.",
+      "funding": "USD 371M raised; USD 190M Series D at USD 2.2B (Oct 2024).",
+      "val_b": 2.2,
+      "raised_m": 371,
+      "exit": false,
+      "as_of": "2024-10",
+      "urls": [
+        "https://ziphq.com/about",
+        "https://raindrop.com/zip-alternatives/"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "zip",
+      "claim_id": "CLM-0301",
+      "source_ids": [
+        "SRC-0325",
+        "SRC-0326"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Omnea",
+      "does": "AI-native procurement intake and orchestration.",
+      "how": "Intake plus supplier risk inside each request.",
+      "unique": "London-based challenger to Zip.",
+      "why_funded": "Same intake thesis.",
+      "funding": "USD 50M Series B (Sep 2025) after USD 20M Series A.",
+      "val_b": null,
+      "raised_m": 70,
+      "exit": false,
+      "as_of": "2025-09",
+      "urls": [
+        "https://www.omnea.co/resource/series-b-announcement"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "omnea",
+      "claim_id": "CLM-0302",
+      "source_ids": [
+        "SRC-0327"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Levelpath",
+      "does": "AI-native procurement for enterprises.",
+      "how": "Sourcing and spend platform.",
+      "unique": "Sourcing-first.",
+      "why_funded": "Enterprise procurement modernisation.",
+      "funding": "USD 55M Series B led by Battery; over USD 100M total.",
+      "val_b": null,
+      "raised_m": 100,
+      "exit": false,
+      "as_of": "2025-06",
+      "urls": [
+        "https://www.levelpath.com/blog/levelpath-raises-additional-55m-to-bring-ai-native-procurement-to-the-enterprise"
+      ],
+      "ev": "company_reported",
+      "conf": "medium",
+      "key": "levelpath",
+      "claim_id": "CLM-0303",
+      "source_ids": [
+        "SRC-0328"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Scribe",
+      "does": "Captures how work is done and writes step-by-step guides; Scribe Optimize maps workflows to find where AI will pay off.",
+      "how": "Browser capture of a process becomes an annotated SOP automatically.",
+      "unique": "6 million users, 94% of the Fortune 500 per company; crossed USD 100M ARR in Apr 2026 (Forbes).",
+      "why_funded": "Workflow data shows where automation returns money.",
+      "funding": "USD 75M Series C at USD 1.3B, Nov 2025; USD 130M raised in total.",
+      "val_b": 1.3,
+      "raised_m": 130,
+      "exit": false,
+      "as_of": "2025-11",
+      "urls": [
+        "https://techcrunch.com/2025/11/10/scribe-hits-1-3b-valuation-as-it-moves-to-show-where-ai-will-actually-pay-off",
+        "https://www.forbes.com/sites/rashishrivastava/2026/05/10/this-ai-startups-software-watches-employees-as-they-work-to-reduce-inefficiencies/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "medium",
+      "key": "scribe",
+      "claim_id": "CLM-0304",
+      "source_ids": [
+        "SRC-0329",
+        "SRC-0330"
+      ],
+      "base_points": 14
+    },
+    {
+      "company": "Trunk Tools",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "raised_m": 70,
+      "exit": false,
+      "as_of": "2026",
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "trunk",
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "OneTrust",
+      "does": "Privacy, consent, GRC and AI governance suite (14,000 customers per a competitor).",
+      "how": "Modules for consent, assessments, data mapping and third-party risk.",
+      "unique": "Broad suite incumbent; CEO changed Feb 2026.",
+      "why_funded": "Privacy law created a compliance purchase.",
+      "funding": "Last priced USD 4.5B (Jul 2023, USD 150M); over USD 1.1B raised.",
+      "val_b": 4.5,
+      "raised_m": 1100,
+      "exit": false,
+      "as_of": "2023-07",
+      "urls": [
+        "https://www.ciopages.com/compare/onetrust-vs-transcend",
+        "https://tooldirectory.ai/tools/one-trust"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "onetrust",
+      "claim_id": "CLM-0306",
+      "source_ids": [
+        "SRC-0333",
+        "SRC-0334"
+      ],
+      "base_points": 17
+    },
+    {
+      "company": "Transcend",
+      "does": "Engineering-first privacy infrastructure (requests, consent) via APIs.",
+      "how": "Automates data subject requests across a customer's systems.",
+      "unique": "Narrower and developer-led versus OneTrust.",
+      "why_funded": "Privacy teams want automation, not forms.",
+      "funding": "USD 40M Series B; about USD 90M raised.",
+      "val_b": null,
+      "raised_m": 90,
+      "exit": false,
+      "as_of": "2022",
+      "urls": [
+        "https://transcend.io/blog/transcend-series-b"
+      ],
+      "ev": "company_reported",
+      "conf": "low",
+      "key": "transcend",
+      "claim_id": "CLM-0307",
+      "source_ids": [
+        "SRC-0335"
+      ],
+      "base_points": 6
+    },
+    {
+      "company": "Khatabook",
+      "does": "Ledger and credit-tracking app for Indian small businesses.",
+      "how": "Mobile bookkeeping and payment reminders.",
+      "unique": "Large user base but small revenue per user.",
+      "why_funded": "Digitising kirana and SMB credit books.",
+      "funding": "USD 186.5M raised in total; last round Aug 2021.",
+      "val_b": null,
+      "raised_m": 186,
+      "exit": false,
+      "as_of": "2021-08",
+      "urls": [
+        "https://inc42.com/company/khatabook/"
+      ],
+      "ev": "third_party_reported",
+      "conf": "low",
+      "key": "khatabook",
+      "claim_id": "CLM-0308",
+      "source_ids": [
+        "SRC-0336"
+      ],
+      "base_points": 6
+    }
+  ]
+}

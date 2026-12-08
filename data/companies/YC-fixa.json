@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-fixa",
+  "name": "fixa",
+  "domain": "fixa.dev",
+  "former_names": [
+    "pixa",
+    "Apex",
+    "pixa",
+    "fixa",
+    "verso",
+    "Verso",
+    "Clarus"
+  ],
+  "one_liner": "Fix your voice agents faster",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Fall 2024",
+  "status": "Active",
+  "industry": "B2B",
+  "sector": "B2B -> Engineering, Product and Design",
+  "tags": [
+    "Finance"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "locations": "New York City, NY, USA",
+  "team_size": {
+    "value": 2,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/fixa",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": null
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "SMB front office / ops",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "voice_agents",
+    "dev_tools"
+  ],
+  "cluster_primary_inferred": "voice_agents",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "voice_agents",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "Fix your voice agents faster",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

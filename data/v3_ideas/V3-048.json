@@ -1,0 +1,472 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-048",
+  "title": "FirmIntake",
+  "name": "Law firm intake and conflicts agent",
+  "upgrades": null,
+  "buyer": "Small and mid-size law firms",
+  "agent_does": "answers enquiries, qualifies matters, runs conflict checks and opens the matter",
+  "human_gate": "an attorney approves engagement",
+  "revolution": "Firms answer every lead in seconds.",
+  "biggest_risk": "Small firms pay little",
+  "price_usd_month": 300,
+  "themes": [
+    "legal"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "law firm",
+    "intake",
+    "client",
+    "legal"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "smb",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Clio and practice tools",
+    "regulation": "bar rules on solicitation"
+  },
+  "market": {
+    "key": "legal_tech",
+    "name": "legal technology",
+    "median": 32.875,
+    "min": 29.81,
+    "max": 34.15,
+    "n": 4,
+    "spread_x": 1.1,
+    "cagr_median": 10.6,
+    "conservative": false,
+    "size_used": 32.875,
+    "cagr_used": 10.6,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 33.97,
+        "cagr_pct": 9.9,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/legal-technology-market-109527"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 34.15,
+        "cagr_pct": 13.22,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/de/industry-reports/global-legal-tech-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 31.78,
+        "cagr_pct": 11.3,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/legal-technology-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 29.81,
+        "cagr_pct": 9.42,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/legal-technology-market"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "232011"
+  ],
+  "analogs": [
+    {
+      "key": "clio",
+      "company": "Clio",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 500M Series G (round size) at USD 5B valuation, Nov 2025, led by NEA with TCV, Goldman Sachs AM, Sixth Street Growth and JMI; plus USD 350M debt facility; closed alongside USD 1B vLex acquisition",
+      "val_b": 5.0,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "Cloud legal practice management and legal AI software for solo firms through large law and in-house teams.",
+      "how": "Combines practice management (Clio Manage, Grow) with vLex's 1B+ document legal database and AI research and drafting tools.",
+      "unique": "One platform spanning the business and practice of law after the USD 1B vLex deal; passed USD 500M ARR.",
+      "why_funded": "Round closed with the vLex acquisition to build a unified platform for the business and practice of law; ARR later passed USD 500M.",
+      "urls": [
+        "https://www.clio.com/about/press/clio-completes-landmark-1b-vlex-acquisition-series-g-5b-valuation/",
+        "https://www.lawnext.com/2025/11/clio-completes-historic-1-billion-vlex-acquisition-announces-500-million-series-g-at-5-billion-valuation-plus-exclusive-interview-with-ceo-and-cfo.html",
+        "https://www.clio.com/blog/clio-500-million-arr/"
+      ],
+      "claim_id": "CLM-0403",
+      "source_ids": [
+        "SRC-0642",
+        "SRC-0643",
+        "SRC-0644"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_23",
+    "b1_24",
+    "b1_25",
+    "b1_26",
+    "b1_27"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 15,
+    "yc_early": 0,
+    "yc_late": 15,
+    "antler": 2,
+    "recent": 17,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 1.36,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "law firm",
+      "intake",
+      "client",
+      "legal"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Erinys",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "We help lawyers start and scale AI-native law firms.",
+        "source": "YC"
+      },
+      {
+        "name": "General Legal",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Elite AI law firm for high growth companies",
+        "source": "YC"
+      },
+      {
+        "name": "LegalOS",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "The AI-Native Immigration Law Firm",
+        "source": "YC"
+      },
+      {
+        "name": "Moritz",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Global AI-native law firm handling legal work with same-day turnaround",
+        "source": "YC"
+      },
+      {
+        "name": "Osmaura",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI-native client acquisition & care for corporate law firms",
+        "source": "YC"
+      },
+      {
+        "name": "Perceptron ML",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "We make law firms AI-native.",
+        "source": "YC"
+      },
+      {
+        "name": "Praxis",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI agents that run law firm operations.",
+        "source": "YC"
+      },
+      {
+        "name": "Vector Legal",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "A premier AI-native law firm & legal operating system for Startups.",
+        "source": "YC"
+      },
+      {
+        "name": "Wingman Law",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI-native personal injury law firm",
+        "source": "YC"
+      },
+      {
+        "name": "Blueshoe",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "The AI-Native Consumer + Plaintiff Law Firm",
+        "source": "YC"
+      },
+      {
+        "name": "Caseflood.ai",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "How elite law firms do intake",
+        "source": "YC"
+      },
+      {
+        "name": "Kalinda",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Deep research for class action law firms",
+        "source": "YC"
+      },
+      {
+        "name": "Mimos",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "The growth OS for plaintiff-side law firms",
+        "source": "YC"
+      },
+      {
+        "name": "OpenIntake",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "The AI Front Door For Law Firms",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "legal technology: USD 32.875B used (median of 4); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "15 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "15 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Clio (direct): USD 500M Series G (round size) at USD 5B valuation, Nov 2025, led by NEA with TCV, Goldman Sachs AM, Sixth Street Growth and JMI; plus USD 350M debt facility; closed alongside USD 1B vLex acquisition"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "17 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 78,
+      "abstained": false,
+      "evidence": "gtm = smb"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "crowded_15_plus_recent -8; point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.7,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.3,
+    "judgments_one_notch_worse": 79.0
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "category prior LEG with crowding penalty 2 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0333",
+    "CLM-0403",
+    "CLM-0457",
+    "CLM-0458",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0461",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0403",
+    "SRC-0404",
+    "SRC-0405",
+    "SRC-0406",
+    "SRC-0642",
+    "SRC-0643",
+    "SRC-0644",
+    "SRC-0771",
+    "SRC-0772",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0775",
+    "SRC-0783",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 113
+}

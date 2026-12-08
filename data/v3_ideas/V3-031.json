@@ -1,0 +1,427 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-031",
+  "title": "AA Underwriter",
+  "name": "Account Aggregator based SME lending agent (India)",
+  "upgrades": null,
+  "buyer": "NBFCs and banks lending to Indian SMEs",
+  "agent_does": "pulls consented bank and GST data through the Account Aggregator network, analyses cash flow and drafts the credit decision",
+  "human_gate": "the credit officer decides",
+  "revolution": "Consented data plus agents turn informal SMEs into underwritable borrowers.",
+  "biggest_risk": "No verified analog",
+  "price_usd_month": 3000,
+  "themes": [
+    "banking_payments",
+    "india"
+  ],
+  "task_type": "financial_analysis",
+  "keywords": [
+    "lending",
+    "account aggregator",
+    "credit",
+    "india"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Indian loan platforms",
+    "regulation": "RBI Account Aggregator framework creates consented data access"
+  },
+  "market": {
+    "key": "loan",
+    "name": "Loan origination software",
+    "median": 6.6,
+    "min": 6.5,
+    "max": 6.8,
+    "n": 3,
+    "spread_x": 1.0,
+    "cagr_median": 13.9,
+    "conservative": false,
+    "size_used": 6.6,
+    "cagr_used": 13.9,
+    "estimates": [
+      {
+        "publisher": "Next Move Strategy Consulting",
+        "size_usd_b": 6.8,
+        "cagr_pct": 13.9,
+        "url": "https://www.nextmsc.com/report/loan-origination-software-market-ic5362",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 6.6,
+        "cagr_pct": 10.5,
+        "url": "https://straitsresearch.com/es/report/loan-origination-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Research Nester",
+        "size_usd_b": 6.5,
+        "cagr_pct": 15.0,
+        "url": "https://www.researchnester.com/reports/loan-origination-software-market/8072",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_bfsi"
+  ],
+  "labor": [],
+  "occupations": [],
+  "analogs": [],
+  "predictions_support": [
+    "b1_40",
+    "b2_20",
+    "b2_22",
+    "b2_23"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "b2_21",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_17"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 53,
+    "yc_early": 43,
+    "yc_late": 10,
+    "antler": 5,
+    "recent": 15,
+    "rate_multiple": 0.17,
+    "early_per_batch": 5.38,
+    "late_per_batch": 0.91,
+    "active_share": 0.81,
+    "yc_acquired": 6,
+    "keywords_used": [
+      "lending",
+      "account aggregator",
+      "credit",
+      "india"
+    ],
+    "ai_share": 0.3,
+    "peers": [
+      {
+        "name": "Avout",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Avout - new finance company for the American frontier",
+        "source": "YC"
+      },
+      {
+        "name": "Copperlane",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Agentic Mortgage Origination",
+        "source": "YC"
+      },
+      {
+        "name": "Forward",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI-native brokerage for private credit.",
+        "source": "YC"
+      },
+      {
+        "name": "Masterpiece",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Working capital for data companies training frontier AI",
+        "source": "YC"
+      },
+      {
+        "name": "Proximitty",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI operating system for commercial loans",
+        "source": "YC"
+      },
+      {
+        "name": "Zolvo",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "AI for Commercial Lending",
+        "source": "YC"
+      },
+      {
+        "name": "Blink Money",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Smart credit for India's aspiring rich",
+        "source": "Antler"
+      },
+      {
+        "name": "Chestnut",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "The first AI mortgage lender",
+        "source": "YC"
+      },
+      {
+        "name": "Veritus",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI agents for the consumer lending industry",
+        "source": "YC"
+      },
+      {
+        "name": "Datung",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Empowering MSMEs with alternative credit assessments and community-backed lending",
+        "source": "Antler"
+      },
+      {
+        "name": "Finosu",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "AI Native Consumer Loan Servicer",
+        "source": "YC"
+      },
+      {
+        "name": "Yenmo",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Loans against mutual funds and shares from 9.89% p.a",
+        "source": "YC"
+      },
+      {
+        "name": "Cardinal Gray",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Streamlined DMV lien filing for auto lenders",
+        "source": "YC"
+      },
+      {
+        "name": "ClickPe",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Finance on a Click",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Loan origination software: USD 6.6B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 13.9% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task financial_analysis: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "53 YC + 5 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.17x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "15 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "crowded_15_plus_recent -8; no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.8,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.5,
+    "judgments_one_notch_worse": 79.8
+  },
+  "founder_fit": {
+    "score": 54.0,
+    "basis": "category prior FIN with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0267",
+    "CLM-0472",
+    "CLM-0492",
+    "CLM-0494",
+    "CLM-0495",
+    "CLM-0470",
+    "CLM-0493",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0524"
+  ],
+  "source_ids": [
+    "SRC-0269",
+    "SRC-0270",
+    "SRC-0271",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0803",
+    "SRC-0804",
+    "SRC-0805",
+    "SRC-0824"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 96
+}

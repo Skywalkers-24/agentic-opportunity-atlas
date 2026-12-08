@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-016",
+  "name": "Agent tool-permission audit for small AI teams (MCP)",
+  "proposition": "For small teams connecting agents to production tools via MCP, this tool inventories tools and scopes, flags over-permissioned credentials, and records actions, replacing ad-hoc configs.",
+  "cluster": "PRB-13",
+  "status": "hypothesis",
+  "decision": "watch",
+  "buyer": "AI teams at startups",
+  "price_hypothesis": "$49 to 199/month",
+  "recurring_founder_hours_week": 3,
+  "operating_cost_month_inr": 3000,
+  "biggest_risk": "Hyperscalers and gateways bundle it",
+  "dimension_scores": {
+    "pain_urgency": 5,
+    "budget_payment": 4,
+    "solo_feasibility": 6,
+    "distribution": 5,
+    "unit_economics": 7,
+    "differentiation": 0,
+    "technical_feasibility": 7,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 49.0,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      49.0,
+      49.0
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "fail"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": "workflow_advantage",
+  "claim_ids": [
+    "CLM-0038",
+    "CLM-0086"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0045",
+    "SRC-0046",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For small teams connecting agents to production tools via MCP, this tool inventories tools and scopes, flags over-permissioned credentials, and records actions, replacing ad-hoc configs.",
+      "buyer": "AI teams at startups",
+      "daily_user": "AI engineer",
+      "budget_owner": "CTO",
+      "sector_cluster": "PRB-13",
+      "geography": "Global",
+      "buying_trigger": "Connecting agents to prod"
+    },
+    "02_problem_evidence": [
+      "CLM-0038 [third_party_reported/medium] MCP gateways: 10+ gateways incl. Composio ($18/seat), TrueFoundry ($25/user), AWS AgentCore ($0.005/1k calls), OSS",
+      "CLM-0086 [observed/medium] Agent tool-permission audit for small AI teams (MCP): 5 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Vespper (YC Fall 2024); Golf (YC Spring 2025); Codag (YC Summer 2026); 0.security (YC Fall 2026); Pomerado (YC Fall 2026)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Connecting agents to prod. Dependencies that could invalidate: Hyperscalers and gateways bundle it",
+    "04_wedge": {
+      "initial_wedge": "Config scanner + gateway log analyzer",
+      "first_sellable_outcome": "Config scanner + gateway log analyzer",
+      "mvp_exclusions": "No gateway runtime",
+      "prototype_scope": "~120 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Composio",
+          "note": "gateway $18/seat"
+        },
+        {
+          "name": "TrueFoundry",
+          "note": "$25/user"
+        },
+        {
+          "name": "AWS AgentCore Gateway",
+          "note": "$0.005/1k calls"
+        },
+        {
+          "name": "Bifrost (OSS)",
+          "note": "open-source gateway"
+        },
+        {
+          "name": "Vespper",
+          "note": "look-alike in YC Fall 2024: The best DOCX MCP for agents to edit microsoft word documents"
+        },
+        {
+          "name": "Golf",
+          "note": "look-alike in YC Spring 2025: Agentic AI Security and Governance"
+        },
+        {
+          "name": "Codag",
+          "note": "look-alike in YC Summer 2026: The AI gateway for cheaper, faster, permissioned agents."
+        },
+        {
+          "name": "0.security",
+          "note": "look-alike in YC Fall 2026: Sovereign AI security agents for enterprise"
+        },
+        {
+          "name": "Pomerado",
+          "note": "look-alike in YC Fall 2026: Turn any website into an MCP for your agents, in minutes"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 0/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Deterministic analysis; LLM to classify tool risk.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Not applicable to deterministic core",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 120,
+      "recurring_founder_hours_week": 3,
+      "operating_cost_month_inr": 3000,
+      "weeks_at_12h": 10.0,
+      "weeks_at_5h": 24.0,
+      "weeks_at_20h": 6.0
+    },
+    "08_economics": {
+      "price_hypothesis": "$49 to 199/month",
+      "price_usd_month_planning": 99,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Infra + model cost per tenant estimated <10% of price at MVP scale (assumption; no measured usage)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "80%",
+        "pessimistic": "65%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 11,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 110,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "19 to 28 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $99/month that is ~84175 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Gateways, security vendors (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Hyperscalers and gateways bundle it",
+      "falsification_experiment_2_4_weeks": "Pass only if 5 teams lack any gateway and 2 pay"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Pass only if 5 teams lack any gateway and 2 pay",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 5,
+        "budget_payment": 4,
+        "solo_feasibility": 6,
+        "distribution": 5,
+        "unit_economics": 7,
+        "differentiation": 0,
+        "technical_feasibility": 7,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-016",
+        "name": "Agent tool-permission audit for small AI teams (MCP)",
+        "score": 49.0,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          49.0,
+          49.0
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [
+          "workflow_advantage"
+        ],
+        "gates_unknown": [],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 5,
+        "rank": 108
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "fail"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 1,
+      "new": 0,
+      "claim_ref": "k_crowd_IDEA-016",
+      "rationale": "5 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:20Z"
+    }
+  ],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Vespper",
+      "cohort": "YC Fall 2024",
+      "status": "Active",
+      "one_liner": "The best DOCX MCP for agents to edit microsoft word documents"
+    },
+    {
+      "name": "Golf",
+      "cohort": "YC Spring 2025",
+      "status": "Active",
+      "one_liner": "Agentic AI Security and Governance"
+    },
+    {
+      "name": "Codag",
+      "cohort": "YC Summer 2026",
+      "status": "Active",
+      "one_liner": "The AI gateway for cheaper, faster, permissioned agents."
+    },
+    {
+      "name": "0.security",
+      "cohort": "YC Fall 2026",
+      "status": "Active",
+      "one_liner": "Sovereign AI security agents for enterprise"
+    },
+    {
+      "name": "Pomerado",
+      "cohort": "YC Fall 2026",
+      "status": "Active",
+      "one_liner": "Turn any website into an MCP for your agents, in minutes"
+    }
+  ],
+  "lookalike_count": 5,
+  "keywords": [
+    "mcp",
+    "agent",
+    "permission",
+    "ai security"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": false,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-09",
+  "name": "Public tender discovery and bid qualification (India)",
+  "who_experiences": "MSME bid managers",
+  "budget_owner": "MSME owner",
+  "buying_trigger": "New tender matching category; deadline",
+  "current_workflow": "Alert subscriptions, manual PDF reading, consultants",
+  "why_unsolved": "AI summaries already offered, including free bots.",
+  "model_progress_persistence": "Commoditizes as models improve.",
+  "claim_ids": [
+    "CLM-0046"
+  ],
+  "source_ids": [
+    "SRC-0061",
+    "SRC-0062",
+    "SRC-0063"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

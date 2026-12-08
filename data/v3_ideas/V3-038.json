@@ -1,0 +1,371 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-038",
+  "title": "VarianceAI",
+  "name": "FP&A variance and forecast agent",
+  "upgrades": null,
+  "buyer": "FP&A teams",
+  "agent_does": "explains budget variances from ledger and operational data, updates forecasts and drafts the monthly commentary",
+  "human_gate": "the FP&A lead approves",
+  "revolution": "Monthly commentary writes itself; analysts spend time on decisions.",
+  "biggest_risk": "Time savings only",
+  "price_usd_month": 1500,
+  "themes": [
+    "finance_accounting"
+  ],
+  "task_type": "financial_analysis",
+  "keywords": [
+    "fp&a",
+    "forecast",
+    "variance",
+    "budget"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "time",
+    "volume": "monthly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "planning platforms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "acct",
+    "name": "Accounting software",
+    "median": 21.18,
+    "min": 7.4,
+    "max": 28.6,
+    "n": 4,
+    "spread_x": 3.9,
+    "cagr_median": 8.93,
+    "conservative": false,
+    "size_used": 21.18,
+    "cagr_used": 8.93,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.4,
+        "cagr_pct": 10.16,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/accounting-software-market-100107",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 20.8,
+        "cagr_pct": 8.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounting-software-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 28.6,
+        "cagr_pct": 9.0,
+        "url": "https://www.emergenresearch.com/industry-report/accounting-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.56,
+        "cagr_pct": 8.85,
+        "url": "https://www.mordorintelligence.com/industry-reports/accounting-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "132051"
+  ],
+  "analogs": [
+    {
+      "key": "pigment",
+      "company": "Pigment",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 250M Series E (round size) at USD 2.3B valuation, Oct 2026, led by Scaleup Europe Fund (managed by EQT) with Greenoaks, ICONIQ, IVP, Meritech and a planned NVIDIA investment",
+      "val_b": 2.3,
+      "exit": false,
+      "as_of": "2026-10",
+      "does": "AI business planning and performance management platform for finance and enterprise planning teams.",
+      "how": "Agents such as Modeler build planning models from plain-language instructions on Pigment Graphite, a proprietary compute engine for concurrent users.",
+      "unique": "85% of new metrics are created by an agent; thousands of humans and agents work on one governed model.",
+      "why_funded": "Company cites passing USD 100M ARR, doubling year over year, with customers like Unilever, Snowflake, Siemens and Anthropic.",
+      "urls": [
+        "https://www.pigment.com/blog/pigment-announces-250m-series-e-funding",
+        "https://finance.yahoo.com/technology/ai/articles/pigment-raises-250m-2-3b-060000581.html",
+        "https://tech.eu/2026/10/21/scaleup-europe-fund-leads-ps250m-funding-round-in-pigment"
+      ],
+      "claim_id": "CLM-0397",
+      "source_ids": [
+        "SRC-0621",
+        "SRC-0622",
+        "SRC-0623"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_17"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 0.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "fp&a",
+      "forecast",
+      "variance",
+      "budget"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Payflow",
+        "cohort": "Summer 2020",
+        "status": "Inactive",
+        "one_liner": "AI FP&A Agent for insights, reports, planning and forecasting.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Accounting software: USD 21.18B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 8.93% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task financial_analysis: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Pigment (direct): USD 250M Series E (round size) at USD 2.3B valuation, Oct 2026, led by Scaleup Europe Fund (managed by EQT) with Greenoaks, ICONIQ, IVP, Meritech and a planned NVIDIA investment"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 78,
+      "abstained": false,
+      "evidence": "outcome = time"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome_time_or_unclear -10"
+    }
+  ],
+  "panel": {
+    "mean": 87.4,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.9,
+    "judgments_one_notch_worse": 80.0
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0236",
+    "CLM-0397",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0524"
+  ],
+  "source_ids": [
+    "SRC-0178",
+    "SRC-0179",
+    "SRC-0180",
+    "SRC-0181",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0621",
+    "SRC-0622",
+    "SRC-0623",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0824"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 104
+}

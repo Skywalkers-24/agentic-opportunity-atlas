@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-002",
+  "title": "ShipGate",
+  "name": "Release gate for production AI agents",
+  "rewrites": "IDEA-002",
+  "buyer": "AI engineering teams with agents in production",
+  "agent_does": "replays recent real conversations against a prompt or model change, scores regressions and blocks the release",
+  "human_gate": "release owner approves overrides",
+  "wedge_vs_analog": "Braintrust runs evals in CI and was valued at USD 800M. ShipGate narrows to customer-facing agents and replays the buyer's own traffic.",
+  "price_usd_month": 149,
+  "biggest_risk": "Braintrust, Arize and Langfuse (now ClickHouse) already sell CI gates",
+  "category_market": {
+    "key": "ai_test",
+    "name": "AI-enabled software testing",
+    "median_size_usd_b": 2.31,
+    "min_usd_b": 1.01,
+    "max_usd_b": 8.81,
+    "median_cagr_pct": 18.3,
+    "spread_x": 8.7,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 2.31,
+        "cagr_pct": 12.5,
+        "url": "https://www.emergenresearch.com/jp/industry-report/ai-enabled-testing-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 1.01,
+        "cagr_pct": 18.3,
+        "url": "https://www.fortunebusinessinsights.com/ai-enabled-testing-market-108825"
+      },
+      {
+        "publisher": "MarketsandMarkets (AI test automation)",
+        "size_usd_b": 8.81,
+        "cagr_pct": 22.3,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-test-automation-market-3693343.html"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.116,
+  "analogs": [
+    {
+      "key": "braintrust",
+      "company": "Braintrust",
+      "relevance": "direct",
+      "points": 10,
+      "funding": "USD 80M Series B at USD 800M post-money, Feb 2026, led by Iconiq with a16z and Greylock.",
+      "val_b": 0.8,
+      "as_of": "2026-02",
+      "does": "Evaluation and observability platform for AI applications.",
+      "how": "Captures agent traces, runs automated evals in CI and can block a merge when evals fail (company-reported), plus production monitoring.",
+      "unique": "Evals, traces and release gating in one workflow, aimed at teams shipping agents.",
+      "why_funded": "Press frames it as the observability layer for AI quality; Gartner (via MarkTechPost) expects LLM observability in half of GenAI deployments by 2028.",
+      "claim_id": "CLM-0271",
+      "source_ids": [
+        "SRC-0281",
+        "SRC-0282"
+      ],
+      "urls": [
+        "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
+        "https://thereliabilitylayer.substack.com/p/the-reliability-layer-has-a-map-now"
+      ]
+    },
+    {
+      "key": "arize",
+      "company": "Arize AI",
+      "relevance": "direct",
+      "points": 6,
+      "funding": "USD 131M raised in total; USD 70M Series C in Feb 2025 led by Adams Street.",
+      "val_b": null,
+      "as_of": "2025-02",
+      "does": "AI observability and evaluation platform (founded 2020).",
+      "how": "Monitors models and LLM apps in production.",
+      "unique": "Long-running ML observability vendor that extended into LLM evaluation.",
+      "why_funded": "Enterprises moving ML and LLM apps into production need monitoring.",
+      "claim_id": "CLM-0272",
+      "source_ids": [
+        "SRC-0283"
+      ],
+      "urls": [
+        "https://www.voiceflow.com/blog/what-is-arize-ai"
+      ]
+    },
+    {
+      "key": "langfuse",
+      "company": "Langfuse",
+      "relevance": "direct",
+      "points": 8,
+      "funding": "USD 4M seed; later acquired by ClickHouse (ACQ-016 in this project, Jan 2026, price not disclosed).",
+      "val_b": null,
+      "as_of": "2026-01",
+      "does": "Open-source LLM engineering platform (tracing, prompts, evals).",
+      "how": "Self-hosted or cloud tracing for LLM apps.",
+      "unique": "Open source with a large self-host base.",
+      "why_funded": "Developer-led adoption; seed from Lightspeed, La Famiglia and Y Combinator.",
+      "claim_id": "CLM-0273",
+      "source_ids": [
+        "SRC-0284"
+      ],
+      "urls": [
+        "https://langfuse.com/blog/announcing-our-seed-round"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 51,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 10,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 47,
+      "share_doubled": 51
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 39,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 10,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 7,
+    "yc_early": 5,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 0.29,
+    "early_per_batch": 0.62,
+    "late_per_batch": 0.18,
+    "active_share": 0.57,
+    "ai_share": 0.86,
+    "peers": [
+      {
+        "name": "Datacurve",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Frontier coding data for training and evaluating LLMs",
+        "source": "YC"
+      },
+      {
+        "name": "Respan",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Open-source, extensible AI gateway with observability and evals",
+        "source": "YC"
+      },
+      {
+        "name": "Baserun",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Observability and evaluation platform for LLM apps.",
+        "source": "YC"
+      },
+      {
+        "name": "Helicone",
+        "cohort": "Winter 2023",
+        "status": "Acquired",
+        "one_liner": "LLM Observability for Developers",
+        "source": "YC"
+      },
+      {
+        "name": "Parea",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Test, evaluate & observe your LLM applications",
+        "source": "YC"
+      },
+      {
+        "name": "Airtrain AI",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "No-code data curation for LLM fine-tuning and evaluation.",
+        "source": "YC"
+      },
+      {
+        "name": "Humanloop",
+        "cohort": "Summer 2020",
+        "status": "Acquired",
+        "one_liner": "Humanloop is the LLM evals platform for enterprises. ",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 57.5,
+    "basis": "carried over from the earlier evaluation of IDEA-002; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 5,
+      "solo_feasibility": 7,
+      "distribution": 6,
+      "unit_economics": 7,
+      "differentiation": 1,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Respan",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Open-source, extensible AI gateway with observability and evals"
+    },
+    {
+      "name": "Datacurve",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Frontier coding data for training and evaluating LLMs"
+    }
+  ],
+  "keywords": [
+    "eval",
+    "llm",
+    "agent testing",
+    "observability"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.862,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0244",
+    "CLM-0271",
+    "CLM-0272",
+    "CLM-0273"
+  ],
+  "source_ids": [
+    "SRC-0202",
+    "SRC-0203",
+    "SRC-0204",
+    "SRC-0281",
+    "SRC-0282",
+    "SRC-0283",
+    "SRC-0284"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 40
+}

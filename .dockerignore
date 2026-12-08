@@ -1,0 +1,7 @@
+.git
+site
+__pycache__
+.pytest_cache
+.venv*
+logs
+spikes/calcom

@@ -1,0 +1,480 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-051",
+  "title": "AgentShield",
+  "name": "Runtime security for AI agents and apps",
+  "upgrades": "MI-004",
+  "buyer": "Security teams deploying AI agents",
+  "agent_does": "inspects agent prompts, tool calls and outputs at runtime, blocks injections and data leaks, and logs evidence",
+  "human_gate": "security sets policies",
+  "revolution": "Every agent action is checked before it runs, the way firewalls check packets.",
+  "biggest_risk": "Acquirers already consolidating the category",
+  "price_usd_month": 3000,
+  "themes": [
+    "ai_governance_security",
+    "security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "ai security",
+    "prompt injection",
+    "guardrail",
+    "llm security"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "tailwind",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "security platforms that bought AI-security startups",
+    "regulation": "EU AI Act and insurer AI-control requirements"
+  },
+  "market": {
+    "key": "ai_security",
+    "name": "AI in cybersecurity",
+    "median": 31.42,
+    "min": 30.92,
+    "max": 31.5,
+    "n": 3,
+    "spread_x": 1.0,
+    "cagr_median": 24.1,
+    "conservative": false,
+    "size_used": 31.42,
+    "cagr_used": 24.1,
+    "estimates": [
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 31.42,
+        "cagr_pct": 24.1,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/ai-in-cybersecurity-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 31.5,
+        "cagr_pct": 24.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-cybersecurity-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 30.92,
+        "cagr_pct": 22.8,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "cloud_security"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "protect_ai_pan",
+      "company": "Protect AI",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "Acquired by Palo Alto Networks; announced Apr 28, 2025, closed Jul 22, 2025. Terms undisclosed; reported above USD 500M, Jefferies estimated USD 650M to 700M.",
+      "val_b": 0.5,
+      "exit": true,
+      "as_of": "2025-07",
+      "does": "Secures AI and machine learning applications and models from development to runtime.",
+      "how": "Tools discover, manage and protect against AI-specific risks; folded into Palo Alto's Prisma AIRS platform.",
+      "unique": "Early AI and ML model security specialist; had raised USD 108.5M before the deal.",
+      "why_funded": "Palo Alto said the deal lets it protect the new attack surface created by enterprise AI adoption.",
+      "urls": [
+        "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai",
+        "https://siliconangle.com/2025/04/28/palo-alto-networks-buys-protect-ai-reported-500m-debuts-new-cybersecurity-tools/",
+        "https://www.networkworld.com/article/3973615/palo-alto-networks-to-buy-protect-ai-strengthen-ai-security-platform.html",
+        "https://www.techzine.eu/news/applications/130952/palo-alto-networks-acquires-protect-ai-for-more-than-500-million/"
+      ],
+      "claim_id": "CLM-0416",
+      "source_ids": [
+        "SRC-0685",
+        "SRC-0686",
+        "SRC-0687",
+        "SRC-0688"
+      ]
+    },
+    {
+      "key": "prompt_security_s1",
+      "company": "Prompt Security",
+      "relevance": "direct",
+      "points": 80,
+      "funding": "Acquired by SentinelOne in cash and stock; announced Aug 5, 2025, completed Sep 5, 2025. Press reported about USD 250M (Globes said USD 250M to 300M); SentinelOne filing summary cites about USD 180M.",
+      "val_b": 0.25,
+      "exit": true,
+      "as_of": "2025-09",
+      "does": "Secures enterprise use of generative AI and AI agents at runtime.",
+      "how": "Monitors and controls employee and app use of GenAI tools in real time to stop AI-related data leakage.",
+      "unique": "Two-year-old Israeli startup; became SentinelOne's AI usage control product within Singularity.",
+      "why_funded": "SentinelOne bought it to expand into GenAI and agent security as enterprises adopt AI and face governance risks.",
+      "urls": [
+        "https://investors.sentinelone.com/press-releases/news-details/2025/SentinelOne-to-Acquire-Prompt-Security-to-Advance-GenAI-Security-and-Agent-Security-Strategy/default.aspx",
+        "https://www.calcalistech.com/ctechnews/article/te0d99mpu",
+        "https://siliconangle.com/2025/08/05/sentinelone-acquires-ai-security-startup-prompt-security/",
+        "https://www.tipranks.com/news/company-announcements/sentinelone-completes-acquisition-of-prompt-security"
+      ],
+      "claim_id": "CLM-0417",
+      "source_ids": [
+        "SRC-0689",
+        "SRC-0690",
+        "SRC-0691",
+        "SRC-0692"
+      ]
+    },
+    {
+      "key": "lakera_checkpoint",
+      "company": "Lakera",
+      "relevance": "direct",
+      "points": 80,
+      "funding": "Acquired by Check Point; announced Sep 2025, completed Oct 22, 2025. Deal value undisclosed, estimated at about USD 300M; Check Point later cited about USD 190M net cash.",
+      "val_b": 0.3,
+      "exit": true,
+      "as_of": "2025-10",
+      "does": "AI-native security platform protecting LLM applications and AI agents.",
+      "how": "Guards agentic AI apps against AI-specific attacks; team now leads Check Point's in-house AI model effort.",
+      "unique": "Zurich-based specialist in agentic AI application security.",
+      "why_funded": "Check Point bought it to build a unified AI security stack for enterprises.",
+      "urls": [
+        "https://www.calcalistech.com/ctechnews/article/rj5bc1vige",
+        "https://telecom.economictimes.indiatimes.com/news/enterprise-services/check-point-acquires-lakera-for-300-million-to-enhance-ai-cybersecurity-solutions/123939366",
+        "https://www.csoonline.com/article/4058653/check-point-acquires-lakera-to-build-a-unified-ai-security-stack.html",
+        "https://www.securityweek.com/check-point-announce",
+        "https://www.computerweekly.com/news/366645879/Check-Point-builds-homegrown-AI-model-as-attack-barriers-collapse"
+      ],
+      "claim_id": "CLM-0418",
+      "source_ids": [
+        "SRC-0693",
+        "SRC-0694",
+        "SRC-0695",
+        "SRC-0696",
+        "SRC-0697"
+      ]
+    },
+    {
+      "key": "noma_security",
+      "company": "Noma Security",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 100M Series B, Jul 2025, led by Evolution Equity Partners with Ballistic Ventures and Glilot Capital; total raised USD 132M; valuation not disclosed.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-07",
+      "does": "Unified security and governance platform for enterprise AI models and AI agents.",
+      "how": "Continuous AI discovery, AI security posture management, risk prioritization, AI red teaming and runtime protection.",
+      "unique": "Claims ARR grew over 1,300% in a year; Fortune 500 customers in finance, life sciences, retail.",
+      "why_funded": "Lead investor cited a complete AI security platform and fast enterprise product-market fit for agentic AI governance.",
+      "urls": [
+        "https://noma.security/blog/noma-security-raises-100m-to-drive-adoption-of-ai-agent-security",
+        "https://en.globes.co.il/en/article-ai-and-agent-security-co-noma-raises-100m-1001517758",
+        "https://www.securityweek.com/noma-security-raises-100-million-for-ai-security-platform",
+        "https://www.bankinfosecurity.com/noma-raised-100m-to-expand-agentic-ai-security-platform-a-29107"
+      ],
+      "claim_id": "CLM-0419",
+      "source_ids": [
+        "SRC-0698",
+        "SRC-0699",
+        "SRC-0700",
+        "SRC-0701"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15",
+    "b1_16",
+    "b1_25"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "ai security",
+      "prompt injection",
+      "guardrail",
+      "llm security"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "PromptArmor",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "LLM Security and Compliance",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "AI in cybersecurity: USD 31.42B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 24.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Protect AI (direct): Acquired by Palo Alto Networks; announced Apr 28, 2025, closed Jul 22, 2025. Terms undisclosed; reported above USD 500M, Jefferies estimated USD 650M to 700M."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "3 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 92.1,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 92.1,
+    "judgments_one_notch_worse": 85.8
+  },
+  "founder_fit": {
+    "score": 54.5,
+    "basis": "carried over from MI-004 (carried over from the earlier evaluation of IDEA-004; scope is now broader, so treat as an upper bound)"
+  },
+  "claim_ids": [
+    "CLM-0229",
+    "CLM-0416",
+    "CLM-0417",
+    "CLM-0418",
+    "CLM-0419",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0451",
+    "CLM-0459",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0157",
+    "SRC-0158",
+    "SRC-0159",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0685",
+    "SRC-0686",
+    "SRC-0687",
+    "SRC-0688",
+    "SRC-0689",
+    "SRC-0690",
+    "SRC-0691",
+    "SRC-0692",
+    "SRC-0693",
+    "SRC-0694",
+    "SRC-0695",
+    "SRC-0696",
+    "SRC-0697",
+    "SRC-0698",
+    "SRC-0699",
+    "SRC-0700",
+    "SRC-0701",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0765",
+    "SRC-0766",
+    "SRC-0773",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 8
+}

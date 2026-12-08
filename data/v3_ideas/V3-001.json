@@ -1,0 +1,444 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-001",
+  "title": "DenialZero",
+  "name": "Denial prevention and appeals agent for hospitals",
+  "upgrades": "MI-043",
+  "buyer": "Revenue cycle leaders at hospitals and health systems",
+  "agent_does": "predicts denials before claims go out, fixes the claim, and for denied claims drafts the appeal with chart evidence and tracks it to payment",
+  "human_gate": "billing staff approve each appeal before it is sent",
+  "revolution": "Denials become a closed loop: the agent learns which evidence wins with which payer and stops the denial before it happens.",
+  "biggest_risk": "EHR vendors bundle denial tools; Gartner warns of a payer and provider bot war",
+  "price_usd_month": 4000,
+  "themes": [
+    "healthcare_admin"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "denial",
+    "appeal",
+    "revenue cycle",
+    "claims",
+    "billing"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "EHR vendors such as Epic hold the billing system of record",
+    "regulation": "HIPAA; payer rules; a person signs each appeal"
+  },
+  "market": {
+    "key": "rcm",
+    "name": "Revenue cycle management (healthcare)",
+    "median": 85.2,
+    "min": 65.49,
+    "max": 163.72,
+    "n": 3,
+    "spread_x": 2.5,
+    "cagr_median": 12.4,
+    "conservative": false,
+    "size_used": 85.2,
+    "cagr_used": 12.4,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 163.72,
+        "cagr_pct": 12.75,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/revenue-cycle-management-market-100275",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 65.49,
+        "cagr_pct": 12.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/revenue-cycle-management-market-153900104.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 85.2,
+        "cagr_pct": 11.53,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/revenue-cycle-management-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_rcm"
+  ],
+  "labor": [],
+  "occupations": [
+    "433021",
+    "292072"
+  ],
+  "analogs": [
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ]
+    },
+    {
+      "key": "r1_rcm",
+      "company": "R1 RCM",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Take-private by TowerBrook and CD&R at USD 14.30 per share, enterprise value about USD 8.9B; agreed Aug 1, 2024, completed Nov 19, 2024",
+      "val_b": 8.9,
+      "exit": true,
+      "as_of": "2024-11",
+      "does": "Technology-driven revenue cycle solutions that improve patient experience and financial performance for healthcare providers.",
+      "how": "Provides revenue cycle and billing services to hospitals, using intelligent automation and generative AI in revenue management.",
+      "unique": "CEO cited unmatched scale and technology; aims to be the automation platform of choice for providers.",
+      "why_funded": "TowerBrook plans to keep investing in core operations and build R1 into a leader in intelligent automation and generative AI.",
+      "urls": [
+        "https://www.towerbrook.com/r1-rcm-to-be-acquired-by-towerbrook-and-cdr-for-8-9-billion/",
+        "https://ir.r1rcm.com/news/news-details/2024/R1-RCM-to-be-Acquired-by-TowerBrook-and-CDR-for-8.9-Billion/default.aspx",
+        "https://www.beckershospitalreview.com/finance/r1-rcm-goes-private/"
+      ],
+      "claim_id": "CLM-0373",
+      "source_ids": [
+        "SRC-0552",
+        "SRC-0553",
+        "SRC-0554"
+      ]
+    },
+    {
+      "key": "iodine_waystar",
+      "company": "Iodine Software",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "Acquired by Waystar (Nasdaq: WAY) for USD 1.25B enterprise value from Advent-led shareholders; announced Jul 23, 2025, closed Oct 1, 2025",
+      "val_b": 1.25,
+      "exit": true,
+      "as_of": "2025-10",
+      "does": "AI clinical intelligence software for hospital clinical documentation integrity and the mid-revenue cycle.",
+      "how": "Proprietary AI models trained on data covering over a third of US inpatient discharges support accurate documentation and coding.",
+      "unique": "One of the industry's largest clinical datasets; highly recurring subscription business, per Waystar.",
+      "why_funded": "Waystar cited extending its AI into clinical intelligence, growing its addressable market over 15%, and margin accretion.",
+      "urls": [
+        "https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments",
+        "https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/",
+        "https://www.beckershospitalreview.com/finance/waystar-closes-1-25b-acquisition-of-rcm-company-iodine-software/"
+      ],
+      "claim_id": "CLM-0372",
+      "source_ids": [
+        "SRC-0549",
+        "SRC-0550",
+        "SRC-0551"
+      ]
+    },
+    {
+      "key": "akasa",
+      "company": "AKASA",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 120M Series C (round size), dated Jun 18, 2024 by Becker's and multiples.vc; lead not stated; total about USD 205M. PitchBook snippet dates the same Series C to Feb 2022",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2024-06",
+      "does": "Generative AI for the hospital revenue cycle, focused on mid-cycle coding, prebill review and clinical documentation integrity.",
+      "how": "Language models read clinical records to support coding and CDI; in Oct 2026 it launched autonomous inpatient coding and CDI.",
+      "unique": "Black Book ranked it the most promising healthcare RCM startup of 2025, scoring 95.2 of 100.",
+      "why_funded": "No investor rationale found in sources seen; aggregator says funds go to its AI platform combining technology with revenue cycle expertise.",
+      "urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/3-healthcare-ai-startups-raise-100m/",
+        "https://multiples.vc/private-comps/akasa",
+        "https://akasa.com/press/autonomous-mid-cycle",
+        "https://akasa.com/press/akasa-most-promising-healthcare-rcm-startup"
+      ],
+      "claim_id": "CLM-0365",
+      "source_ids": [
+        "SRC-0528",
+        "SRC-0529",
+        "SRC-0530",
+        "SRC-0531"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "denial",
+      "appeal",
+      "revenue cycle",
+      "claims",
+      "billing"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Revenue cycle management (healthcare): USD 85.2B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 12.4% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Commure (direct): USD 70M at USD 7B post-money, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.9,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.6,
+    "judgments_one_notch_worse": 84.6
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "carried over from MI-043 (category prior 'HC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0230",
+    "CLM-0290",
+    "CLM-0373",
+    "CLM-0372",
+    "CLM-0365",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0160",
+    "SRC-0161",
+    "SRC-0162",
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0528",
+    "SRC-0529",
+    "SRC-0530",
+    "SRC-0531",
+    "SRC-0549",
+    "SRC-0550",
+    "SRC-0551",
+    "SRC-0552",
+    "SRC-0553",
+    "SRC-0554",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 44
+}

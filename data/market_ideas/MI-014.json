@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-014",
+  "title": "A11yProof",
+  "name": "Accessibility conformance evidence for procurement",
+  "rewrites": "IDEA-014",
+  "buyer": "B2B software sellers facing accessibility requirements",
+  "agent_does": "audits product pages, drafts conformance reports and tracks fixes",
+  "human_gate": "the accessibility lead signs",
+  "wedge_vs_analog": "Vanta turned SOC 2 into a subscription. Accessibility rules in procurement could do the same for conformance reports.",
+  "price_usd_month": 149,
+  "biggest_risk": "Accessibility vendors and overlays crowd the space",
+  "category_market": {
+    "key": "grc",
+    "name": "Governance, risk and compliance software",
+    "median_size_usd_b": 49.85,
+    "min_usd_b": 21.04,
+    "max_usd_b": 72.4,
+    "median_cagr_pct": 10.84,
+    "spread_x": 3.4,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.04,
+        "cagr_pct": 10.84,
+        "url": "https://www.mordorintelligence.com/industry-reports/governance-risk-and-compliance-software-market"
+      },
+      {
+        "publisher": "Fortune Business Insights (eGRC)",
+        "size_usd_b": 49.85,
+        "cagr_pct": 10.8,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/enterprise-governance-risk-and-compliance-egrc-market-101415"
+      },
+      {
+        "publisher": "Grand View Research (eGRC)",
+        "size_usd_b": 72.4,
+        "cagr_pct": 13.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/enterprise-governance-risk-compliance-egrc-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 2.493,
+  "analogs": [
+    {
+      "key": "vanta",
+      "company": "Vanta",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "USD 150M Series D at USD 4.15B, Jul 2025.",
+      "val_b": 4.15,
+      "as_of": "2025-07",
+      "does": "Compliance automation (SOC 2, ISO 27001 and 35+ frameworks).",
+      "how": "Integrates with 300+ systems, collects evidence continuously and maps controls.",
+      "unique": "Turned a compliance chore into a recurring subscription; added AI features and government/enterprise sales.",
+      "why_funded": "Compliance is a purchase trigger for every B2B software seller; USD 300M ARR (Sacra estimate, Apr 2026).",
+      "claim_id": "CLM-0292",
+      "source_ids": [
+        "SRC-0313",
+        "SRC-0314"
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/05/19/vanta-cnbc-disruptor-50-ranking.html",
+        "https://sacra.com/c/vanta/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 50,
+    "size": 25,
+    "growth": 5,
+    "analog_proof": 10,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 46,
+      "share_doubled": 50
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 40,
+    "by_part": {
+      "size": 0,
+      "growth": 10,
+      "analog_proof": 10,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "carried over from the earlier evaluation of IDEA-014; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 4
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "accessibility",
+    "wcag",
+    "vpat",
+    "compliance"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": true
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.04,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0237",
+    "CLM-0292"
+  ],
+  "source_ids": [
+    "SRC-0182",
+    "SRC-0183",
+    "SRC-0184",
+    "SRC-0313",
+    "SRC-0314"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 45
+}

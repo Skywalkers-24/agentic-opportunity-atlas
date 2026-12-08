@@ -1,0 +1,470 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-097",
+  "title": "HR ServiceDesk",
+  "name": "HR service and policy agent",
+  "upgrades": null,
+  "buyer": "HR operations teams",
+  "agent_does": "answers policy, payroll and benefits questions, completes HR transactions and escalates sensitive cases",
+  "human_gate": "HR approves sensitive actions",
+  "revolution": "Gartner expects 60% of HR tasks done through agents by 2030.",
+  "biggest_risk": "HR suites bundle it",
+  "price_usd_month": 1500,
+  "themes": [
+    "hr_recruiting"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "hr",
+    "employee",
+    "policy",
+    "benefits",
+    "service"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Workday and HR suites",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ai_hr",
+    "name": "AI in HR or human resources",
+    "median": 6.08,
+    "min": 3.33,
+    "max": 8.25,
+    "n": 4,
+    "spread_x": 2.5,
+    "cagr_median": 18.75,
+    "conservative": false,
+    "size_used": 6.08,
+    "cagr_used": 18.75,
+    "estimates": [
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 4.0,
+        "cagr_pct": 25.79,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/ai-in-human-resource-management-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 8.16,
+        "cagr_pct": 15.94,
+        "forecast_period": "2025-2034",
+        "url": "https://www.precedenceresearch.com/artificial-intelligence-in-hr-market"
+      },
+      {
+        "publisher": "Emergen Research",
+        "base_year": 2025,
+        "size_usd_b": 3.33,
+        "cagr_pct": 21.4,
+        "forecast_period": "2026-2035",
+        "url": "https://www.emergenresearch.com/jp/industry-report/ai-in-hr-market"
+      },
+      {
+        "publisher": "Spherical Insights",
+        "base_year": 2025,
+        "size_usd_b": 8.25,
+        "cagr_pct": 16.1,
+        "forecast_period": "2026-2035",
+        "url": "https://www.sphericalinsights.com/reports/artificial-intelligence-hr-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "enterprise_search"
+  ],
+  "labor": [],
+  "occupations": [
+    "131071"
+  ],
+  "analogs": [
+    {
+      "key": "glean",
+      "company": "Glean",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "exit": false,
+      "as_of": "2026",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ],
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_31",
+    "b1_32"
+  ],
+  "predictions_warning": [
+    "b1_29",
+    "b1_33",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 17,
+    "yc_early": 11,
+    "yc_late": 6,
+    "antler": 1,
+    "recent": 7,
+    "rate_multiple": 0.4,
+    "early_per_batch": 1.38,
+    "late_per_batch": 0.55,
+    "active_share": 0.94,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "hr",
+      "employee",
+      "policy",
+      "benefits",
+      "service"
+    ],
+    "ai_share": 0.47,
+    "peers": [
+      {
+        "name": "Bernard",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI employees that run home appliance repair companies",
+        "source": "YC"
+      },
+      {
+        "name": "Tsenta",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI career agent that finds matching jobs & applies on your behalf",
+        "source": "YC"
+      },
+      {
+        "name": "Rovi Health",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "AI healthcare concierge for employees",
+        "source": "YC"
+      },
+      {
+        "name": "Central",
+        "cohort": "Summer 2024",
+        "status": "Acquired",
+        "one_liner": "Payroll, benefits, state compliance & other bullsh*t for startups",
+        "source": "YC"
+      },
+      {
+        "name": "Modus",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Unlock revenue per employee with AI-powered headcount management",
+        "source": "YC"
+      },
+      {
+        "name": "Symphony",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Voice AI sims for next-gen employee training",
+        "source": "YC"
+      },
+      {
+        "name": "Levit8",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "HR analytics platform tracking employee experience & detecting early signs of churn",
+        "source": "Antler"
+      },
+      {
+        "name": "Warp",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "AI-native Employee Management Platform for High-Growth Companies",
+        "source": "YC"
+      },
+      {
+        "name": "Happl",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Your personalised benefits and engagement platform for global teams",
+        "source": "YC"
+      },
+      {
+        "name": "Syrona Health",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Employee benefit for reproductive and hormone health",
+        "source": "YC"
+      },
+      {
+        "name": "Advantage Club",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Global platform for employee engagement with rewards&flexible benefits",
+        "source": "YC"
+      },
+      {
+        "name": "Brite",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Software that helps employees pick their employee benefits.",
+        "source": "YC"
+      },
+      {
+        "name": "Payflow",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "A mobile app. It allows employees to get paid their salary on-demand.",
+        "source": "YC"
+      },
+      {
+        "name": "peopleCQ",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Employer backed payroll advances for employees in Egypt",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AI in HR or human resources: USD 6.08B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 18.75% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "17 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.4x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Glean (adjacent): Valuation USD 7.2B (reported 2026); USD 4.6B earlier."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "7 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 88.6,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.3,
+    "judgments_one_notch_worse": 81.3
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior DOC with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0334",
+    "CLM-0280",
+    "CLM-0465",
+    "CLM-0466",
+    "CLM-0463",
+    "CLM-0467",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0293",
+    "SRC-0294",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0407",
+    "SRC-0408",
+    "SRC-0409",
+    "SRC-0410",
+    "SRC-0777",
+    "SRC-0778",
+    "SRC-0779",
+    "SRC-0780",
+    "SRC-0783",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 81
+}

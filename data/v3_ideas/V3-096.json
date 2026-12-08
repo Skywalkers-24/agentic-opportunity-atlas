@@ -1,0 +1,465 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-096",
+  "title": "HireFlow",
+  "name": "High-volume hiring screening agent",
+  "upgrades": null,
+  "buyer": "Talent teams at retail, logistics and healthcare employers",
+  "agent_does": "screens applicants, runs structured interviews by chat or voice, schedules and keeps candidates warm",
+  "human_gate": "recruiters decide offers",
+  "revolution": "Every applicant gets an interview the same day.",
+  "biggest_risk": "Bias regulation",
+  "price_usd_month": 2000,
+  "themes": [
+    "hr_recruiting"
+  ],
+  "task_type": "recruiting_screening",
+  "keywords": [
+    "recruiting",
+    "hiring",
+    "screening",
+    "interview",
+    "talent"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Workday and ATS vendors",
+    "regulation": "hiring bias rules (NYC LL 144, EU AI Act high risk)"
+  },
+  "market": {
+    "key": "ai_hr",
+    "name": "AI in HR or human resources",
+    "median": 6.08,
+    "min": 3.33,
+    "max": 8.25,
+    "n": 4,
+    "spread_x": 2.5,
+    "cagr_median": 18.75,
+    "conservative": false,
+    "size_used": 6.08,
+    "cagr_used": 18.75,
+    "estimates": [
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 4.0,
+        "cagr_pct": 25.79,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/ai-in-human-resource-management-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 8.16,
+        "cagr_pct": 15.94,
+        "forecast_period": "2025-2034",
+        "url": "https://www.precedenceresearch.com/artificial-intelligence-in-hr-market"
+      },
+      {
+        "publisher": "Emergen Research",
+        "base_year": 2025,
+        "size_usd_b": 3.33,
+        "cagr_pct": 21.4,
+        "forecast_period": "2026-2035",
+        "url": "https://www.emergenresearch.com/jp/industry-report/ai-in-hr-market"
+      },
+      {
+        "publisher": "Spherical Insights",
+        "base_year": 2025,
+        "size_usd_b": 8.25,
+        "cagr_pct": 16.1,
+        "forecast_period": "2026-2035",
+        "url": "https://www.sphericalinsights.com/reports/artificial-intelligence-hr-market"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "131071"
+  ],
+  "analogs": [
+    {
+      "key": "mercor",
+      "company": "Mercor",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 750M Series D at USD 20B valuation, 10 Nov 2026 (includes an employee tender of undisclosed size); USD 10B in Oct 2025.",
+      "val_b": 20.0,
+      "exit": false,
+      "as_of": "2026-11",
+      "does": "Pays domain experts to train and evaluate AI models and agents.",
+      "how": "Recruits professionals to produce training data, evaluations and simulated work settings where agents practise professional tasks.",
+      "unique": "Human expertise marketplace aimed at every job function; valuation doubled in about a year.",
+      "why_funded": "Labs and enterprises need expert data and evaluations to make agents reliable on real jobs.",
+      "urls": [
+        "https://thenextweb.com/news/mercor-750m-series-d-20bn-valuation",
+        "https://growthlist.co/mercor-hits-20b-valuation-750m-series-d-nvidia-salesforce-zoom/"
+      ],
+      "claim_id": "CLM-0429",
+      "source_ids": [
+        "SRC-0739",
+        "SRC-0740"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_31",
+    "b1_32"
+  ],
+  "predictions_warning": [
+    "b1_29",
+    "b1_33",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_27"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 38,
+    "yc_early": 23,
+    "yc_late": 15,
+    "antler": 1,
+    "recent": 16,
+    "rate_multiple": 0.47,
+    "early_per_batch": 2.88,
+    "late_per_batch": 1.36,
+    "active_share": 0.87,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "recruiting",
+      "hiring",
+      "screening",
+      "interview",
+      "talent"
+    ],
+    "ai_share": 0.66,
+    "peers": [
+      {
+        "name": "Lantern AI",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Agentic Recruiting Platform for Enterprise ",
+        "source": "YC"
+      },
+      {
+        "name": "Perfectly",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "The AI-native Recruiting OS",
+        "source": "YC"
+      },
+      {
+        "name": "Pluto",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "Professional agent for your career",
+        "source": "YC"
+      },
+      {
+        "name": "Prism",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "AI-native recruiting agency",
+        "source": "YC"
+      },
+      {
+        "name": "Saffron",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Helping your company find 10x engineers. ",
+        "source": "YC"
+      },
+      {
+        "name": "Standout",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Agentic hiring marketplace",
+        "source": "YC"
+      },
+      {
+        "name": "Contrario",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI hiring platform powered by expert recruiters",
+        "source": "YC"
+      },
+      {
+        "name": "Elip AI",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Jobs a friend would send you, and a shortlist a friend would write.",
+        "source": "YC"
+      },
+      {
+        "name": "Outship",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Hire amazing engineers by seeing how they use AI",
+        "source": "YC"
+      },
+      {
+        "name": "Ovlo",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Founder led hiring for London startups",
+        "source": "YC"
+      },
+      {
+        "name": "Spott",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI-native ATS/CRM for recruiting firms",
+        "source": "YC"
+      },
+      {
+        "name": "Tweeks.io",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Lovable for Chrome Plugins",
+        "source": "YC"
+      },
+      {
+        "name": "Alex",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Alex is the AI recruiter for hiring great people.",
+        "source": "YC"
+      },
+      {
+        "name": "Lightscreen AI",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Voice + video AI interviewer",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AI in HR or human resources: USD 6.08B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 18.75% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task recruiting_screening: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "38 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.47x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Mercor (adjacent): USD 750M Series D at USD 20B valuation, 10 Nov 2026 (includes an employee tender of undisclosed size); USD 10B in Oct 2025."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "16 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 78,
+      "abstained": false,
+      "evidence": "crowded_15_plus_recent -8; incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.6,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.3,
+    "judgments_one_notch_worse": 80.6
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "category prior DOC with crowding penalty 2 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0334",
+    "CLM-0429",
+    "CLM-0465",
+    "CLM-0466",
+    "CLM-0463",
+    "CLM-0467",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0534"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0407",
+    "SRC-0408",
+    "SRC-0409",
+    "SRC-0410",
+    "SRC-0739",
+    "SRC-0740",
+    "SRC-0777",
+    "SRC-0778",
+    "SRC-0779",
+    "SRC-0780",
+    "SRC-0783",
+    "SRC-0834"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 99
+}

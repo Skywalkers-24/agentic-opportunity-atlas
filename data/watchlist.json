@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "items": [
+    {
+      "idea_id": "IDEA-001",
+      "name": "Kafka DLQ triage & tracked replay workbench",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-002",
+      "name": "Agent regression gate for support-bot teams",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-005",
+      "name": "AI-agent conversation QA for SMB support teams",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-006",
+      "name": "Postgres migration risk gate in CI",
+      "failed_gates": [
+        "paying_b2b_buyer",
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-008",
+      "name": "LLM cost & margin attribution per tenant for SaaS AI features",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-010",
+      "name": "Tender eligibility screener for Indian MSMEs",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-011",
+      "name": "Video-to-SOP for Indian SME shop floors",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-012",
+      "name": "Opsgenie-exit migration & on-call audit service",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-013",
+      "name": "WhatsApp/voice order capture for Indian distributors",
+      "failed_gates": [
+        "reachable_channel",
+        "part_time_operable",
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-015",
+      "name": "Freight document-pack discrepancy checker for Indian CHAs",
+      "failed_gates": [
+        "reachable_channel",
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-016",
+      "name": "Agent tool-permission audit for small AI teams (MCP)",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-017",
+      "name": "Security questionnaire answering for Indian SaaS exporters",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-018",
+      "name": "Hinglish call QA for Indian contact centres",
+      "failed_gates": [
+        "data_api_access",
+        "part_time_operable"
+      ]
+    },
+    {
+      "idea_id": "IDEA-019",
+      "name": "Runbook-to-check automation for small SRE teams",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-020",
+      "name": "Agent action audit trail for EU AI Act transparency",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-021",
+      "name": "Voice-agent test simulation",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-025",
+      "name": "Webhook delivery failure triage for B2B SaaS",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-027",
+      "name": "CA-firm client document collection agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-028",
+      "name": "B2B receivables reconciliation (UPI/NEFT to invoices) for Indian SMBs",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-029",
+      "name": "Insurance TPA claims document intake (India)",
+      "failed_gates": [
+        "narrow_entry_point",
+        "reachable_channel",
+        "part_time_operable",
+        "manageable_legal_security"
+      ]
+    },
+    {
+      "idea_id": "IDEA-030",
+      "name": "Service-assisted support-agent quality audit (fixed-fee)",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-031",
+      "name": "Flaky-test triage agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-032",
+      "name": "Failed-build root-cause and fix agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-033",
+      "name": "Dependency upgrade agent for Python services",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-034",
+      "name": "Production error to failing test agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-036",
+      "name": "Kubernetes cost cleanup agent with owner approval",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-038",
+      "name": "Postgres slow-query fix agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-040",
+      "name": "Data pipeline break fixer for dbt and Airflow",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-044",
+      "name": "Production-trace regression replay agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-045",
+      "name": "Prompt-injection red-team agent for customer bots",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-046",
+      "name": "AI support-agent failure miner",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-047",
+      "name": "Help-centre gap filler agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-049",
+      "name": "Chargeback evidence agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-050",
+      "name": "Failed-payment recovery agent for B2B SaaS",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-054",
+      "name": "Month-end reconciliation agent for startups",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-055",
+      "name": "GST notice reply drafting agent for CA firms",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-057",
+      "name": "Export incentive claim tracker agent (India)",
+      "failed_gates": [
+        "part_time_operable"
+      ]
+    },
+    {
+      "idea_id": "IDEA-058",
+      "name": "Freight quote collection agent for SMB shippers",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-059",
+      "name": "Carrier invoice audit agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-062",
+      "name": "SaaS renewal preparation agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-064",
+      "name": "Security questionnaire agent with cited evidence",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-065",
+      "name": "Quarterly access review agent for SOC 2",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-068",
+      "name": "Container vulnerability triage and patch agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-070",
+      "name": "Phishing report triage agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-071",
+      "name": "SOC alert triage agent for Indian MSSPs",
+      "failed_gates": [
+        "part_time_operable",
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-077",
+      "name": "Call-to-CRM update agent for B2B sales",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-078",
+      "name": "RFP response agent for IT services firms",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-081",
+      "name": "Contract obligation tracker agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-082",
+      "name": "First-pass contract redline agent for startups",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-085",
+      "name": "Insurance claim document chaser for brokers",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-086",
+      "name": "Hospital cashless pre-authorisation agent (India)",
+      "failed_gates": [
+        "part_time_operable"
+      ]
+    },
+    {
+      "idea_id": "IDEA-087",
+      "name": "Interview coordination agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-092",
+      "name": "Churn-risk save agent for CS teams",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-093",
+      "name": "Feedback-to-roadmap triage agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-097",
+      "name": "CRM data hygiene agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-098",
+      "name": "Inbound lead research and routing agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-100",
+      "name": "PO acknowledgement and delay chaser agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-109",
+      "name": "Construction RFI and submittal agent",
+      "failed_gates": [
+        "data_api_access",
+        "part_time_operable"
+      ]
+    },
+    {
+      "idea_id": "IDEA-113",
+      "name": "Marketplace seller settlement and claims agent (India)",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-114",
+      "name": "Ad-spend anomaly and pause agent for agencies",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-115",
+      "name": "AI-search visibility fix agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-118",
+      "name": "AI agent action-log policy reviewer",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-119",
+      "name": "Shadow AI usage discovery agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-120",
+      "name": "LLM cost optimisation PR agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-122",
+      "name": "Masked staging database agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-125",
+      "name": "Kubernetes upgrade readiness agent",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    },
+    {
+      "idea_id": "IDEA-126",
+      "name": "Client call to scoped tickets agent for agencies",
+      "failed_gates": [
+        "workflow_advantage"
+      ]
+    }
+  ]
+}

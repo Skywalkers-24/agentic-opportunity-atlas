@@ -1,0 +1,167 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-097",
+  "title": "KnowledgeSync",
+  "name": "Help-centre gap filler",
+  "rewrites": null,
+  "buyer": "Support ops teams",
+  "agent_does": "drafts articles from resolved tickets and routes them to experts",
+  "human_gate": "an expert approves",
+  "wedge_vs_analog": "Support agents are only as good as the knowledge base they read.",
+  "price_usd_month": 99,
+  "biggest_risk": "Built into helpdesks",
+  "category_market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median_size_usd_b": 2.6,
+    "min_usd_b": 2.41,
+    "max_usd_b": 4.2,
+    "median_cagr_pct": 20.8,
+    "spread_x": 1.7,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.13,
+  "analogs": [
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 44,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 12,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 40,
+      "share_doubled": 49
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 46,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 8,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Ariglad",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Knowledge base maintenance on auto-pilot",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior 'CX' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "knowledge base",
+    "help center",
+    "support",
+    "documentation"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.769,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0278"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0292"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "CX",
+  "market_rank": 65
+}

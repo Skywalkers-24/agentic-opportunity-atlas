@@ -1,0 +1,173 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-044",
+  "title": "CodeCheck",
+  "name": "Medical coding review agent",
+  "rewrites": null,
+  "buyer": "Coding teams",
+  "agent_does": "suggests codes from documentation, flags gaps and queries the clinician",
+  "human_gate": "a coder approves",
+  "wedge_vs_analog": "Abridge turns conversations into records; coding is the next billing step.",
+  "price_usd_month": 499,
+  "biggest_risk": "Accuracy and liability",
+  "category_market": {
+    "key": "ai_rcm",
+    "name": "AI in revenue cycle management",
+    "median_size_usd_b": 24.43,
+    "min_usd_b": 24.43,
+    "max_usd_b": 24.43,
+    "median_cagr_pct": 25.06,
+    "spread_x": 1.0,
+    "n_estimates": 1,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Globe Newswire (market report press release)",
+        "size_usd_b": 24.43,
+        "cagr_pct": 25.06,
+        "url": "https://finance.yahoo.com/healthcare/articles/ai-revenue-cycle-management-market-090600097.html"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.611,
+  "analogs": [
+    {
+      "key": "abridge",
+      "company": "Abridge",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "USD 300M Series E at USD 5.3B (Jun 2025, a16z); USD 316M extension in Apr 2026.",
+      "val_b": 5.3,
+      "as_of": "2026-04",
+      "does": "Turns clinical conversations into structured medical records.",
+      "how": "Ambient capture of doctor-patient conversation, then structured notes.",
+      "unique": "Multi-billion-dollar business in clinical documentation.",
+      "why_funded": "Clinician documentation burden is a measurable pain.",
+      "claim_id": "CLM-0291",
+      "source_ids": [
+        "SRC-0311",
+        "SRC-0312"
+      ],
+      "urls": [
+        "https://sacra.com/c/abridge/",
+        "https://thenextweb.com/news/vertical-ai-agriculture-next-10-billion-winner-after-harvey"
+      ]
+    },
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "direct",
+      "points": 17,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ],
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 58,
+    "size": 16,
+    "growth": 15,
+    "analog_proof": 17,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 53,
+      "share_doubled": 63
+    },
+    "single_estimate_haircut": true,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 32,
+    "by_part": {
+      "size": 9,
+      "growth": 0,
+      "analog_proof": 3,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior 'HC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 6,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "coding",
+    "icd",
+    "billing",
+    "documentation"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 16701,
+  "share_of_serviceable_for_100m_arr": 0.164,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0231",
+    "CLM-0291",
+    "CLM-0290"
+  ],
+  "source_ids": [
+    "SRC-0163",
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0311",
+    "SRC-0312"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "HC",
+  "market_rank": 17
+}

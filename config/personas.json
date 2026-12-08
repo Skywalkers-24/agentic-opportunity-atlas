@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "disclosure": "All 20 personas are lenses simulated by one model. Their agreement is correlated and is NOT statistical confidence.",
+  "personas": [
+    {"id": "P01", "name": "Pain owner", "focus": "severity, frequency, urgency"},
+    {"id": "P02", "name": "Economic buyer/CFO", "focus": "ROI, budget source, approval threshold"},
+    {"id": "P03", "name": "Daily operator", "focus": "usability, trust, workflow fit"},
+    {"id": "P04", "name": "Part-time solo founder", "focus": "build hours, support load, fit"},
+    {"id": "P05", "name": "AI systems engineer", "focus": "reliability, evaluation, data feasibility"},
+    {"id": "P06", "name": "B2B distribution specialist", "focus": "reachable buyers, channels"},
+    {"id": "P07", "name": "Procurement stakeholder", "focus": "security review, sales cycle"},
+    {"id": "P08", "name": "Skeptical seed investor", "focus": "evidence, growth logic, insight"},
+    {"id": "P09", "name": "Market researcher", "focus": "bottom-up size, segmentation"},
+    {"id": "P10", "name": "Defensibility strategist", "focus": "switching costs, data, integrations"},
+    {"id": "P11", "name": "Incumbent competitor", "focus": "cost to replicate or bundle"},
+    {"id": "P12", "name": "Unit-economics analyst", "focus": "margin, model costs, support"},
+    {"id": "P13", "name": "Customer-success operator", "focus": "onboarding, retention, bespoke risk"},
+    {"id": "P14", "name": "Security architect", "focus": "permissions, tenancy, abuse"},
+    {"id": "P15", "name": "Privacy/regulatory specialist", "focus": "regional constraints, liability"},
+    {"id": "P16", "name": "Industry practitioner", "focus": "domain realism, exceptions"},
+    {"id": "P17", "name": "Organizational adoption lead", "focus": "process change, champion risk"},
+    {"id": "P18", "name": "Five-year technology forecaster", "focus": "model progress, durable vs temporary gaps"},
+    {"id": "P19", "name": "Strategic acquirer/product leader", "focus": "build-vs-buy fit (speculative)"},
+    {"id": "P20", "name": "Adversarial reviewer", "focus": "strongest disconfirming evidence"}
+  ]
+}

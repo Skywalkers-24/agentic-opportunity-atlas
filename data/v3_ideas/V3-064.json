@@ -1,0 +1,377 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-064",
+  "title": "ServiceDesk AI",
+  "name": "IT service desk agent",
+  "upgrades": null,
+  "buyer": "IT teams at mid-size companies",
+  "agent_does": "resolves access, device and software requests end to end, and documents fixes",
+  "human_gate": "IT approves privileged actions",
+  "revolution": "Most IT tickets close without a person, as Gartner predicts for 2029.",
+  "biggest_risk": "ServiceNow bundles agents",
+  "price_usd_month": 1500,
+  "themes": [
+    "it_operations"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "it service desk",
+    "helpdesk",
+    "it support",
+    "ticket"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "ServiceNow and Microsoft",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "itsm",
+    "name": "IT service management",
+    "median": 13.15,
+    "min": 10.96,
+    "max": 14.36,
+    "n": 4,
+    "spread_x": 1.3,
+    "cagr_median": 16.14,
+    "conservative": false,
+    "size_used": 13.15,
+    "cagr_used": 16.14,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 12.84,
+        "cagr_pct": 16.38,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/information-technology-service-management-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 13.46,
+        "cagr_pct": 16.67,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/de/report/information-technology-service-management-market"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 14.36,
+        "cagr_pct": 13.9,
+        "forecast_period": "2025-2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/it-service-management-itsm-global-market-report"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2026,
+        "size_usd_b": 10.96,
+        "cagr_pct": 15.9,
+        "forecast_period": "2026-2031",
+        "url": "https://www.marketsandmarkets.com/Market-Reports/it-service-management-itsm-market-232882076.html"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151232"
+  ],
+  "analogs": [
+    {
+      "key": "glean",
+      "company": "Glean",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "exit": false,
+      "as_of": "2026",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ],
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ]
+    },
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    }
+  ],
+  "predictions_support": [],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "it service desk",
+      "helpdesk",
+      "it support",
+      "ticket"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "IT service management: USD 13.15B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 16.14% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Sierra (adjacent): USD 950M at USD 15.8B, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 86.6,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.3,
+    "judgments_one_notch_worse": 79.7
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior DEV with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0359",
+    "CLM-0280",
+    "CLM-0278",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0292",
+    "SRC-0293",
+    "SRC-0294",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0505",
+    "SRC-0506",
+    "SRC-0507",
+    "SRC-0508",
+    "SRC-0783",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 116
+}

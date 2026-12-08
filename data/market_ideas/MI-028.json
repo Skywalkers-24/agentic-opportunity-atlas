@@ -1,0 +1,234 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-028",
+  "title": "CashMatch",
+  "name": "Payment-to-invoice matching for SMBs",
+  "rewrites": "IDEA-028",
+  "buyer": "Finance teams at small and mid-size companies",
+  "agent_does": "matches bank credits to open invoices, explains breaks and proposes entries",
+  "human_gate": "an accountant approves",
+  "wedge_vs_analog": "Rillet (USD 1B) and Basis (USD 1.15B) prove the buyer. Cash application is a clear sub-task.",
+  "price_usd_month": 149,
+  "biggest_risk": "ERP and bank feeds add matching",
+  "category_market": {
+    "key": "ar",
+    "name": "Accounts receivable automation",
+    "median_size_usd_b": 4.84,
+    "min_usd_b": 3.0,
+    "max_usd_b": 12.6,
+    "median_cagr_pct": 13.31,
+    "spread_x": 4.2,
+    "n_estimates": 4,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 4.88,
+        "cagr_pct": 13.42,
+        "url": "https://www.fortunebusinessinsights.com/accounts-receivable-automation-market-116151"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 4.8,
+        "cagr_pct": 13.2,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounts-receivable-automation-market-report"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 12.6,
+        "cagr_pct": 13.6,
+        "url": "https://www.verifiedmarketresearch.com/product/accounts-receivable-automation-market/"
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 3.0,
+        "cagr_pct": 9.34,
+        "url": "https://www.imarcgroup.com/accounts-receivable-automation-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.242,
+  "analogs": [
+    {
+      "key": "rillet",
+      "company": "Rillet",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "as_of": "2026-08",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ]
+    },
+    {
+      "key": "basis",
+      "company": "Basis",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 100M Series B at USD 1.15B, Feb 2026 (Accel and GV per Business Wire; one source names a16z, so the lead is reported inconsistently).",
+      "val_b": 1.15,
+      "as_of": "2026-02",
+      "does": "AI agent platform for accounting firms across accounting, tax and audit.",
+      "how": "Deploys agents that do the firm's close, tax and audit tasks end to end.",
+      "unique": "Sold to accounting firms (the labour pool) rather than to the finance teams they serve.",
+      "why_funded": "Accounting firms are adopting agents for routine work; the round was described as the first pure-play AI accounting unicorn.",
+      "claim_id": "CLM-0275",
+      "source_ids": [
+        "SRC-0287",
+        "SRC-0288"
+      ],
+      "urls": [
+        "https://www.businesswire.com/news/home/20260224020999/en/Basis-Raises-$100M-at-a-$1.15B-Valuation-as-Accounting-Firms-Adopt-End-to-End-Agents-Across-Accounting-Tax-and-Audit",
+        "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 42,
+    "size": 6,
+    "growth": 9,
+    "analog_proof": 8,
+    "yc_demand": 8,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 42,
+      "share_doubled": 47
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 48,
+    "by_part": {
+      "size": 19,
+      "growth": 6,
+      "analog_proof": 12,
+      "yc_demand": 7,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 2,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 0.33,
+    "peers": [
+      {
+        "name": "End Close",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI powered reconciliation for high-volume payments companies",
+        "source": "YC"
+      },
+      {
+        "name": "Paysaction",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Accelerate your accounts receivable collection through instant payment splits",
+        "source": "Antler"
+      },
+      {
+        "name": "Blixo",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Accounts receivable automation to help companies get paid faster ",
+        "source": "YC"
+      },
+      {
+        "name": "Toku",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Account Receivables Platform for Latin American Enterprises",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": null,
+    "basis": "carried over from the earlier evaluation of IDEA-028; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": null,
+      "budget_payment": null,
+      "solo_feasibility": 6,
+      "distribution": null,
+      "unit_economics": 5,
+      "differentiation": 2,
+      "technical_feasibility": 7,
+      "expansion": 4
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "End Close",
+      "cohort": "YC Winter 2026",
+      "one_liner": "AI powered reconciliation for high-volume payments companies"
+    },
+    {
+      "name": "Paysaction",
+      "cohort": "Antler 2023",
+      "one_liner": "Accelerate your accounts receivable collection through instant payment splits"
+    }
+  ],
+  "keywords": [
+    "reconciliation",
+    "receivable",
+    "invoice",
+    "payment"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.413,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0235",
+    "CLM-0274",
+    "CLM-0275"
+  ],
+  "source_ids": [
+    "SRC-0174",
+    "SRC-0175",
+    "SRC-0176",
+    "SRC-0177",
+    "SRC-0285",
+    "SRC-0286",
+    "SRC-0287",
+    "SRC-0288"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 74
+}

@@ -1,0 +1,349 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-021",
+  "title": "CallSim",
+  "name": "Test simulation for voice agents",
+  "rewrites": "IDEA-021",
+  "buyer": "Teams shipping voice agents",
+  "agent_does": "simulates callers, accents and interruptions, scores outcomes and flags regressions before release",
+  "human_gate": "the release owner approves",
+  "wedge_vs_analog": "Voice-agent platforms are scaling fast (ElevenLabs USD 11B, Vapi about USD 500M). Testing is the missing layer, as Braintrust is for text agents.",
+  "price_usd_month": 199,
+  "biggest_risk": "Voice platforms ship their own testing",
+  "category_market": {
+    "key": "voice",
+    "name": "AI voice agents",
+    "median_size_usd_b": 2.5,
+    "min_usd_b": 2.32,
+    "max_usd_b": 3.0,
+    "median_cagr_pct": 39.0,
+    "spread_x": 1.3,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 2.5,
+        "cagr_pct": 39.0,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-voice-agents-market-report"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 2.32,
+        "cagr_pct": 42.0,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/voice-agents-market-174295232.html"
+      },
+      {
+        "publisher": "Astute Analytica",
+        "size_usd_b": 3.0,
+        "cagr_pct": 31.1,
+        "url": "https://www.astuteanalytica.com/ja/industry-report/ai-voice-agent-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.125,
+  "analogs": [
+    {
+      "key": "vapi",
+      "company": "Vapi",
+      "relevance": "adjacent",
+      "points": 6,
+      "funding": "USD 50M Series B at about USD 500M, May 2026, led by Peak XV.",
+      "val_b": 0.5,
+      "as_of": "2026-05",
+      "does": "Voice-agent developer platform.",
+      "how": "Infrastructure for building phone agents; chosen by Amazon Ring over 40 rivals.",
+      "unique": "Developer-first voice agent stack.",
+      "why_funded": "Enterprise voice-agent rollouts.",
+      "claim_id": "CLM-0298",
+      "source_ids": [
+        "SRC-0322"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/"
+      ]
+    },
+    {
+      "key": "elevenlabs",
+      "company": "ElevenLabs",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 500M at USD 11B, Feb 2026; USD 300M tender at USD 22B, Sep 2026.",
+      "val_b": 11.0,
+      "as_of": "2026-02",
+      "does": "Voice AI: speech synthesis and conversational voice agents.",
+      "how": "Models plus an agent platform.",
+      "unique": "Quality voice models with a large developer base; over USD 500M ARR in early 2026.",
+      "why_funded": "Voice is the interface for support, sales and media.",
+      "claim_id": "CLM-0297",
+      "source_ids": [
+        "SRC-0320",
+        "SRC-0321"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation",
+        "https://www.unite.ai/elevenlabs-closes-300m-employee-tender-offer-at-22b-valuation/"
+      ]
+    },
+    {
+      "key": "braintrust",
+      "company": "Braintrust",
+      "relevance": "adjacent",
+      "points": 6,
+      "funding": "USD 80M Series B at USD 800M post-money, Feb 2026, led by Iconiq with a16z and Greylock.",
+      "val_b": 0.8,
+      "as_of": "2026-02",
+      "does": "Evaluation and observability platform for AI applications.",
+      "how": "Captures agent traces, runs automated evals in CI and can block a merge when evals fail (company-reported), plus production monitoring.",
+      "unique": "Evals, traces and release gating in one workflow, aimed at teams shipping agents.",
+      "why_funded": "Press frames it as the observability layer for AI quality; Gartner (via MarkTechPost) expects LLM observability in half of GenAI deployments by 2028.",
+      "claim_id": "CLM-0271",
+      "source_ids": [
+        "SRC-0281",
+        "SRC-0282"
+      ],
+      "urls": [
+        "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
+        "https://thereliabilitylayer.substack.com/p/the-reliability-layer-has-a-map-now"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 64,
+    "size": 6,
+    "growth": 15,
+    "analog_proof": 12,
+    "yc_demand": 15,
+    "ai_shift": 12,
+    "whitespace": 4,
+    "sensitivity": {
+      "share_halved": 60,
+      "share_doubled": 69
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": true,
+  "gap_to_threshold": {
+    "points_missing": 26,
+    "by_part": {
+      "size": 19,
+      "growth": 0,
+      "analog_proof": 8,
+      "yc_demand": 0,
+      "ai_shift": 3,
+      "whitespace": 6
+    }
+  },
+  "yc_signal": {
+    "yc_total": 15,
+    "yc_early": 3,
+    "yc_late": 12,
+    "antler": 2,
+    "recent": 14,
+    "rate_multiple": 2.91,
+    "early_per_batch": 0.38,
+    "late_per_batch": 1.09,
+    "active_share": 0.87,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Rezora IO",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Shopify for AI voice agents: home services live in 10 minutes",
+        "source": "YC"
+      },
+      {
+        "name": "Samora AI",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Multilingual voice agents that outperform humans",
+        "source": "YC"
+      },
+      {
+        "name": "Talking Computers",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Real-time interaction models for voice agents",
+        "source": "YC"
+      },
+      {
+        "name": "Acrely",
+        "cohort": "Summer 2025",
+        "status": "Inactive",
+        "one_liner": "Enterprise Voice Agents",
+        "source": "YC"
+      },
+      {
+        "name": "Aivot Labs",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Aivot Labs builds AI-powered voice agents and intelligence tools to automate and optimize healthcare phone communication.",
+        "source": "Antler"
+      },
+      {
+        "name": "Flowtel",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "The AI Voice agents for hotels",
+        "source": "YC"
+      },
+      {
+        "name": "Roark",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Test, monitor, and improve your voice agents",
+        "source": "YC"
+      },
+      {
+        "name": "Cekura",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Voice AI and Chat AI agents: Testing and Observability",
+        "source": "YC"
+      },
+      {
+        "name": "Coval",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Simulation & Evaluation that scales voice and chat AI agents",
+        "source": "YC"
+      },
+      {
+        "name": "Hamming AI",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Complete QA platform for voice agents",
+        "source": "YC"
+      },
+      {
+        "name": "LemonSlice",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Give your voice agents a face",
+        "source": "YC"
+      },
+      {
+        "name": "Marr Labs",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI-voice agents that are indistinguishable from humans.",
+        "source": "YC"
+      },
+      {
+        "name": "fixa",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Fix your voice agents faster",
+        "source": "YC"
+      },
+      {
+        "name": "Contour",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI voice agents for healthcare operational calls",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 47.0,
+    "basis": "carried over from the earlier evaluation of IDEA-021; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 5,
+      "differentiation": 0,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 14,
+  "lookalikes": [
+    {
+      "name": "LemonSlice",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Give your voice agents a face"
+    },
+    {
+      "name": "Marr Labs",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI-voice agents that are indistinguishable from humans."
+    },
+    {
+      "name": "Coval",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Simulation & Evaluation that scales voice and chat AI agents"
+    },
+    {
+      "name": "Hamming AI",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Complete QA platform for voice agents"
+    },
+    {
+      "name": "fixa",
+      "cohort": "YC Fall 2024",
+      "one_liner": "Fix your voice agents faster"
+    },
+    {
+      "name": "Cekura",
+      "cohort": "YC Fall 2024",
+      "one_liner": "Voice AI and Chat AI agents: Testing and Observability"
+    },
+    {
+      "name": "Flowtel",
+      "cohort": "YC Winter 2025",
+      "one_liner": "The AI Voice agents for hotels"
+    },
+    {
+      "name": "Roark",
+      "cohort": "YC Winter 2025",
+      "one_liner": "Test, monitor, and improve your voice agents"
+    }
+  ],
+  "keywords": [
+    "voice agent",
+    "testing",
+    "simulation",
+    "voice"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 0.8,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0262",
+    "CLM-0298",
+    "CLM-0297",
+    "CLM-0271"
+  ],
+  "source_ids": [
+    "SRC-0256",
+    "SRC-0257",
+    "SRC-0258",
+    "SRC-0281",
+    "SRC-0282",
+    "SRC-0320",
+    "SRC-0321",
+    "SRC-0322"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 5
+}

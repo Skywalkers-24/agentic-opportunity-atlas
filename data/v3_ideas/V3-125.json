@@ -1,0 +1,375 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-125",
+  "title": "SupplierOnboard",
+  "name": "Supplier onboarding and compliance agent",
+  "upgrades": "MI-081",
+  "buyer": "Procurement and compliance teams",
+  "agent_does": "collects supplier documents, verifies them, screens sanctions and ESG data and chases expiries",
+  "human_gate": "procurement approves",
+  "revolution": "New suppliers are ready to buy from in days.",
+  "biggest_risk": "Suites bundle it",
+  "price_usd_month": 1500,
+  "themes": [
+    "procurement",
+    "compliance_risk"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "supplier",
+    "onboarding",
+    "compliance",
+    "vendor"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "procurement suites",
+    "regulation": "supply chain due diligence laws"
+  },
+  "market": {
+    "key": "procure",
+    "name": "Procurement software",
+    "median": 8.88,
+    "min": 8.3,
+    "max": 10.1,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 10.0,
+    "conservative": false,
+    "size_used": 8.88,
+    "cagr_used": 10.0,
+    "estimates": [
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 8.88,
+        "cagr_pct": 8.05,
+        "url": "https://www.imarcgroup.com/procurement-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 10.1,
+        "cagr_pct": 10.0,
+        "url": "https://www.grandviewresearch.com/industry-analysis/procurement-software-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Expert Market Research",
+        "size_usd_b": 8.3,
+        "cagr_pct": 12.0,
+        "url": "https://www.expertmarketresearch.com/reports/procurement-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "regtech"
+  ],
+  "labor": [],
+  "occupations": [
+    "131023"
+  ],
+  "analogs": [
+    {
+      "key": "omnea",
+      "company": "Omnea",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 50M Series B (Sep 2025) after USD 20M Series A.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-09",
+      "does": "AI-native procurement intake and orchestration.",
+      "how": "Intake plus supplier risk inside each request.",
+      "unique": "London-based challenger to Zip.",
+      "why_funded": "Same intake thesis.",
+      "urls": [
+        "https://www.omnea.co/resource/series-b-announcement"
+      ],
+      "claim_id": "CLM-0302",
+      "source_ids": [
+        "SRC-0327"
+      ]
+    },
+    {
+      "key": "zip",
+      "company": "Zip",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 371M raised; USD 190M Series D at USD 2.2B (Oct 2024).",
+      "val_b": 2.2,
+      "exit": false,
+      "as_of": "2024-10",
+      "does": "Procurement orchestration platform.",
+      "how": "Intake-to-pay workflow with approvals, vendor and contract steps.",
+      "unique": "Single intake front door for purchase requests; launched AI contract orchestration.",
+      "why_funded": "Procurement teams lack one place to start a purchase.",
+      "urls": [
+        "https://ziphq.com/about",
+        "https://raindrop.com/zip-alternatives/"
+      ],
+      "claim_id": "CLM-0301",
+      "source_ids": [
+        "SRC-0325",
+        "SRC-0326"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_20",
+    "b1_25",
+    "b1_26"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "supplier",
+      "onboarding",
+      "compliance",
+      "vendor"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Procurement software: USD 8.88B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Zip (adjacent): USD 371M raised; USD 190M Series D at USD 2.2B (Oct 2024)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 88.1,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.7,
+    "judgments_one_notch_worse": 80.1
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "carried over from MI-081 (category prior 'SC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0245",
+    "CLM-0302",
+    "CLM-0301",
+    "CLM-0454",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0205",
+    "SRC-0206",
+    "SRC-0207",
+    "SRC-0325",
+    "SRC-0326",
+    "SRC-0327",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0768",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 89
+}

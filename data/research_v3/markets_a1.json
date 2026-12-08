@@ -1,0 +1,186 @@
+{
+  "agent": "A1",
+  "retrieved": "2026-11-21",
+  "markets": [
+    {
+      "key": "ai_healthcare",
+      "name": "AI in healthcare",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 39.34, "cagr_pct": 43.96, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/industry-reports/artificial-intelligence-in-healthcare-market-100534"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 36.7, "cagr_pct": 38.9, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-healthcare-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 9.8, "cagr_pct": 24.0, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/artifical-intelligence-healthcare-market"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 15.4, "cagr_pct": 17.2, "forecast_period": "to 2033", "url": "https://www.verifiedmarketresearch.com/product/artificial-intelligence-ai-in-healthcare-market/"}
+      ]
+    },
+    {
+      "key": "ambient_scribe",
+      "name": "AI medical scribe or ambient clinical documentation",
+      "estimates": [
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 0.98, "cagr_pct": 21.46, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/ai-in-clinical-documentation-market"},
+        {"publisher": "Towards Healthcare", "base_year": 2025, "size_usd_b": 1.39, "cagr_pct": 20.48, "forecast_period": "2026-2035", "url": "https://www.towardshealthcare.com/insights/ai-in-medical-scribing-market-sizing"},
+        {"publisher": "Credence Research", "base_year": 2025, "size_usd_b": 1.1, "cagr_pct": 18.0, "forecast_period": "2026-2035", "url": "https://www.credenceresearch.com/report/ambient-ai-medical-scribe-market"},
+        {"publisher": "Market.us", "base_year": 2025, "size_usd_b": 2.1, "cagr_pct": 31.5, "forecast_period": "2026-2035", "url": "https://media.market.us/ai-in-medical-scribing-market-news/"}
+      ]
+    },
+    {
+      "key": "medical_coding",
+      "name": "medical coding (software and outsourced services)",
+      "estimates": [
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 24.41, "cagr_pct": 8.49, "forecast_period": "to 2034", "url": "https://www.precedenceresearch.com/medical-coding-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 42.13, "cagr_pct": 9.2, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/medical-coding-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 24.83, "cagr_pct": 9.34, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/medical-coding-market"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 31.17, "cagr_pct": 8.1, "forecast_period": "to 2033", "url": "https://www.verifiedmarketresearch.com/product/medical-coding-market/"}
+      ]
+    },
+    {
+      "key": "healthcare_bpo",
+      "name": "healthcare BPO or healthcare outsourcing",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 396.8, "cagr_pct": 7.5, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/healthcare-bpo-market-114306"},
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 421.24, "cagr_pct": 9.8, "forecast_period": "2026-2031", "url": "https://www.marketsandmarkets.com/Market-Reports/healthcare-outsourcing-bpo-market-472.html"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 407.65, "cagr_pct": 10.12, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/de/industry-reports/global-healthcare-bpo-market-industry"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 34.9, "cagr_pct": 6.84, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/healthcare-bpo-market"}
+      ]
+    },
+    {
+      "key": "healthcare_claims_mgmt",
+      "name": "healthcare claims management",
+      "estimates": [
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 27.72, "cagr_pct": 16.05, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/healthcare-claims-management-market"},
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 52.33, "cagr_pct": 24.7, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/healthcare-claims-management-market-106926"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 27.03, "cagr_pct": 16.02, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/healthcare-claims-management-market"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 35.738, "cagr_pct": 19.42, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/horizon/outlook/healthcare-claims-management-market-size/global"}
+      ]
+    },
+    {
+      "key": "ai_drug_discovery",
+      "name": "AI in drug discovery",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 4.46, "cagr_pct": 12.2, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-in-drug-discovery-market-105354"},
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 3.92, "cagr_pct": 28.1, "forecast_period": "2026-2031", "url": "https://www.marketsandmarkets.com/Market-Reports/ai-in-drug-discovery-market-151193446.html"},
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 3.1, "cagr_pct": 30.5, "forecast_period": "2026-2035", "url": "https://www.gminsights.com/industry-analysis/ai-in-drug-discovery-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 2.2, "cagr_pct": 22.7, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/ai-in-drug-discovery-market"}
+      ]
+    },
+    {
+      "key": "ai_clinical_trials",
+      "name": "AI in clinical trials",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 3.8, "cagr_pct": 39.14, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-in-clinical-trials-market-114081"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 2.6, "cagr_pct": 25.66, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/ai-in-clinical-trials-market"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 2.8, "cagr_pct": 22.1, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-based-clinical-trials-solution-provider-market"},
+        {"publisher": "Expert Market Research", "base_year": 2025, "size_usd_b": 2.34, "cagr_pct": 14.0, "forecast_period": "2026-2035", "url": "https://www.expertmarketresearch.com/reports/ai-in-clinical-trials-market"}
+      ]
+    },
+    {
+      "key": "pharmacovigilance",
+      "name": "pharmacovigilance",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 9.35, "cagr_pct": 14.69, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/pharmacovigilance-pv-market-102746"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 8.6, "cagr_pct": 5.6, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/pharmacovigilance-industry"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 9.2, "cagr_pct": 7.1, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/pharmacovigilance-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 9.35, "cagr_pct": 11.78, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/pharmacovigilance-pv-market"}
+      ]
+    },
+    {
+      "key": "ai_insurance",
+      "name": "AI in insurance",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 10.36, "cagr_pct": 35.7, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-in-insurance-market-114760"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 19.6, "cagr_pct": 34.2, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/ai-in-insurance-market"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 9.0, "cagr_pct": 27.0, "forecast_period": "to 2033", "url": "https://www.verifiedmarketresearch.com/product/ai-in-insurance-market/"},
+        {"publisher": "Market Research Future", "base_year": 2025, "size_usd_b": 20.9, "cagr_pct": 31.5, "forecast_period": "2026-2035", "url": "https://www.marketresearchfuture.com/de/reports/ai-in-insurance-market-8465"}
+      ]
+    },
+    {
+      "key": "insurance_fraud",
+      "name": "insurance fraud detection",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 6.46, "cagr_pct": 24.9, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/insurance-fraud-detection-market-114508"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 6.9, "cagr_pct": 25.2, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/insurance-fraud-detection-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 7.17, "cagr_pct": 18.87, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/insurance-fraud-detection-market"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 4.64, "cagr_pct": 24.9, "forecast_period": "to 2033", "url": "https://www.verifiedmarketresearch.com/product/insurance-fraud-detection-market/"}
+      ]
+    },
+    {
+      "key": "ai_bfsi",
+      "name": "AI in banking or BFSI",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 35.4, "cagr_pct": 32.33, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-in-banking-market-109322"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 31.29, "cagr_pct": 32.6, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/artificial-intelligence-in-banking-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 32.7, "cagr_pct": 27.64, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/artificial-intelligence-in-bfsi-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 101.2, "cagr_pct": 38.5, "forecast_period": "to 2030", "url": "https://www.thebusinessresearchcompany.com/report/ai-in-bfsi-global-market-report"}
+      ]
+    },
+    {
+      "key": "regtech",
+      "name": "RegTech",
+      "estimates": [
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 24.3, "cagr_pct": 21.1, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/regulatory-technology-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 20.67, "cagr_pct": 16.37, "forecast_period": "to 2030", "url": "https://www.mordorintelligence.com/industry-reports/global-regtech-industry"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 19.71, "cagr_pct": 22.6, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/regtech-in-finance-market"},
+        {"publisher": "Polaris Market Research", "base_year": 2025, "size_usd_b": 17.12, "cagr_pct": 21.5, "forecast_period": "2026-2034", "url": "https://www.polarismarketresearch.com/industry-analysis/regtech-market"}
+      ]
+    },
+    {
+      "key": "debt_collection_sw",
+      "name": "debt collection software",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 5.98, "cagr_pct": 9.72, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/debt-collection-software-market-102966"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 5.23, "cagr_pct": 6.24, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/debt-collection-software-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 5.3, "cagr_pct": 6.48, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/debt-collection-software-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 5.93, "cagr_pct": 9.76, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/debt-collection-software-market"}
+      ]
+    },
+    {
+      "key": "ediscovery",
+      "name": "eDiscovery",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 18.73, "cagr_pct": 10.49, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/industry-reports/ediscovery-market-101503"},
+        {"publisher": "Emergen Research", "base_year": 2025, "size_usd_b": 16.0, "cagr_pct": 9.5, "forecast_period": "2026-2035", "url": "https://www.emergenresearch.com/jp/industry-report/ediscovery-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 15.16, "cagr_pct": 10.9, "forecast_period": "to 2030", "url": "https://www.thebusinessresearchcompany.com/report/ediscovery-global-market-report"},
+        {"publisher": "ComplexDiscovery", "base_year": 2025, "size_usd_b": 19.61, "cagr_pct": 7.44, "forecast_period": "2025-2030", "url": "https://edrm.net/2026/07/complete-look-complexdiscovery-ous-2025-to-2030-ediscovery-market-size-mashup/"}
+      ]
+    },
+    {
+      "key": "legal_tech",
+      "name": "legal technology",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 33.97, "cagr_pct": 9.9, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/legal-technology-market-109527"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 34.15, "cagr_pct": 13.22, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/de/industry-reports/global-legal-tech-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 31.78, "cagr_pct": 11.3, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/legal-technology-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 29.81, "cagr_pct": 9.42, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/legal-technology-market"}
+      ]
+    },
+    {
+      "key": "ai_hr",
+      "name": "AI in HR or human resources",
+      "estimates": [
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 4.0, "cagr_pct": 25.79, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/ai-in-human-resource-management-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 8.16, "cagr_pct": 15.94, "forecast_period": "2025-2034", "url": "https://www.precedenceresearch.com/artificial-intelligence-in-hr-market"},
+        {"publisher": "Emergen Research", "base_year": 2025, "size_usd_b": 3.33, "cagr_pct": 21.4, "forecast_period": "2026-2035", "url": "https://www.emergenresearch.com/jp/industry-report/ai-in-hr-market"},
+        {"publisher": "Spherical Insights", "base_year": 2025, "size_usd_b": 8.25, "cagr_pct": 16.1, "forecast_period": "2026-2035", "url": "https://www.sphericalinsights.com/reports/artificial-intelligence-hr-market"}
+      ]
+    },
+    {
+      "key": "ai_government",
+      "name": "AI in government or public sector",
+      "estimates": [
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 19.7, "cagr_pct": 19.4, "forecast_period": "2026-2035", "url": "https://www.gminsights.com/industry-analysis/ai-in-government-and-public-services-market"},
+        {"publisher": "Grand View Research", "base_year": 2024, "size_usd_b": 22.4, "cagr_pct": 17.8, "forecast_period": "2025-2033", "url": "https://www.grandviewresearch.com/industry-analysis/ai-government-public-services-market-report"},
+        {"publisher": "Next Move Strategy Consulting", "base_year": 2025, "size_usd_b": 26.37, "cagr_pct": 17.8, "forecast_period": "2026-2035", "url": "https://www.nextmsc.com/report/ai-public-sector-market-ic5120"}
+      ]
+    },
+    {
+      "key": "ai_real_estate",
+      "name": "AI in real estate",
+      "estimates": [
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 301.58, "cagr_pct": 33.9, "forecast_period": "to 2030", "url": "https://thebusinessresearchcompany.com/report/ai-in-real-estate-global-market-report"},
+        {"publisher": "Maximize Market Research", "base_year": 2025, "size_usd_b": 402.19, "cagr_pct": 30.0, "forecast_period": "2025-2032", "url": "https://0e190a550a8c4c8c4b93-fcd009c875a5577fd4fe2f5b7e3bf4eb.ssl.cf2.rackcdn.com/EINPresswire-900205334-artificial-intelligence-ai-in-real-estate-market-size-to-surpass-usd-3286-78-billion-by-2032-maximize-market-research-1.pdf"},
+        {"publisher": "Stratistics MRC", "base_year": 2026, "size_usd_b": 6.2, "cagr_pct": 16.5, "forecast_period": "2026-2034", "url": "https://pdf.marketpublishers.com/stratistics/ai-in-real-estate-strat.pdf"},
+        {"publisher": "KnowSource", "base_year": 2026, "size_usd_b": 0.6, "cagr_pct": 12.9, "forecast_period": "2026-2031", "url": "https://pdf.marketpublishers.com/knowsource/artificial-intelligence-ai-in-real-estate-market-knowsource.pdf"}
+      ]
+    }
+  ],
+  "not_found": []
+}

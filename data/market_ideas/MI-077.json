@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-077",
+  "title": "DepBot",
+  "name": "Dependency upgrade agent",
+  "rewrites": null,
+  "buyer": "Backend teams",
+  "agent_does": "upgrades packages, fixes breaking changes and opens pull requests with notes",
+  "human_gate": "a developer merges",
+  "wedge_vs_analog": "No funded analog with a verified figure was found this session.",
+  "price_usd_month": 99,
+  "biggest_risk": "Renovate and Dependabot are free",
+  "category_market": {
+    "key": "aicode",
+    "name": "AI code generation and assistants",
+    "median_size_usd_b": 7.88,
+    "min_usd_b": 5.2,
+    "max_usd_b": 8.5,
+    "median_cagr_pct": 27.0,
+    "spread_x": 1.6,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 5.2,
+        "cagr_pct": 27.0,
+        "url": "https://www.emergenresearch.com/industry-report/ai-code-generation-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.88,
+        "cagr_pct": 27.57,
+        "url": "https://www.fortunebusinessinsights.com/ai-code-tools-market-111725"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 8.5,
+        "cagr_pct": 22.5,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-code-assistants-market-report"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.394,
+  "analogs": [],
+  "market_score": {
+    "total": 40,
+    "size": 11,
+    "growth": 15,
+    "analog_proof": 0,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 35,
+      "share_doubled": 45
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 50,
+    "by_part": {
+      "size": 14,
+      "growth": 0,
+      "analog_proof": 20,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "ai_share": 0.0,
+    "peers": [
+      {
+        "name": "Infield",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "Safer, faster dependency upgrades",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior 'DEV' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 6,
+      "distribution": 6,
+      "unit_economics": 7,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "dependency",
+    "upgrade",
+    "renovate",
+    "package"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.254,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0265"
+  ],
+  "source_ids": [
+    "SRC-0263",
+    "SRC-0264",
+    "SRC-0265"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DEV",
+  "market_rank": 77
+}

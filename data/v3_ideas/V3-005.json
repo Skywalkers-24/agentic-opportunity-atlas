@@ -1,0 +1,511 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-005",
+  "title": "ClinicLine",
+  "name": "Voice agent for patient access at clinics",
+  "upgrades": "MI-048",
+  "buyer": "Clinic and health-system access centres",
+  "agent_does": "answers and makes patient calls for scheduling, rescheduling, intake and reminders, and writes results into the EHR",
+  "human_gate": "staff handle escalations",
+  "revolution": "The front desk becomes software that never puts a patient on hold.",
+  "biggest_risk": "Crowded and voice minutes are costly",
+  "price_usd_month": 1200,
+  "themes": [
+    "healthcare_admin",
+    "customer_service"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "scheduling",
+    "patient",
+    "voice",
+    "appointment",
+    "clinic"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "low",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "EHR vendors and contact-centre platforms",
+    "regulation": "HIPAA; consent rules for calls"
+  },
+  "market": {
+    "key": "voice",
+    "name": "AI voice agents",
+    "median": 2.5,
+    "min": 2.32,
+    "max": 3.0,
+    "n": 3,
+    "spread_x": 1.3,
+    "cagr_median": 39.0,
+    "conservative": false,
+    "size_used": 2.5,
+    "cagr_used": 39.0,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 2.5,
+        "cagr_pct": 39.0,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-voice-agents-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 2.32,
+        "cagr_pct": 42.0,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/voice-agents-market-174295232.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Astute Analytica",
+        "size_usd_b": 3.0,
+        "cagr_pct": 31.1,
+        "url": "https://www.astuteanalytica.com/ja/industry-report/ai-voice-agent-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_healthcare"
+  ],
+  "labor": [],
+  "occupations": [
+    "434171",
+    "436013"
+  ],
+  "analogs": [
+    {
+      "key": "assort",
+      "company": "Assort Health",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 120M Series C (round size) at USD 1.2B valuation, Jun 2026, led by Menlo Ventures; total USD 222M",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026-06",
+      "does": "Specialty-specific voice AI agents that handle patient calls, scheduling, intake, referrals, refills and payments for practices.",
+      "how": "Its Synapse model learns specialty workflows across deployments and generates edge cases, tests and simulations; built on 190M patient interactions.",
+      "unique": "Proprietary specialty dataset: 190M patient interactions, 62,000 care protocols and 1.6M decision pathways.",
+      "why_funded": "Menlo cited category leadership, strong ROI and proven specialty-care results; company reports revenue up 20x in 15 months.",
+      "urls": [
+        "https://www.fiercehealthcare.com/ai-and-machine-learning/assort-health-scores-120m-series-c-scale-voice-ai-agent-platform-healthcare",
+        "https://ca.finance.yahoo.com/news/29-olds-ai-chatbot-scheduling-103000834.html",
+        "https://techcrunch.com/2025/08/26/assort-health-nabs-50m-to-automate-patient-phone-calls-sources-say"
+      ],
+      "claim_id": "CLM-0370",
+      "source_ids": [
+        "SRC-0543",
+        "SRC-0544",
+        "SRC-0545"
+      ]
+    },
+    {
+      "key": "hippocratic",
+      "company": "Hippocratic AI",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 126M Series C (round size) at USD 3.5B valuation, Nov 2025, led by Avenir Growth; total funding USD 404M",
+      "val_b": 3.5,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "Safety-focused generative AI agents for patient-facing, non-diagnostic clinical tasks for health systems, payers and pharma.",
+      "how": "Deploys AI agents that run patient interactions; company reports 1,000+ clinical use cases and 115M+ patient interactions with no safety issues.",
+      "unique": "Safety is the core pitch; Avenir says it became the safe choice for executives deploying healthcare AI agents.",
+      "why_funded": "Avenir cited category leadership and safety-earned trust after speaking with many customers; a16z cited rapid growth amid labor and patient access crisis.",
+      "urls": [
+        "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+        "https://www.businesswire.com/news/home/20251103432446/en/Hippocratic-AI-",
+        "https://www.fiercehealthcare.com/ai-and-machine-learning/hippocratic-ai-lands-126m-series-c-expand-patient-facing-ai-agents-fuel-ma"
+      ],
+      "claim_id": "CLM-0363",
+      "source_ids": [
+        "SRC-0521",
+        "SRC-0522",
+        "SRC-0523"
+      ]
+    },
+    {
+      "key": "notable_health",
+      "company": "Notable",
+      "relevance": "direct",
+      "points": 78,
+      "funding": "USD 100M Series B (round size) at USD 600M post-money, Nov 2021, led by ICONIQ Growth; no 2024 to 2026 round found",
+      "val_b": 0.6,
+      "exit": false,
+      "as_of": "2021-11",
+      "does": "AI platform automating health-system operations across patient access, revenue cycle, care operations and the contact center.",
+      "how": "Software scans EHRs and other apps for automatable workflows, then completes tasks like registration, prior authorization and patient outreach.",
+      "unique": "Company says it removes 700+ hours of admin work per clinician per year across hundreds of care sites.",
+      "why_funded": "Round followed rapid adoption across hundreds of care sites; ICONIQ cited reducing admin burden and the cost of care.",
+      "urls": [
+        "https://www.notablehealth.com/blog/notable-raises-series-b-to-expand-intelligent-automation-in-healthcare",
+        "https://techcrunch.com/2021/11/03/notable-which-makes-rpa-based-tools-to-speed-up-healthcare-admin-raises-100m-at-a-600m-valuation"
+      ],
+      "claim_id": "CLM-0374",
+      "source_ids": [
+        "SRC-0555",
+        "SRC-0556"
+      ]
+    },
+    {
+      "key": "elevenlabs",
+      "company": "ElevenLabs",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 500M at USD 11B, Feb 2026; USD 300M tender at USD 22B, Sep 2026.",
+      "val_b": 11.0,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "Voice AI: speech synthesis and conversational voice agents.",
+      "how": "Models plus an agent platform.",
+      "unique": "Quality voice models with a large developer base; over USD 500M ARR in early 2026.",
+      "why_funded": "Voice is the interface for support, sales and media.",
+      "urls": [
+        "https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation",
+        "https://www.unite.ai/elevenlabs-closes-300m-employee-tender-offer-at-22b-valuation/"
+      ],
+      "claim_id": "CLM-0297",
+      "source_ids": [
+        "SRC-0320",
+        "SRC-0321"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b1_36",
+    "b2_23",
+    "b2_24",
+    "b2_25",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 4,
+    "yc_late": 1,
+    "antler": 3,
+    "recent": 4,
+    "rate_multiple": 0.18,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.09,
+    "active_share": 0.8,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "scheduling",
+      "patient",
+      "voice",
+      "appointment",
+      "clinic"
+    ],
+    "ai_share": 0.6,
+    "peers": [
+      {
+        "name": "Alphagrid",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AlphaGrid helps pharma companies identify the right patients for a drug before clinical trials, improving trial success through a reusable drug-to-outcome intelligence platform.",
+        "source": "Antler"
+      },
+      {
+        "name": "HealthKey",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI-powered Patient Identification for Clinical Trials",
+        "source": "YC"
+      },
+      {
+        "name": "Fidari",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Fidari provides an integrated platform to enable comprehensive oncology care at home, covering the full patient journey from pre-diagnosis through survivorship. The patient will be welcomed and given personalized care powered by data collected from the clinics, research, and AI/machine learning.",
+        "source": "Antler"
+      },
+      {
+        "name": "Grapefruit Health",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "At Grapefruit Health we are addressing the massive staffing shortage in healthcare by creating the first national workforce composed completely of clinical students (ie. social work, pharmacy, pre-med, nursing, etc.). We recruit, train, and manage these students to perform work on behalf of healthcare organizations remotely through our proprietary software. These 1M students create the opportunity for 1B unique patient touch points, and save healthcare workers over 35M hours each year.",
+        "source": "Antler"
+      },
+      {
+        "name": "Simbie AI",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "We get patients to their next appointment",
+        "source": "YC"
+      },
+      {
+        "name": "Untether Labs",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Scheduling software for digital health clinics to do more with less.",
+        "source": "YC"
+      },
+      {
+        "name": "Argovox",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Voice AI agents for patient billing and collections",
+        "source": "YC"
+      },
+      {
+        "name": "BiggerPicture",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The freight appointment network for carriers, shippers and warehouses",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "AI voice agents: USD 2.5B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 39.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "7 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "5 YC + 3 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.18x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Assort Health (direct): USD 120M Series C (round size) at USD 1.2B valuation, Jun 2026, led by Menlo Ventures; total USD 222M"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "4 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "unit = low"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.8,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.8,
+    "judgments_one_notch_worse": 80.6
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "carried over from MI-048 (category prior 'HC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0262",
+    "CLM-0370",
+    "CLM-0363",
+    "CLM-0374",
+    "CLM-0297",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0469",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0256",
+    "SRC-0257",
+    "SRC-0258",
+    "SRC-0320",
+    "SRC-0321",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0521",
+    "SRC-0522",
+    "SRC-0523",
+    "SRC-0543",
+    "SRC-0544",
+    "SRC-0545",
+    "SRC-0555",
+    "SRC-0556",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 110
+}

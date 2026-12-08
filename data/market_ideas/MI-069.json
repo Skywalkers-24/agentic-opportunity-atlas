@@ -1,0 +1,288 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-069",
+  "title": "PolicyAnswer",
+  "name": "Cited answers from internal policies for regulated firms",
+  "rewrites": null,
+  "buyer": "Operations and compliance teams",
+  "agent_does": "answers staff questions from policy documents with citations and flags gaps",
+  "human_gate": "a policy owner approves changes",
+  "wedge_vs_analog": "Glean (USD 7.2B) sells general enterprise search. Regulated firms want answers tied to a policy version.",
+  "price_usd_month": 299,
+  "biggest_risk": "Glean and Microsoft cover search",
+  "category_market": {
+    "key": "agents",
+    "name": "AI agents",
+    "median_size_usd_b": 7.84,
+    "min_usd_b": 7.6,
+    "max_usd_b": 8.03,
+    "median_cagr_pct": 46.61,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 8.03,
+        "cagr_pct": 46.61,
+        "url": "https://www.fortunebusinessinsights.com/ai-agents-market-111574"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 7.84,
+        "cagr_pct": 46.3,
+        "url": "https://marketsandmarkets.com/Market-Reports/ai-agents-market-15761548.html"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 7.6,
+        "cagr_pct": 49.6,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-agents-market-report"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.392,
+  "analogs": [
+    {
+      "key": "glean",
+      "company": "Glean",
+      "relevance": "direct",
+      "points": 17,
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "as_of": "2026",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ],
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 63,
+    "size": 11,
+    "growth": 15,
+    "analog_proof": 17,
+    "yc_demand": 12,
+    "ai_shift": 4,
+    "whitespace": 4,
+    "sensitivity": {
+      "share_halved": 58,
+      "share_doubled": 68
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": true,
+  "gap_to_threshold": {
+    "points_missing": 27,
+    "by_part": {
+      "size": 14,
+      "growth": 0,
+      "analog_proof": 3,
+      "yc_demand": 3,
+      "ai_shift": 11,
+      "whitespace": 6
+    }
+  },
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 2,
+    "yc_late": 3,
+    "antler": 7,
+    "recent": 10,
+    "rate_multiple": 1.09,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.27,
+    "active_share": 0.4,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "CentralAgent",
+        "cohort": "Antler 2026",
+        "status": "unknown",
+        "one_liner": "CentralAgent autonomously tracks your company's domain knowledge to help your teams just like your principal engineer",
+        "source": "Antler"
+      },
+      {
+        "name": "Skillsync",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Search your agent session history",
+        "source": "YC"
+      },
+      {
+        "name": "NetRanks",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Data Layer for AI Search Visibility",
+        "source": "Antler"
+      },
+      {
+        "name": "RegDoor",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "RegDoor is building the agent to reinvent how companies navigate regulation and policy worldwide.",
+        "source": "Antler"
+      },
+      {
+        "name": "ReportsAI",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "The Ultimate AI-powered organizational knowledge management and reporting tool for impact-focused teams.",
+        "source": "Antler"
+      },
+      {
+        "name": "Infron",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Infron is an AI infrastructure platform that gives companies a single integration for inference, search, and training across 300 AI APIs—with intelligent routing, cost optimization, and enterprise security built-in.",
+        "source": "Antler"
+      },
+      {
+        "name": "Onyx",
+        "cohort": "Winter 2024",
+        "status": "Acquired",
+        "one_liner": "Open Source AI Chat",
+        "source": "YC"
+      },
+      {
+        "name": "Peec AI",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "We help companies rank higher in AI search results.",
+        "source": "Antler"
+      },
+      {
+        "name": "Reducto",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "The complete agentic document platform",
+        "source": "YC"
+      },
+      {
+        "name": "Zoltar Labs",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "AI-assisted CX tool built with your knowledge.",
+        "source": "YC"
+      },
+      {
+        "name": "Ardis AI",
+        "cohort": "Winter 2020",
+        "status": "Inactive",
+        "one_liner": "Transform your text data into a searchable knowledge graph",
+        "source": "YC"
+      },
+      {
+        "name": "Tactiq",
+        "cohort": "Antler 2020",
+        "status": "unknown",
+        "one_liner": "Capture remote meeting insights with ease, access these insights in your meeting knowledge base & share key items throughout your organization.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "category prior 'DOC' (agent judgment) with the crowding rule applied (10 look-alikes, penalty 2)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 2,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 10,
+  "lookalikes": [
+    {
+      "name": "Onyx",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Open Source AI Chat"
+    },
+    {
+      "name": "Reducto",
+      "cohort": "YC Winter 2024",
+      "one_liner": "The complete agentic document platform"
+    },
+    {
+      "name": "Skillsync",
+      "cohort": "YC Winter 2026",
+      "one_liner": "Search your agent session history"
+    },
+    {
+      "name": "CentralAgent",
+      "cohort": "Antler 2026",
+      "one_liner": "CentralAgent autonomously tracks your company's domain knowledge to help your teams just like your principal engineer"
+    },
+    {
+      "name": "Infron",
+      "cohort": "Antler 2024",
+      "one_liner": "Infron is an AI infrastructure platform that gives companies a single integration for inference, search, and training across 300 AI APIs—with intelligent routing, cost optimization, and enterprise security built-in."
+    },
+    {
+      "name": "NetRanks",
+      "cohort": "Antler 2025",
+      "one_liner": "Data Layer for AI Search Visibility"
+    },
+    {
+      "name": "Peec AI",
+      "cohort": "Antler 2024",
+      "one_liner": "We help companies rank higher in AI search results."
+    },
+    {
+      "name": "RegDoor",
+      "cohort": "Antler 2025",
+      "one_liner": "RegDoor is building the agent to reinvent how companies navigate regulation and policy worldwide."
+    }
+  ],
+  "keywords": [
+    "knowledge",
+    "policy",
+    "search",
+    "enterprise"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.255,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0251",
+    "CLM-0280"
+  ],
+  "source_ids": [
+    "SRC-0223",
+    "SRC-0224",
+    "SRC-0225",
+    "SRC-0293",
+    "SRC-0294"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DOC",
+  "market_rank": 8
+}

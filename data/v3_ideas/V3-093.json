@@ -1,0 +1,421 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-093",
+  "title": "PropertyOps",
+  "name": "Leasing and resident operations agent",
+  "upgrades": null,
+  "buyer": "Apartment and commercial property operators",
+  "agent_does": "answers leasing enquiries, books tours, handles maintenance requests and renewals, and chases rent",
+  "human_gate": "managers approve exceptions",
+  "revolution": "Property teams run more units per person.",
+  "biggest_risk": "EliseAI is ahead",
+  "price_usd_month": 1500,
+  "themes": [
+    "construction_real_estate",
+    "customer_service"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "property management",
+    "leasing",
+    "tenant",
+    "real estate"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "EliseAI and property systems",
+    "regulation": "fair housing rules"
+  },
+  "market": {
+    "key": "ai_real_estate",
+    "name": "AI in real estate",
+    "median": 153.89,
+    "min": 0.6,
+    "max": 402.19,
+    "n": 4,
+    "spread_x": 670.3,
+    "cagr_median": 23.25,
+    "conservative": true,
+    "size_used": 0.6,
+    "cagr_used": 12.9,
+    "estimates": [
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 301.58,
+        "cagr_pct": 33.9,
+        "forecast_period": "to 2030",
+        "url": "https://thebusinessresearchcompany.com/report/ai-in-real-estate-global-market-report"
+      },
+      {
+        "publisher": "Maximize Market Research",
+        "base_year": 2025,
+        "size_usd_b": 402.19,
+        "cagr_pct": 30.0,
+        "forecast_period": "2025-2032",
+        "url": "https://0e190a550a8c4c8c4b93-fcd009c875a5577fd4fe2f5b7e3bf4eb.ssl.cf2.rackcdn.com/EINPresswire-900205334-artificial-intelligence-ai-in-real-estate-market-size-to-surpass-usd-3286-78-billion-by-2032-maximize-market-research-1.pdf"
+      },
+      {
+        "publisher": "Stratistics MRC",
+        "base_year": 2026,
+        "size_usd_b": 6.2,
+        "cagr_pct": 16.5,
+        "forecast_period": "2026-2034",
+        "url": "https://pdf.marketpublishers.com/stratistics/ai-in-real-estate-strat.pdf"
+      },
+      {
+        "publisher": "KnowSource",
+        "base_year": 2026,
+        "size_usd_b": 0.6,
+        "cagr_pct": 12.9,
+        "forecast_period": "2026-2031",
+        "url": "https://pdf.marketpublishers.com/knowsource/artificial-intelligence-ai-in-real-estate-market-knowsource.pdf"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "119141"
+  ],
+  "analogs": [
+    {
+      "key": "eliseai",
+      "company": "EliseAI",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 350M Series F at USD 4B valuation, 29 Sep 2026, led by a16z and Bessemer; USD 2.2B 13 months earlier.",
+      "val_b": 4.0,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "AI that runs front-office and back-office work for apartment operators and medical practices.",
+      "how": "An AI teammate handles leasing conversations, maintenance requests and healthcare paperwork inside the customer's systems.",
+      "unique": "Same agent platform sold to housing and healthcare; disclosed about USD 200M revenue with the round (multiples.vc).",
+      "why_funded": "Repetitive operator work at scale; led by a16z and Bessemer; valuation nearly doubled in 13 months.",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/09/29/3370681/0/en/eliseai-raises-350-million-at-4-billion-valuation-to-bring-ai-deeper-into-housing-and-healthcare-operations.html",
+        "https://multiples.vc/private-comps/eliseai"
+      ],
+      "claim_id": "CLM-0432",
+      "source_ids": [
+        "SRC-0744",
+        "SRC-0745"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 1,
+    "yc_late": 4,
+    "antler": 2,
+    "recent": 6,
+    "rate_multiple": 2.91,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.36,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "property management",
+      "leasing",
+      "tenant",
+      "real estate"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Atlia",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "The AI-native property management company for short-term rentals",
+        "source": "YC"
+      },
+      {
+        "name": "Tire Swing",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Autonomous leasing and eligibility starting with affordable housing",
+        "source": "YC"
+      },
+      {
+        "name": "Wayline",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI operating system for multifamily leasing, maintenance, and…",
+        "source": "YC"
+      },
+      {
+        "name": "AskVinny",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Automating property management with AI agents, AskVinny is streamlining tenant-landlord interactions and enhancing service delivery in the real estate sector.",
+        "source": "Antler"
+      },
+      {
+        "name": "Tandem",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "AI-native office leasing broker",
+        "source": "YC"
+      },
+      {
+        "name": "Haven",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "AI workforce for property management",
+        "source": "YC"
+      },
+      {
+        "name": "GetSpaces",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "GetSpaces radically improves the commercial leasing journey by connecting spaces with businesses and on-boarding them to an end-to-end platform.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "AI in real estate: USD 0.6B used (lowest of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 12.9% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "5 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 95,
+      "abstained": false,
+      "evidence": "2.91x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "EliseAI (direct): USD 350M Series F at USD 4B valuation, 29 Sep 2026, led by a16z and Bessemer; USD 2.2B 13 months earlier."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "6 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 89.9,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.9,
+    "judgments_one_notch_worse": 81.3
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "category prior CX with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0336",
+    "CLM-0432",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0414",
+    "SRC-0415",
+    "SRC-0416",
+    "SRC-0417",
+    "SRC-0744",
+    "SRC-0745",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0783",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 43
+}

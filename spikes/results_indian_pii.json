@@ -1,0 +1,379 @@
+{
+ "n_lines": 5000,
+ "planted": 3048,
+ "seed": 20261121,
+ "corpus": "synthetic",
+ "results": [
+  {
+   "system": "validators",
+   "lines_per_sec": 140702,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 501,
+     "fn": 0,
+     "fp": 64,
+     "recall": 1.0,
+     "precision": 0.887
+    },
+    "PAN": {
+     "tp": 483,
+     "fn": 0,
+     "fp": 189,
+     "recall": 1.0,
+     "precision": 0.719
+    },
+    "GSTIN": {
+     "tp": 538,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 521,
+     "fn": 0,
+     "fp": 221,
+     "recall": 1.0,
+     "precision": 0.702
+    },
+    "UPI": {
+     "tp": 516,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "EMAIL": {
+     "tp": 489,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "validators_context",
+   "lines_per_sec": 120221,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 501,
+     "fn": 0,
+     "fp": 15,
+     "recall": 1.0,
+     "precision": 0.971
+    },
+    "PAN": {
+     "tp": 483,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "GSTIN": {
+     "tp": 538,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 521,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "UPI": {
+     "tp": 516,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "EMAIL": {
+     "tp": 489,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "validators_context_unseen_keys",
+   "lines_per_sec": 122352,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 501,
+     "fn": 0,
+     "fp": 64,
+     "recall": 1.0,
+     "precision": 0.887
+    },
+    "PAN": {
+     "tp": 483,
+     "fn": 0,
+     "fp": 189,
+     "recall": 1.0,
+     "precision": 0.719
+    },
+    "GSTIN": {
+     "tp": 538,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 521,
+     "fn": 0,
+     "fp": 221,
+     "recall": 1.0,
+     "precision": 0.702
+    },
+    "UPI": {
+     "tp": 516,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "EMAIL": {
+     "tp": 489,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "presidio_default",
+   "lines_per_sec": 592,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 0,
+     "fn": 198,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "PAN": {
+     "tp": 0,
+     "fn": 198,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "GSTIN": {
+     "tp": 0,
+     "fn": 216,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "PHONE": {
+     "tp": 214,
+     "fn": 0,
+     "fp": 187,
+     "recall": 1.0,
+     "precision": 0.534
+    },
+    "UPI": {
+     "tp": 0,
+     "fn": 207,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "EMAIL": {
+     "tp": 185,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "presidio_in",
+   "lines_per_sec": 574,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 28,
+     "recall": 1.0,
+     "precision": 0.876
+    },
+    "PAN": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 498,
+     "recall": 1.0,
+     "precision": 0.284
+    },
+    "GSTIN": {
+     "tp": 216,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 214,
+     "fn": 0,
+     "fp": 187,
+     "recall": 1.0,
+     "precision": 0.534
+    },
+    "UPI": {
+     "tp": 0,
+     "fn": 207,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "EMAIL": {
+     "tp": 185,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "presidio_in_threshold_0.5",
+   "lines_per_sec": 596,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 28,
+     "recall": 1.0,
+     "precision": 0.876
+    },
+    "PAN": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 74,
+     "recall": 1.0,
+     "precision": 0.728
+    },
+    "GSTIN": {
+     "tp": 216,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 0,
+     "fn": 214,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "UPI": {
+     "tp": 0,
+     "fn": 207,
+     "fp": 0,
+     "recall": 0.0,
+     "precision": null
+    },
+    "EMAIL": {
+     "tp": 185,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  },
+  {
+   "system": "validators_same_subset",
+   "lines_per_sec": 142459,
+   "per_entity": {
+    "AADHAAR": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 28,
+     "recall": 1.0,
+     "precision": 0.876
+    },
+    "PAN": {
+     "tp": 198,
+     "fn": 0,
+     "fp": 74,
+     "recall": 1.0,
+     "precision": 0.728
+    },
+    "GSTIN": {
+     "tp": 216,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "PHONE": {
+     "tp": 214,
+     "fn": 0,
+     "fp": 92,
+     "recall": 1.0,
+     "precision": 0.699
+    },
+    "UPI": {
+     "tp": 207,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "EMAIL": {
+     "tp": 185,
+     "fn": 0,
+     "fp": 0,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   }
+  }
+ ],
+ "presidio_default_entities": [
+  "AGE",
+  "CREDIT_CARD",
+  "CRYPTO",
+  "DATE_TIME",
+  "EMAIL",
+  "EMAIL_ADDRESS",
+  "IBAN_CODE",
+  "ID",
+  "IP_ADDRESS",
+  "LOCATION",
+  "MAC_ADDRESS",
+  "MEDICAL_LICENSE",
+  "NRP",
+  "ORGANIZATION",
+  "PERSON",
+  "PHONE_NUMBER",
+  "UK_NHS",
+  "URL",
+  "US_BANK_NUMBER",
+  "US_DRIVER_LICENSE",
+  "US_ITIN",
+  "US_PASSPORT",
+  "US_SSN",
+  "UUID"
+ ],
+ "presidio_in_recognizers_added": [
+  "InAadhaarRecognizer",
+  "InGstinRecognizer",
+  "InPanRecognizer",
+  "InPassportRecognizer",
+  "InVehicleRegistrationRecognizer",
+  "InVoterRecognizer"
+ ],
+ "presidio_eval_lines": 2000
+}

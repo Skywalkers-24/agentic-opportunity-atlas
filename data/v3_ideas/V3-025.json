@@ -1,0 +1,456 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-025",
+  "title": "CollectVoice",
+  "name": "Compliant voice collections agent",
+  "upgrades": "MI-065",
+  "buyer": "Lenders and collection agencies",
+  "agent_does": "calls borrowers within allowed hours, negotiates plans within limits, records promises and routes disputes",
+  "human_gate": "compliance sets scripts and limits",
+  "revolution": "Collections become consistent, compliant and available in every language.",
+  "biggest_risk": "Strict conduct rules",
+  "price_usd_month": 3000,
+  "themes": [
+    "banking_payments",
+    "customer_service"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "collection",
+    "debt",
+    "voice",
+    "borrower"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "collection software vendors",
+    "regulation": "FDCPA, Reg F; RBI fair practice code"
+  },
+  "market": {
+    "key": "debt_collection_sw",
+    "name": "debt collection software",
+    "median": 5.615,
+    "min": 5.23,
+    "max": 5.98,
+    "n": 4,
+    "spread_x": 1.1,
+    "cagr_median": 8.1,
+    "conservative": false,
+    "size_used": 5.615,
+    "cagr_used": 8.1,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 5.98,
+        "cagr_pct": 9.72,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/debt-collection-software-market-102966"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 5.23,
+        "cagr_pct": 6.24,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/debt-collection-software-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 5.3,
+        "cagr_pct": 6.48,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/debt-collection-software-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 5.93,
+        "cagr_pct": 9.76,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/debt-collection-software-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "voice"
+  ],
+  "labor": [],
+  "occupations": [
+    "433011"
+  ],
+  "analogs": [
+    {
+      "key": "parloa",
+      "company": "Parloa",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 350M Series D at USD 3B valuation, 15 Jan 2026, led by General Catalyst; USD 1B eight months earlier.",
+      "val_b": 3.0,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI agents for enterprise customer service, voice first.",
+      "how": "An agent management platform that builds, tests and runs conversational agents across phone and chat.",
+      "unique": "Tripled its valuation in eight months; partnerships with SAP, Microsoft, OpenAI, Five9 and Epic.",
+      "why_funded": "Enterprises want conversational agents that handle service calls end to end; led by General Catalyst.",
+      "urls": [
+        "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/",
+        "https://siliconangle.com/2026/01/15/parloa-raises-350m-make-enterprise-customer-experience-fully-conversational"
+      ],
+      "claim_id": "CLM-0431",
+      "source_ids": [
+        "SRC-0742",
+        "SRC-0743"
+      ]
+    },
+    {
+      "key": "sarvam",
+      "company": "Sarvam AI",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 234M at USD 1.5B, Jun 2026.",
+      "val_b": 1.5,
+      "exit": false,
+      "as_of": "2026-06",
+      "does": "Indian foundation models and enterprise language AI.",
+      "how": "Models and voice stacks tuned for Indian languages.",
+      "unique": "India-focused models; HCLTech-led round.",
+      "why_funded": "Sovereign and Indic-language AI demand.",
+      "urls": [
+        "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+      ],
+      "claim_id": "CLM-0288",
+      "source_ids": [
+        "SRC-0307"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b1_40",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 6,
+    "yc_early": 3,
+    "yc_late": 3,
+    "antler": 2,
+    "recent": 5,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.27,
+    "active_share": 0.83,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "collection",
+      "debt",
+      "voice",
+      "borrower"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Audun",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI-native debt collection company",
+        "source": "YC"
+      },
+      {
+        "name": "Altur",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Voice AI Agents for Debt Collection",
+        "source": "YC"
+      },
+      {
+        "name": "Whispa",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AI-native debt collection agency, built on a compliance-first foundation.",
+        "source": "Antler"
+      },
+      {
+        "name": "CollectWise",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Automating consumer debt collection with AI",
+        "source": "YC"
+      },
+      {
+        "name": "AgentCollect",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "B2B debt collection powered by AI agents",
+        "source": "YC"
+      },
+      {
+        "name": "DebtStream",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "DebtStream is a digital ‘self-service’ collections and recoveries platform, enabling any businesses carrying credit, such as lenders, utilities and debt collection agencies, to engage with their customers online under their own brand.",
+        "source": "Antler"
+      },
+      {
+        "name": "Argovox",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Voice AI agents for patient billing and collections",
+        "source": "YC"
+      },
+      {
+        "name": "Sequin",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Sequin is building AI Voice Agents to automate collections calls for…",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "debt collection software: USD 5.615B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 8.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "6 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0.73x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Parloa (adjacent): USD 350M Series D at USD 3B valuation, 15 Jan 2026, led by General Catalyst; USD 1B eight months earlier."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "5 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.9,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.4,
+    "judgments_one_notch_worse": 81.7
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "carried over from MI-065 (category prior 'CX' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0331",
+    "CLM-0431",
+    "CLM-0288",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0472",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0307",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0395",
+    "SRC-0396",
+    "SRC-0397",
+    "SRC-0398",
+    "SRC-0742",
+    "SRC-0743",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 71
+}

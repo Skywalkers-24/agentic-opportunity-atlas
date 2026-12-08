@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-057",
+  "title": "CloudFix",
+  "name": "Cloud misconfiguration fix pull requests",
+  "rewrites": null,
+  "buyer": "Platform teams",
+  "agent_does": "maps findings to infrastructure code and opens fixes",
+  "human_gate": "a developer merges",
+  "wedge_vs_analog": "No funded analog with a verified figure was found this session.",
+  "price_usd_month": 149,
+  "biggest_risk": "Cloud security suites add fixes",
+  "category_market": {
+    "key": "ai_security",
+    "name": "AI in cybersecurity",
+    "median_size_usd_b": 31.42,
+    "min_usd_b": 30.92,
+    "max_usd_b": 31.5,
+    "median_cagr_pct": 24.1,
+    "spread_x": 1.0,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 31.42,
+        "cagr_pct": 24.1,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/ai-in-cybersecurity-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 31.5,
+        "cagr_pct": 24.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-cybersecurity-market-report"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 30.92,
+        "cagr_pct": 22.8,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.571,
+  "analogs": [],
+  "market_score": {
+    "total": 56,
+    "size": 21,
+    "growth": 12,
+    "analog_proof": 0,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 51,
+      "share_doubled": 60
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 34,
+    "by_part": {
+      "size": 4,
+      "growth": 3,
+      "analog_proof": 20,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 7,
+    "yc_early": 4,
+    "yc_late": 3,
+    "antler": 0,
+    "recent": 3,
+    "rate_multiple": 0.55,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.27,
+    "active_share": 0.86,
+    "ai_share": 0.57,
+    "peers": [
+      {
+        "name": "Tolmo",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Tolmo is the AI security platform that secures every layer of cloud…",
+        "source": "YC"
+      },
+      {
+        "name": "Casco",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+        "source": "YC"
+      },
+      {
+        "name": "Tinfoil",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Encrypted AI with verifiable privacy",
+        "source": "YC"
+      },
+      {
+        "name": "Matano",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Cloud Native SIEM (alternative to Splunk/Elastic)",
+        "source": "YC"
+      },
+      {
+        "name": "Strac",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Data Discovery, DLP, DSPM for SaaS, Cloud, Gen AI & Endpoints",
+        "source": "YC"
+      },
+      {
+        "name": "Cloudanix",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Cloud and Container Security Platform",
+        "source": "YC"
+      },
+      {
+        "name": "Datree",
+        "cohort": "Winter 2020",
+        "status": "Inactive",
+        "one_liner": "Datree prevents Kubernetes misconfigurations from reaching production",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "category prior 'SEC' (agent judgment) with the crowding rule applied (3 look-alikes, penalty 1)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 2,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 3,
+  "lookalikes": [
+    {
+      "name": "Tinfoil",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Encrypted AI with verifiable privacy"
+    },
+    {
+      "name": "Casco",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems"
+    },
+    {
+      "name": "Tolmo",
+      "cohort": "YC Spring 2026",
+      "one_liner": "Tolmo is the AI security platform that secures every layer of cloud…"
+    }
+  ],
+  "keywords": [
+    "cloud",
+    "misconfiguration",
+    "terraform",
+    "security"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.064,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0229"
+  ],
+  "source_ids": [
+    "SRC-0157",
+    "SRC-0158",
+    "SRC-0159"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SEC",
+  "market_rank": 23
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-21",
+  "items": [
+    {
+      "n": 1,
+      "statement": "62% of large US organizations (USD 1B or more in revenue) are building or deploying AI agents, up from 53% the quarter before (KPMG survey, 314 leaders, Jul to Aug 2026).",
+      "publisher": "KPMG via Digital Treed",
+      "url": "https://digitaltreed.com/statistics/ai-agents/ai-agent-adoption",
+      "evidence_type": "third_party_reported",
+      "confidence": "medium",
+      "note": "Secondary summary of the KPMG survey.",
+      "claim_id": "CLM-0309",
+      "source_id": "SRC-0337"
+    },
+    {
+      "n": 2,
+      "statement": "McKinsey (Nov 2025): 62% of firms experiment with agents and 23% scale them. Gartner puts deployed agents at 17%.",
+      "publisher": "i10x summary of McKinsey and Gartner",
+      "url": "https://i10x.ai/blog/ai-agents-experiment-vs-scale",
+      "evidence_type": "third_party_reported",
+      "confidence": "low",
+      "note": "Secondary summary; estimates of production use range from 11% to 66% depending on how a study defines it.",
+      "claim_id": "CLM-0310",
+      "source_id": "SRC-0338"
+    },
+    {
+      "n": 3,
+      "statement": "G2 survey (Jul 2026, 1,019 B2B software buyers): 66% say their organizations have agents in production, including team-level deployments.",
+      "publisher": "G2 via Tensorway",
+      "url": "https://www.tensorway.com/post/ai-agents-adoption",
+      "evidence_type": "third_party_reported",
+      "confidence": "low",
+      "note": "Secondary summary; broad definition of 'in production'.",
+      "claim_id": "CLM-0311",
+      "source_id": "SRC-0339"
+    },
+    {
+      "n": 4,
+      "statement": "Gartner expects 40% of enterprise applications to ship with task-specific AI agents by the end of 2026, up from under 5% in 2025.",
+      "publisher": "Gartner via SQ Magazine",
+      "url": "https://sqmagazine.co.uk/ai-agents-statistics/",
+      "evidence_type": "analyst_estimate",
+      "confidence": "low",
+      "note": "Secondary report of a Gartner prediction.",
+      "claim_id": "CLM-0312",
+      "source_id": "SRC-0340"
+    },
+    {
+      "n": 5,
+      "statement": "Gartner: over 40% of agentic AI projects will be cancelled by the end of 2027 because of rising cost, unclear business value or weak risk controls.",
+      "publisher": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+      "evidence_type": "analyst_estimate",
+      "confidence": "medium",
+      "note": "Gartner's own press release.",
+      "claim_id": "CLM-0313",
+      "source_id": "SRC-0341"
+    },
+    {
+      "n": 6,
+      "statement": "Gartner: by 2028 over half of enterprises will stop paying for assistive AI such as copilots and favour platforms that commit to workflow results.",
+      "publisher": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-02-gartner-expects-most-enterprises-to-abandon-assistive-ai-for-outcome-focused-workflow-by-2028",
+      "evidence_type": "analyst_estimate",
+      "confidence": "medium",
+      "note": "Gartner's own press release.",
+      "claim_id": "CLM-0314",
+      "source_id": "SRC-0342"
+    },
+    {
+      "n": 7,
+      "statement": "Gartner: up to USD 234B of enterprise application software spend is exposed to agentic AI between now and 2030.",
+      "publisher": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-07-01-gartner-says-us-dollars-234-billion-in-enterprise-application-software-spend-is-at-risk-from-agentic-artificial-intelligence",
+      "evidence_type": "analyst_estimate",
+      "confidence": "medium",
+      "note": "Gartner's own press release.",
+      "claim_id": "CLM-0315",
+      "source_id": "SRC-0343"
+    },
+    {
+      "n": 8,
+      "statement": "Gartner: by 2027, 40% of enterprises will demote or decommission autonomous AI agents because of governance gaps found only after production incidents.",
+      "publisher": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-26-gartner-says-applying-uniform-governance-across-ai-agents-will-lead-to-enterprise-ai-agent-failure",
+      "evidence_type": "analyst_estimate",
+      "confidence": "medium",
+      "note": "Gartner's own press release.",
+      "claim_id": "CLM-0316",
+      "source_id": "SRC-0344"
+    },
+    {
+      "n": 9,
+      "statement": "Gartner: by 2028, 70% of enterprises will abandon agentic AI built by vendor forward-deployed engineers because of rising cost and inability to evolve it themselves.",
+      "publisher": "Gartner",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028",
+      "evidence_type": "analyst_estimate",
+      "confidence": "medium",
+      "note": "Gartner's own press release.",
+      "claim_id": "CLM-0317",
+      "source_id": "SRC-0345"
+    },
+    {
+      "n": 10,
+      "statement": "NBER researchers estimate wider AI adoption could save 5 to 10% of US healthcare spending, USD 200 to 360B a year (2019 dollars).",
+      "publisher": "NBER via Level AI blog",
+      "url": "https://thelevel.ai/blog/ai-in-healthcare-cost-reduction",
+      "evidence_type": "analyst_estimate",
+      "confidence": "low",
+      "note": "Reported by a vendor blog (Level AI), not read at the source.",
+      "claim_id": "CLM-0318",
+      "source_id": "SRC-0346"
+    }
+  ]
+}

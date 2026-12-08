@@ -1,0 +1,473 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-016",
+  "title": "SubroAgent",
+  "name": "Subrogation recovery agent",
+  "upgrades": null,
+  "buyer": "Recovery teams at insurers",
+  "agent_does": "finds recoverable claims, gathers evidence, sends demands, negotiates within limits and tracks payment",
+  "human_gate": "a recovery specialist approves settlements",
+  "revolution": "Recoveries that were never pursued become found money.",
+  "biggest_risk": "Point product",
+  "price_usd_month": 4000,
+  "themes": [
+    "insurance"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "subrogation",
+    "recovery",
+    "claims",
+    "insurance"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "low",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "recovery vendors on contingency",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "claims_sw",
+    "name": "Insurance claims software",
+    "median": 15.075,
+    "min": 8.5,
+    "max": 21.65,
+    "n": 2,
+    "spread_x": 2.5,
+    "cagr_median": 11.66,
+    "conservative": false,
+    "size_used": 15.075,
+    "cagr_used": 11.66,
+    "estimates": [
+      {
+        "publisher": "Emergen Research (claims processing)",
+        "size_usd_b": 8.5,
+        "cagr_pct": 11.5,
+        "url": "https://www.emergenresearch.com/jp/industry-report/claims-processing-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Verified Market Research (claims management)",
+        "size_usd_b": 21.65,
+        "cagr_pct": 11.83,
+        "url": "https://www.verifiedmarketresearch.com/product/insurance-claims-management-software-market/",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [
+    {
+      "soc": "131031",
+      "title": "Claims adjusters, examiners and investigators",
+      "employment": 365300,
+      "median_pay": 76790,
+      "wage_bill_usd_b": 28.05
+    }
+  ],
+  "occupations": [
+    "131031"
+  ],
+  "analogs": [
+    {
+      "key": "shift_tech",
+      "company": "Shift Technology",
+      "relevance": "adjacent",
+      "points": 78,
+      "funding": "USD 220M Series D (round size), May 2021, led by Advent International; valuation over USD 1B; total USD 320M; no 2024 to 2026 round found",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2021-05",
+      "does": "AI decision automation for insurers, covering claims fraud detection, claims automation, underwriting, subrogation and compliance.",
+      "how": "SaaS suite applies AI and data science across the policy lifecycle; its agents help investigators detect fraudulent claims and policy risks.",
+      "unique": "Had analyzed nearly two billion claims for 100+ customers in 25 countries as of 2021.",
+      "why_funded": "Advent cited SaaS products that make manual claims processes safer and more automated; funds target US, Europe and Asia expansion.",
+      "urls": [
+        "https://iireporter.com/shift-technology-reaches-unicorn-status-with-220-series-d-funding-round/",
+        "https://www.gide.com/en/news-insights/gide-counsel-to-previous-investors-for-the-investment-round-of-usd-220-million-of-french-unicorn-shift-technology/",
+        "https://www.prnewswire.com/news-releases/covea-chooses-shift-technology-as-strategic-partner-for-fraud-and-risk-management-302729021.html"
+      ],
+      "claim_id": "CLM-0376",
+      "source_ids": [
+        "SRC-0560",
+        "SRC-0561",
+        "SRC-0562"
+      ]
+    },
+    {
+      "key": "five_sigma",
+      "company": "Five Sigma",
+      "relevance": "adjacent",
+      "points": 48,
+      "funding": "Series A extension from Aquiline Technology Growth (amount not stated), Jan 2022, after a USD 12M Series A led by 83North in Sep 2021; total over USD 20M; no 2024 to 2026 round found",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2022-01",
+      "does": "AI-native claims management platform for insurers, MGAs, TPAs and self-insured groups, with multi-agent assistant Clive.",
+      "how": "Cloud-native claims system with embedded AI and ML automates claim workflows and gives adjusters recommendations; adds no-code n8n automation.",
+      "unique": "Pushing toward no-touch claims where AI advances the claim and adjusters oversee; Starr selected it in Jan 2026.",
+      "why_funded": "CEO said Aquiline's investment supports its plan for agile, fully digital, data-driven claims solutions.",
+      "urls": [
+        "https://fintech.global/2022/01/21/five-sigma-extends-series-a-for-claims-management/",
+        "https://www.businesswire.com/news/home/20210913005173/en/Insuretech-Innovator-Five-Sigma-Raises-$12-Million-to-Accelerate-Growth-and-Expansion-Plans",
+        "https://www.prnewswire.com/il/news-releases/starr-modernizes-pc-and-specialty-claims-with-five-sigmas-ai-claims-platform-and-clive-302669986.html"
+      ],
+      "claim_id": "CLM-0379",
+      "source_ids": [
+        "SRC-0569",
+        "SRC-0570",
+        "SRC-0571"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 12,
+    "yc_early": 4,
+    "yc_late": 8,
+    "antler": 1,
+    "recent": 9,
+    "rate_multiple": 1.45,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.73,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "subrogation",
+      "recovery",
+      "claims",
+      "insurance"
+    ],
+    "ai_share": 0.83,
+    "peers": [
+      {
+        "name": "Hesper AI",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI Claims Investigator for Insurance",
+        "source": "YC"
+      },
+      {
+        "name": "Adaptional",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI-powered insurance claims review",
+        "source": "YC"
+      },
+      {
+        "name": "Aegis",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "AI Agents to win denied health insurance claims.",
+        "source": "YC"
+      },
+      {
+        "name": "Amera",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "Automating claims processing workflows for health insurance payers.",
+        "source": "YC"
+      },
+      {
+        "name": "Avallon AI",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "AI agents for insurance claims operations",
+        "source": "YC"
+      },
+      {
+        "name": "Basepilot",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI agents for insurance claims",
+        "source": "YC"
+      },
+      {
+        "name": "Brighterway",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "AI-native claims software and administration for casualty claims",
+        "source": "YC"
+      },
+      {
+        "name": "ClaimSorted",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Making it easy for insurance companies to process claims",
+        "source": "YC"
+      },
+      {
+        "name": "Clearest Health",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI revenue recovery for underpaid healthcare claims.",
+        "source": "YC"
+      },
+      {
+        "name": "Eden Care",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Claims infrastructure for African health insurance",
+        "source": "YC"
+      },
+      {
+        "name": "WeatherMind",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "WeatherMind is an AI-native platform that automates property insurance claims from first notice to settlement-ready decision, replacing weeks of manual handling with minutes.",
+        "source": "Antler"
+      },
+      {
+        "name": "Cozmo AI",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "End-to-end AI agents for property claims, from loss report to estimate",
+        "source": "YC"
+      },
+      {
+        "name": "Stream",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The AI Claims Workbench automating insurance claims ",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Insurance claims software: USD 15.075B used (median of 2); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 95,
+      "abstained": false,
+      "evidence": "US wage bill USD 28.05B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.66% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "12 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 82,
+      "abstained": false,
+      "evidence": "1.45x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 78,
+      "abstained": false,
+      "evidence": "Shift Technology (adjacent): USD 220M Series D (round size), May 2021, led by Advent International; valuation over USD 1B; total USD 320M; no 2024 to 2026 round found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "9 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 90.5,
+    "min": 72,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.2,
+    "judgments_one_notch_worse": 85.0
+  },
+  "founder_fit": {
+    "score": 54.0,
+    "basis": "category prior FIN with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0241",
+    "CLM-0376",
+    "CLM-0379",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537",
+    "CLM-0538"
+  ],
+  "source_ids": [
+    "SRC-0194",
+    "SRC-0195",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0560",
+    "SRC-0561",
+    "SRC-0562",
+    "SRC-0569",
+    "SRC-0570",
+    "SRC-0571",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0813",
+    "SRC-0837",
+    "SRC-0838",
+    "SRC-0839"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 29
+}

@@ -1,0 +1,54 @@
+{
+ "lookalike": {
+  "attack_domains": 120,
+  "caught": 120,
+  "recall": 1.0,
+  "by_kind_caught_of_total": {
+   "homoglyph": [
+    26,
+    26
+   ],
+   "tld": [
+    22,
+    22
+   ],
+   "insert": [
+    22,
+    22
+   ],
+   "hyphen": [
+    32,
+    32
+   ],
+   "typo": [
+    18,
+    18
+   ]
+  },
+  "false_flags_on_real_domains": [],
+  "real_domains_checked": 20
+ },
+ "name_match": {
+  "same_company_pairs": 8,
+  "matched": 8,
+  "different_company_pairs": 8,
+  "rejected": 7,
+  "errors": [
+   [
+    "Himalaya Pharma Pvt Ltd",
+    "HIMALAYA PHARMACY"
+   ]
+  ]
+ },
+ "rdap_registration_dates": {
+  "infosys.com": "1992-07-17T04:00:00Z",
+  "zoho.com": "2004-01-16T19:05:15Z",
+  "example.com": "1995-08-14T04:00:00Z"
+ },
+ "not_tested": [
+  "penny-drop API itself (needs a merchant account)",
+  "real email headers (SPF/DKIM/DMARC)",
+  "real vendor master data",
+  "call-back workflow with humans"
+ ]
+}

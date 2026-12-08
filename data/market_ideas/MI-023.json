@@ -1,0 +1,210 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-023",
+  "title": "IndicEval",
+  "name": "Evaluation sets for Indian-language AI",
+  "rewrites": "IDEA-023",
+  "buyer": "Teams shipping bots in Indian languages",
+  "agent_does": "builds and runs evaluation sets across languages and code-mixed input",
+  "human_gate": "the owner approves",
+  "wedge_vs_analog": "Sarvam shows demand for Indian-language models. Evaluation tooling for these languages is thin.",
+  "price_usd_month": 99,
+  "biggest_risk": "Small paying base",
+  "category_market": {
+    "key": "ai_test",
+    "name": "AI-enabled software testing",
+    "median_size_usd_b": 2.31,
+    "min_usd_b": 1.01,
+    "max_usd_b": 8.81,
+    "median_cagr_pct": 18.3,
+    "spread_x": 8.7,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 2.31,
+        "cagr_pct": 12.5,
+        "url": "https://www.emergenresearch.com/jp/industry-report/ai-enabled-testing-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 1.01,
+        "cagr_pct": 18.3,
+        "url": "https://www.fortunebusinessinsights.com/ai-enabled-testing-market-108825"
+      },
+      {
+        "publisher": "MarketsandMarkets (AI test automation)",
+        "size_usd_b": 8.81,
+        "cagr_pct": 22.3,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-test-automation-market-3693343.html"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.116,
+  "analogs": [
+    {
+      "key": "sarvam",
+      "company": "Sarvam AI",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 234M at USD 1.5B, Jun 2026.",
+      "val_b": 1.5,
+      "as_of": "2026-06",
+      "does": "Indian foundation models and enterprise language AI.",
+      "how": "Models and voice stacks tuned for Indian languages.",
+      "unique": "India-focused models; HCLTech-led round.",
+      "why_funded": "Sovereign and Indic-language AI demand.",
+      "claim_id": "CLM-0288",
+      "source_ids": [
+        "SRC-0307"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+      ]
+    },
+    {
+      "key": "braintrust",
+      "company": "Braintrust",
+      "relevance": "adjacent",
+      "points": 6,
+      "funding": "USD 80M Series B at USD 800M post-money, Feb 2026, led by Iconiq with a16z and Greylock.",
+      "val_b": 0.8,
+      "as_of": "2026-02",
+      "does": "Evaluation and observability platform for AI applications.",
+      "how": "Captures agent traces, runs automated evals in CI and can block a merge when evals fail (company-reported), plus production monitoring.",
+      "unique": "Evals, traces and release gating in one workflow, aimed at teams shipping agents.",
+      "why_funded": "Press frames it as the observability layer for AI quality; Gartner (via MarkTechPost) expects LLM observability in half of GenAI deployments by 2028.",
+      "claim_id": "CLM-0271",
+      "source_ids": [
+        "SRC-0281",
+        "SRC-0282"
+      ],
+      "urls": [
+        "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
+        "https://thereliabilitylayer.substack.com/p/the-reliability-layer-has-a-map-now"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 40,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 8,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 36,
+      "share_doubled": 40
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 50,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 12,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "KugelAudio",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Kugel is an on-prem Voice AI model supporting 30+ languages ",
+        "source": "YC"
+      },
+      {
+        "name": "Alea Health",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "AI-assisted virtual mental health clinic, leveraging deep-learning, predictive analytics and large language models to provide advanced intake matching with the best therapist, measure care progress throughout therapy, and support clients between sessions and beyond therapy",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "carried over from the earlier evaluation of IDEA-023; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 4,
+      "solo_feasibility": 6,
+      "distribution": 5,
+      "unit_economics": 7,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 4
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "KugelAudio",
+      "cohort": "YC Spring 2026",
+      "one_liner": "Kugel is an on-prem Voice AI model supporting 30+ languages "
+    },
+    {
+      "name": "Alea Health",
+      "cohort": "Antler 2024",
+      "one_liner": "AI-assisted virtual mental health clinic, leveraging deep-learning, predictive analytics and large language models to provide advanced intake matching with the best therapist, measure care progress throughout therapy, and support clients between sessions and beyond therapy"
+    }
+  ],
+  "keywords": [
+    "eval",
+    "indic",
+    "language",
+    "support"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.862,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0244",
+    "CLM-0288",
+    "CLM-0271"
+  ],
+  "source_ids": [
+    "SRC-0202",
+    "SRC-0203",
+    "SRC-0204",
+    "SRC-0281",
+    "SRC-0282",
+    "SRC-0307"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 79
+}

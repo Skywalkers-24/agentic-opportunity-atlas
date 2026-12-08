@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-087",
+  "title": "CarbonCollect",
+  "name": "Supplier emissions data collection agent",
+  "rewrites": null,
+  "buyer": "Sustainability teams",
+  "agent_does": "requests emissions data from suppliers, checks quality and fills the inventory",
+  "human_gate": "a lead approves",
+  "wedge_vs_analog": "Carbon accounting software is USD 14 to 23.5B; no funded analog with a verified figure was found this session.",
+  "price_usd_month": 399,
+  "biggest_risk": "Disclosure rules may change",
+  "category_market": {
+    "key": "carbon",
+    "name": "Carbon accounting software",
+    "median_size_usd_b": 22.51,
+    "min_usd_b": 14.1,
+    "max_usd_b": 23.53,
+    "median_cagr_pct": 22.2,
+    "spread_x": 1.7,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 22.51,
+        "cagr_pct": 22.2,
+        "url": "https://www.fortunebusinessinsights.com/carbon-accounting-software-market-107292"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 14.1,
+        "cagr_pct": 21.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/carbon-accounting-software-market-report"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 23.53,
+        "cagr_pct": 26.78,
+        "url": "https://www.mordorintelligence.com/industry-reports/carbon-accounting-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.126,
+  "analogs": [],
+  "market_score": {
+    "total": 47,
+    "size": 21,
+    "growth": 12,
+    "analog_proof": 0,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 42,
+      "share_doubled": 51
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 43,
+    "by_part": {
+      "size": 4,
+      "growth": 3,
+      "analog_proof": 20,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 0.0,
+    "ai_share": 0.0,
+    "peers": [
+      {
+        "name": "Access Carbon",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Access Carbon focused on accelerating the efficient pricing of emissions through unlocking individual and institutional investment access to global regulated carbon and environmental markets.",
+        "source": "Antler"
+      },
+      {
+        "name": "RenewEarth Lab",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Scope 3 carbon emission calculation, analysis, report automation solution",
+        "source": "Antler"
+      },
+      {
+        "name": "Canopi",
+        "cohort": "Summer 2021",
+        "status": "Inactive",
+        "one_liner": "API to measure and eliminate carbon emissions",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior 'IND' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 5,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 4,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Access Carbon",
+      "cohort": "Antler 2024",
+      "one_liner": "Access Carbon focused on accelerating the efficient pricing of emissions through unlocking individual and institutional investment access to global regulated carbon and environmental markets."
+    },
+    {
+      "name": "RenewEarth Lab",
+      "cohort": "Antler 2023",
+      "one_liner": "Scope 3 carbon emission calculation, analysis, report automation solution"
+    }
+  ],
+  "keywords": [
+    "carbon",
+    "emissions",
+    "scope 3",
+    "esg"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 0.089,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0258"
+  ],
+  "source_ids": [
+    "SRC-0244",
+    "SRC-0245",
+    "SRC-0246"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "IND",
+  "market_rank": 58
+}

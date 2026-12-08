@@ -1,0 +1,371 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-099",
+  "title": "KnowledgeOps",
+  "name": "Policy-grounded answers for regulated operations",
+  "upgrades": "MI-069",
+  "buyer": "Operations and compliance teams at regulated firms",
+  "agent_does": "answers staff questions from current policies with citations, flags conflicts and keeps versions",
+  "human_gate": "policy owners approve changes",
+  "revolution": "Front-line staff get the right answer, tied to a policy version.",
+  "biggest_risk": "Bundled search",
+  "price_usd_month": 1500,
+  "themes": [
+    "compliance_risk",
+    "data_analytics"
+  ],
+  "task_type": "knowledge_research",
+  "keywords": [
+    "knowledge",
+    "policy",
+    "search",
+    "enterprise search"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Glean and Microsoft",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "enterprise_search",
+    "name": "enterprise search or knowledge management software",
+    "median": 6.013,
+    "min": 4.9,
+    "max": 7.47,
+    "n": 4,
+    "spread_x": 1.5,
+    "cagr_median": 9.91,
+    "conservative": false,
+    "size_used": 6.013,
+    "cagr_used": 9.91,
+    "estimates": [
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 4.9,
+        "cagr_pct": 8.1,
+        "forecast_period": "2025-2033",
+        "url": "https://www.verifiedmarketresearch.com/product/enterprise-search-market/"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 5.08,
+        "cagr_pct": 10.5,
+        "forecast_period": "2025-2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/enterprise-search-market-report"
+      },
+      {
+        "publisher": "Global Info Research",
+        "base_year": 2025,
+        "size_usd_b": 6.945,
+        "cagr_pct": 12.8,
+        "forecast_period": "2025-2032",
+        "url": "https://pdf.marketpublishers.com/globalinfo/global-enterprise-search-market-2018-by-manufacturers-countries-type-n-application-forecast-to-2023.pdf"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2026,
+        "size_usd_b": 7.47,
+        "cagr_pct": 9.31,
+        "forecast_period": "2026-2031",
+        "url": "https://mordorintelligence.com/industry-reports/enterprise-search-market"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [],
+  "analogs": [
+    {
+      "key": "glean",
+      "company": "Glean",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "exit": false,
+      "as_of": "2026",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ],
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_25",
+    "b1_26",
+    "b1_28"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [],
+  "research_level": "none",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 1,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.09,
+    "active_share": 0.0,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "knowledge",
+      "policy",
+      "search",
+      "enterprise search"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Onyx",
+        "cohort": "Winter 2024",
+        "status": "Acquired",
+        "one_liner": "Open Source AI Chat",
+        "source": "YC"
+      },
+      {
+        "name": "Ardis AI",
+        "cohort": "Winter 2020",
+        "status": "Inactive",
+        "one_liner": "Transform your text data into a searchable knowledge graph",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "enterprise search or knowledge management software: USD 6.013B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 9.91% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "task knowledge_research: level none (0 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Glean (direct): Valuation USD 7.2B (reported 2026); USD 4.6B earlier."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "research_level_C_D_or_none -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.7,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.4,
+    "judgments_one_notch_worse": 80.5
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "carried over from MI-069 (category prior 'DOC' (agent judgment) with the crowding rule applied (10 look-alikes, penalty 2))"
+  },
+  "claim_ids": [
+    "CLM-0358",
+    "CLM-0280",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0462",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506"
+  ],
+  "source_ids": [
+    "SRC-0293",
+    "SRC-0294",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0501",
+    "SRC-0502",
+    "SRC-0503",
+    "SRC-0504",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0776",
+    "SRC-0783"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 79
+}

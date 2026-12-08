@@ -1,0 +1,433 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-055",
+  "title": "CloudFix",
+  "name": "Cloud misconfiguration fix agent",
+  "upgrades": "MI-057",
+  "buyer": "Platform and cloud security teams",
+  "agent_does": "maps findings to infrastructure code, writes fixes and opens pull requests with impact notes",
+  "human_gate": "a developer merges",
+  "revolution": "Cloud findings are fixed, not only reported.",
+  "biggest_risk": "CNAPP vendors add fixes",
+  "price_usd_month": 1500,
+  "themes": [
+    "security",
+    "it_operations"
+  ],
+  "task_type": "software_coding",
+  "keywords": [
+    "cloud",
+    "misconfiguration",
+    "terraform",
+    "security"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Wiz (Google) and CNAPP vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "cloud_security",
+    "name": "cloud security",
+    "median": 29.575,
+    "min": 8.4,
+    "max": 51.11,
+    "n": 4,
+    "spread_x": 6.1,
+    "cagr_median": 19.6,
+    "conservative": false,
+    "size_used": 29.575,
+    "cagr_used": 19.6,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 51.11,
+        "cagr_pct": 17.8,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/index.php/cloud-sicherheitsmarkt-102427"
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "base_year": 2025,
+        "size_usd_b": 39.6,
+        "cagr_pct": 13.0,
+        "forecast_period": "2026-2034",
+        "url": "https://www.polarismarketresearch.com/industry-analysis/cloud-security-market"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 19.55,
+        "cagr_pct": 21.8,
+        "forecast_period": "2025-2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/cloud-security-global-market-report"
+      },
+      {
+        "publisher": "Frost & Sullivan",
+        "base_year": 2025,
+        "size_usd_b": 8.4,
+        "cagr_pct": 21.4,
+        "forecast_period": "2025-2031",
+        "url": "https://ca.finance.yahoo.com/news/frost-sullivan-forecasts-global-cloud-143100570.html"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151244"
+  ],
+  "analogs": [
+    {
+      "key": "wiz_google",
+      "company": "Wiz",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "Acquired by Google (Alphabet) for USD 32B all cash; announced Mar 2025, closed Mar 11, 2026 after clearance in US, EU and five other jurisdictions. Alphabet later reported a preliminary purchase price near USD 29.5B after adjustments.",
+      "val_b": 32.0,
+      "exit": true,
+      "as_of": "2026-03",
+      "does": "Cloud-native security platform protecting customer workloads across multiple cloud providers.",
+      "how": "Now part of Google Cloud, adding AI-driven threat detection across multi-cloud setups while still supporting AWS and Microsoft customers.",
+      "unique": "Multi-cloud coverage; Google pledged continued support for rival cloud customers.",
+      "why_funded": "Google said the deal strengthens its cloud business in the AI era and supports a new unified security platform.",
+      "urls": [
+        "https://www.crn.com/news/cloud/2026/google-closes-32b-wiz-acquisition-aws-microsoft-clients-will-still-be-supported",
+        "https://en.globes.co.il/en/article-biggest-ever-exit-google-completes-wiz-acquisition-1001537249",
+        "https://www.forbes.com/sites/sofiachierchio/2026/03/11/wizs-founders-and-investors-cash-out-as-googles-32-billion-takeover-closes/",
+        "https://www.cloudspress.com/google-completed-its-wiz-acquisition-what-the-32-billion-deal-means/"
+      ],
+      "claim_id": "CLM-0409",
+      "source_ids": [
+        "SRC-0661",
+        "SRC-0662",
+        "SRC-0663",
+        "SRC-0664"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_02",
+    "c_03",
+    "c_04",
+    "c_10",
+    "c_21"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 7,
+    "yc_early": 4,
+    "yc_late": 3,
+    "antler": 0,
+    "recent": 3,
+    "rate_multiple": 0.55,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.27,
+    "active_share": 0.86,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "cloud",
+      "misconfiguration",
+      "terraform",
+      "security"
+    ],
+    "ai_share": 0.57,
+    "peers": [
+      {
+        "name": "Tolmo",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Tolmo is the AI security platform that secures every layer of cloud…",
+        "source": "YC"
+      },
+      {
+        "name": "Casco",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+        "source": "YC"
+      },
+      {
+        "name": "Tinfoil",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Encrypted AI with verifiable privacy",
+        "source": "YC"
+      },
+      {
+        "name": "Matano",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Cloud Native SIEM (alternative to Splunk/Elastic)",
+        "source": "YC"
+      },
+      {
+        "name": "Strac",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Data Discovery, DLP, DSPM for SaaS, Cloud, Gen AI & Endpoints",
+        "source": "YC"
+      },
+      {
+        "name": "Cloudanix",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Cloud and Container Security Platform",
+        "source": "YC"
+      },
+      {
+        "name": "Datree",
+        "cohort": "Winter 2020",
+        "status": "Inactive",
+        "one_liner": "Datree prevents Kubernetes misconfigurations from reaching production",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "cloud security: USD 29.575B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 19.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "task software_coding: level A, counter-evidence (5 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "7 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.55x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Wiz (adjacent): Acquired by Google (Alphabet) for USD 32B all cash; announced Mar 2025, closed Mar 11, 2026 after clearance in US, EU and five other jurisdictions. Alphabet later reported a preliminary purchase price near USD 29.5B after adjustments."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent_high -8; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 90.1,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.4,
+    "judgments_one_notch_worse": 83.2
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "carried over from MI-057 (category prior 'SEC' (agent judgment) with the crowding rule applied (3 look-alikes, penalty 1))"
+  },
+  "claim_ids": [
+    "CLM-0356",
+    "CLM-0409",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0509",
+    "CLM-0510",
+    "CLM-0511",
+    "CLM-0517",
+    "CLM-0528"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0493",
+    "SRC-0494",
+    "SRC-0495",
+    "SRC-0496",
+    "SRC-0661",
+    "SRC-0662",
+    "SRC-0663",
+    "SRC-0664",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0783",
+    "SRC-0809",
+    "SRC-0810",
+    "SRC-0811",
+    "SRC-0817",
+    "SRC-0828"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 39
+}

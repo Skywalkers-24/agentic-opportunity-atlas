@@ -1,0 +1,596 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-21",
+  "source_id": "SRC-0018",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "per_year": [
+    {
+      "year": 2020,
+      "all": 438,
+      "b2b": 206,
+      "b2b_share": 0.47,
+      "b2b_ai": 77,
+      "ai_share_of_b2b": 0.374,
+      "active": 114,
+      "acquired": 42,
+      "inactive": 50,
+      "active_share": 0.553,
+      "batches": [
+        "Winter 2020",
+        "Summer 2020"
+      ]
+    },
+    {
+      "year": 2021,
+      "all": 725,
+      "b2b": 341,
+      "b2b_share": 0.47,
+      "b2b_ai": 153,
+      "ai_share_of_b2b": 0.449,
+      "active": 237,
+      "acquired": 52,
+      "inactive": 52,
+      "active_share": 0.695,
+      "batches": [
+        "Winter 2021",
+        "Summer 2021"
+      ]
+    },
+    {
+      "year": 2022,
+      "all": 631,
+      "b2b": 297,
+      "b2b_share": 0.471,
+      "b2b_ai": 185,
+      "ai_share_of_b2b": 0.623,
+      "active": 212,
+      "acquired": 34,
+      "inactive": 51,
+      "active_share": 0.714,
+      "batches": [
+        "Winter 2022",
+        "Summer 2022"
+      ]
+    },
+    {
+      "year": 2023,
+      "all": 494,
+      "b2b": 334,
+      "b2b_share": 0.676,
+      "b2b_ai": 257,
+      "ai_share_of_b2b": 0.769,
+      "active": 239,
+      "acquired": 45,
+      "inactive": 50,
+      "active_share": 0.716,
+      "batches": [
+        "Winter 2023",
+        "Summer 2023"
+      ]
+    },
+    {
+      "year": 2024,
+      "all": 590,
+      "b2b": 371,
+      "b2b_share": 0.629,
+      "b2b_ai": 334,
+      "ai_share_of_b2b": 0.9,
+      "active": 324,
+      "acquired": 19,
+      "inactive": 28,
+      "active_share": 0.873,
+      "batches": [
+        "Winter 2024",
+        "Summer 2024",
+        "Fall 2024"
+      ]
+    },
+    {
+      "year": 2025,
+      "all": 619,
+      "b2b": 404,
+      "b2b_share": 0.653,
+      "b2b_ai": 377,
+      "ai_share_of_b2b": 0.933,
+      "active": 382,
+      "acquired": 9,
+      "inactive": 13,
+      "active_share": 0.946,
+      "batches": [
+        "Winter 2025",
+        "Spring 2025",
+        "Summer 2025",
+        "Fall 2025"
+      ]
+    },
+    {
+      "year": 2026,
+      "all": 855,
+      "b2b": 483,
+      "b2b_share": 0.565,
+      "b2b_ai": 456,
+      "ai_share_of_b2b": 0.944,
+      "active": 477,
+      "acquired": 0,
+      "inactive": 6,
+      "active_share": 0.988,
+      "batches": [
+        "Winter 2026",
+        "Spring 2026",
+        "Summer 2026",
+        "Fall 2026"
+      ]
+    }
+  ],
+  "per_batch": [
+    {
+      "batch": "Winter 2020",
+      "b2b": 100,
+      "ai": 39,
+      "all": 229
+    },
+    {
+      "batch": "Summer 2020",
+      "b2b": 106,
+      "ai": 38,
+      "all": 209
+    },
+    {
+      "batch": "Winter 2021",
+      "b2b": 161,
+      "ai": 65,
+      "all": 335
+    },
+    {
+      "batch": "Summer 2021",
+      "b2b": 180,
+      "ai": 88,
+      "all": 390
+    },
+    {
+      "batch": "Winter 2022",
+      "b2b": 177,
+      "ai": 107,
+      "all": 398
+    },
+    {
+      "batch": "Summer 2022",
+      "b2b": 120,
+      "ai": 78,
+      "all": 233
+    },
+    {
+      "batch": "Winter 2023",
+      "b2b": 183,
+      "ai": 134,
+      "all": 274
+    },
+    {
+      "batch": "Summer 2023",
+      "b2b": 151,
+      "ai": 123,
+      "all": 220
+    },
+    {
+      "batch": "Winter 2024",
+      "b2b": 155,
+      "ai": 141,
+      "all": 248
+    },
+    {
+      "batch": "Summer 2024",
+      "b2b": 161,
+      "ai": 143,
+      "all": 248
+    },
+    {
+      "batch": "Fall 2024",
+      "b2b": 55,
+      "ai": 50,
+      "all": 94
+    },
+    {
+      "batch": "Winter 2025",
+      "b2b": 103,
+      "ai": 96,
+      "all": 164
+    },
+    {
+      "batch": "Spring 2025",
+      "b2b": 98,
+      "ai": 88,
+      "all": 143
+    },
+    {
+      "batch": "Summer 2025",
+      "b2b": 113,
+      "ai": 108,
+      "all": 166
+    },
+    {
+      "batch": "Fall 2025",
+      "b2b": 90,
+      "ai": 85,
+      "all": 146
+    },
+    {
+      "batch": "Winter 2026",
+      "b2b": 126,
+      "ai": 115,
+      "all": 198
+    },
+    {
+      "batch": "Spring 2026",
+      "b2b": 117,
+      "ai": 108,
+      "all": 193
+    },
+    {
+      "batch": "Summer 2026",
+      "b2b": 118,
+      "ai": 115,
+      "all": 226
+    },
+    {
+      "batch": "Fall 2026",
+      "b2b": 122,
+      "ai": 118,
+      "all": 238
+    }
+  ],
+  "clusters_by_year": {
+    "unclassified": {
+      "2020": 44,
+      "2021": 65,
+      "2022": 41,
+      "2023": 48,
+      "2024": 68,
+      "2025": 78,
+      "2026": 122
+    },
+    "infra_devops": {
+      "2020": 31,
+      "2021": 34,
+      "2022": 36,
+      "2023": 51,
+      "2024": 51,
+      "2025": 66,
+      "2026": 117
+    },
+    "dev_tools": {
+      "2020": 25,
+      "2021": 48,
+      "2022": 35,
+      "2023": 60,
+      "2024": 68,
+      "2025": 79,
+      "2026": 60
+    },
+    "data_ops": {
+      "2020": 20,
+      "2021": 30,
+      "2022": 25,
+      "2023": 30,
+      "2024": 19,
+      "2025": 23,
+      "2026": 19
+    },
+    "revops_sales": {
+      "2020": 17,
+      "2021": 24,
+      "2022": 31,
+      "2023": 24,
+      "2024": 26,
+      "2025": 25,
+      "2026": 18
+    },
+    "finance_ops": {
+      "2020": 17,
+      "2021": 35,
+      "2022": 21,
+      "2023": 26,
+      "2024": 20,
+      "2025": 28,
+      "2026": 16
+    },
+    "security_ops": {
+      "2020": 9,
+      "2021": 21,
+      "2022": 22,
+      "2023": 13,
+      "2024": 14,
+      "2025": 20,
+      "2026": 30
+    },
+    "marketing": {
+      "2020": 10,
+      "2021": 21,
+      "2022": 17,
+      "2023": 13,
+      "2024": 15,
+      "2025": 13,
+      "2026": 19
+    },
+    "logistics_supply": {
+      "2020": 10,
+      "2021": 15,
+      "2022": 10,
+      "2023": 11,
+      "2024": 10,
+      "2025": 13,
+      "2026": 16
+    },
+    "hr_recruiting": {
+      "2020": 10,
+      "2021": 18,
+      "2022": 12,
+      "2023": 8,
+      "2024": 6,
+      "2025": 6,
+      "2026": 9
+    },
+    "legal_ops": {
+      "2020": 1,
+      "2021": 5,
+      "2022": 3,
+      "2023": 8,
+      "2024": 13,
+      "2025": 13,
+      "2026": 15
+    },
+    "grc_compliance": {
+      "2020": 5,
+      "2021": 5,
+      "2022": 11,
+      "2023": 7,
+      "2024": 15,
+      "2025": 4,
+      "2026": 9
+    },
+    "industrial_field": {
+      "2020": 1,
+      "2021": 2,
+      "2022": 11,
+      "2023": 4,
+      "2024": 11,
+      "2025": 7,
+      "2026": 9
+    },
+    "customer_support": {
+      "2020": 0,
+      "2021": 4,
+      "2022": 7,
+      "2023": 10,
+      "2024": 8,
+      "2025": 6,
+      "2026": 3
+    },
+    "procurement_intake": {
+      "2020": 2,
+      "2021": 6,
+      "2022": 5,
+      "2023": 5,
+      "2024": 2,
+      "2025": 2,
+      "2026": 7
+    },
+    "healthcare_admin": {
+      "2020": 0,
+      "2021": 4,
+      "2022": 2,
+      "2023": 5,
+      "2024": 5,
+      "2025": 5,
+      "2026": 3
+    },
+    "voice_agents": {
+      "2020": 0,
+      "2021": 1,
+      "2022": 2,
+      "2023": 2,
+      "2024": 5,
+      "2025": 4,
+      "2026": 4
+    },
+    "qa_testing": {
+      "2020": 1,
+      "2021": 3,
+      "2022": 1,
+      "2023": 3,
+      "2024": 5,
+      "2025": 4,
+      "2026": 0
+    },
+    "insurance_ops": {
+      "2020": 0,
+      "2021": 0,
+      "2022": 3,
+      "2023": 3,
+      "2024": 6,
+      "2025": 3,
+      "2026": 2
+    },
+    "ai_reliability": {
+      "2020": 1,
+      "2021": 0,
+      "2022": 1,
+      "2023": 1,
+      "2024": 4,
+      "2025": 4,
+      "2026": 5
+    },
+    "documents_privacy": {
+      "2020": 2,
+      "2021": 0,
+      "2022": 1,
+      "2023": 2,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    }
+  },
+  "cluster_growth": [
+    {
+      "cluster": "ai_reliability",
+      "early_per_batch": 0.38,
+      "late_per_batch": 1.18,
+      "multiple": 3.15,
+      "total": 16
+    },
+    {
+      "cluster": "voice_agents",
+      "early_per_batch": 0.62,
+      "late_per_batch": 1.18,
+      "multiple": 1.89,
+      "total": 18
+    },
+    {
+      "cluster": "legal_ops",
+      "early_per_batch": 2.12,
+      "late_per_batch": 3.73,
+      "multiple": 1.75,
+      "total": 58
+    },
+    {
+      "cluster": "insurance_ops",
+      "early_per_batch": 0.75,
+      "late_per_batch": 1.0,
+      "multiple": 1.33,
+      "total": 17
+    },
+    {
+      "cluster": "infra_devops",
+      "early_per_batch": 19.0,
+      "late_per_batch": 21.27,
+      "multiple": 1.12,
+      "total": 386
+    },
+    {
+      "cluster": "industrial_field",
+      "early_per_batch": 2.25,
+      "late_per_batch": 2.45,
+      "multiple": 1.09,
+      "total": 45
+    },
+    {
+      "cluster": "unclassified",
+      "early_per_batch": 24.75,
+      "late_per_batch": 24.36,
+      "multiple": 0.98,
+      "total": 466
+    },
+    {
+      "cluster": "dev_tools",
+      "early_per_batch": 21.0,
+      "late_per_batch": 18.82,
+      "multiple": 0.9,
+      "total": 375
+    },
+    {
+      "cluster": "healthcare_admin",
+      "early_per_batch": 1.38,
+      "late_per_batch": 1.18,
+      "multiple": 0.86,
+      "total": 24
+    },
+    {
+      "cluster": "qa_testing",
+      "early_per_batch": 1.0,
+      "late_per_batch": 0.82,
+      "multiple": 0.82,
+      "total": 17
+    },
+    {
+      "cluster": "grc_compliance",
+      "early_per_batch": 3.5,
+      "late_per_batch": 2.55,
+      "multiple": 0.73,
+      "total": 56
+    },
+    {
+      "cluster": "security_ops",
+      "early_per_batch": 8.12,
+      "late_per_batch": 5.82,
+      "multiple": 0.72,
+      "total": 129
+    },
+    {
+      "cluster": "logistics_supply",
+      "early_per_batch": 5.75,
+      "late_per_batch": 3.55,
+      "multiple": 0.62,
+      "total": 85
+    },
+    {
+      "cluster": "customer_support",
+      "early_per_batch": 2.62,
+      "late_per_batch": 1.55,
+      "multiple": 0.59,
+      "total": 38
+    },
+    {
+      "cluster": "marketing",
+      "early_per_batch": 7.62,
+      "late_per_batch": 4.27,
+      "multiple": 0.56,
+      "total": 108
+    },
+    {
+      "cluster": "revops_sales",
+      "early_per_batch": 12.0,
+      "late_per_batch": 6.27,
+      "multiple": 0.52,
+      "total": 165
+    },
+    {
+      "cluster": "finance_ops",
+      "early_per_batch": 12.38,
+      "late_per_batch": 5.82,
+      "multiple": 0.47,
+      "total": 163
+    },
+    {
+      "cluster": "procurement_intake",
+      "early_per_batch": 2.25,
+      "late_per_batch": 1.0,
+      "multiple": 0.44,
+      "total": 29
+    },
+    {
+      "cluster": "data_ops",
+      "early_per_batch": 13.12,
+      "late_per_batch": 5.55,
+      "multiple": 0.42,
+      "total": 166
+    },
+    {
+      "cluster": "hr_recruiting",
+      "early_per_batch": 6.0,
+      "late_per_batch": 1.91,
+      "multiple": 0.32,
+      "total": 69
+    },
+    {
+      "cluster": "documents_privacy",
+      "early_per_batch": 0.62,
+      "late_per_batch": 0.09,
+      "multiple": 0.15,
+      "total": 6
+    }
+  ],
+  "totals": {
+    "all": 4352,
+    "b2b": 2436,
+    "b2b_ai": 1839,
+    "records_2020_2023": 1178
+  },
+  "note": "Counts come from the yc-oss mirror (publicly launched companies only). B2B uses YC's industry field. AI share is a keyword proxy on company text. Cluster is the first rule that matches (agent inference). Batches per year differ (YC added Spring and more batches), so rates use companies per batch."
+}

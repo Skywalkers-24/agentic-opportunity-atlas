@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-06",
+  "name": "Support QA for human + AI agents",
+  "who_experiences": "Support QA leads",
+  "budget_owner": "Head of Support/CX",
+  "buying_trigger": "Deploying AI agent in support; CSAT drop; compliance",
+  "current_workflow": "Manual sampling 2 to 5%, spreadsheets, Zendesk QA, Rippit",
+  "why_unsolved": "Helpdesk platforms bundle QA (Zendesk QA); acquisitions (Level AI→Five9) show consolidation.",
+  "model_progress_persistence": "Bundling risk rises.",
+  "claim_ids": [
+    "CLM-0042",
+    "CLM-0043"
+  ],
+  "source_ids": [
+    "SRC-0052",
+    "SRC-0053",
+    "SRC-0054",
+    "SRC-0055"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

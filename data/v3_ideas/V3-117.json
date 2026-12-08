@@ -1,0 +1,438 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-117",
+  "title": "BuildFixer",
+  "name": "CI failure diagnosis and fix agent",
+  "upgrades": null,
+  "buyer": "Engineering teams",
+  "agent_does": "reads failed builds and tests, reproduces the failure and opens a fix or a quarantine pull request",
+  "human_gate": "developers merge",
+  "revolution": "Red builds turn green without a developer losing an afternoon.",
+  "biggest_risk": "Coding agents do it",
+  "price_usd_month": 500,
+  "themes": [
+    "software_engineering"
+  ],
+  "task_type": "software_coding",
+  "keywords": [
+    "ci",
+    "build",
+    "failure",
+    "pipeline"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "coding agents and CI vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "aicode",
+    "name": "AI code generation and assistants",
+    "median": 7.88,
+    "min": 5.2,
+    "max": 8.5,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 27.0,
+    "conservative": false,
+    "size_used": 7.88,
+    "cagr_used": 27.0,
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 5.2,
+        "cagr_pct": 27.0,
+        "url": "https://www.emergenresearch.com/industry-report/ai-code-generation-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.88,
+        "cagr_pct": 27.57,
+        "url": "https://www.fortunebusinessinsights.com/ai-code-tools-market-111725",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 8.5,
+        "cagr_pct": 22.5,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-code-assistants-market-report",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151252"
+  ],
+  "analogs": [
+    {
+      "key": "factory_ai",
+      "company": "Factory",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 200M at USD 5B valuation, Sep 15, 2026, from Blackstone, Khosla, Sequoia, Insight, NEA, Clearlake and others (lead not stated); total over USD 400M. Prior: USD 150M Series C at USD 1.5B, Apr 2026, led by Khosla.",
+      "val_b": 5.0,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "AI coding agents called Droids that automate enterprise software tasks such as testing, review and debugging.",
+      "how": "One governed system across the development lifecycle, deployable in cloud, on-premises or air-gapped; Factory Router picks models per task.",
+      "unique": "Says routing cuts token spend over 60%; customers include Nvidia, RBC, Palo Alto Networks, Adobe, T-Mobile.",
+      "why_funded": "Coverage of its April round cited revenue doubling month over month for six months; new funds go to research and go-to-market.",
+      "urls": [
+        "https://factory.com/news/5-billion-valuation",
+        "https://www.investing.com/news/stock-market-news/ai-coding-agent-startup-factory-triples-valuation-to-5-billion-in-latest-funding-round-4902392",
+        "https://www.forbes.com/sites/zoyahasan/2026/09/25/another-under-30-ai-startup-just-hit-a-5-billion-valuation/",
+        "https://pulse2.com/factory-150-million-series-c-values-autonomous-software-platform-at-1-5-billion/"
+      ],
+      "claim_id": "CLM-0427",
+      "source_ids": [
+        "SRC-0731",
+        "SRC-0732",
+        "SRC-0733",
+        "SRC-0734"
+      ]
+    },
+    {
+      "key": "cognition",
+      "company": "Cognition",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "Over USD 2B Series E at USD 48B valuation, Sep 2026, led by a16z, Accel, Founders Fund, General Catalyst and Avenir. Prior: over USD 1B at USD 26B post-money, May 2026. Bloomberg reported talks at USD 75B on Nov 20, 2026.",
+      "val_b": 48.0,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "Builds Devin, an autonomous AI software engineer, and owns the Windsurf coding editor.",
+      "how": "Autonomous coding agents plus an editor; training its own model on open-source bases to cut reliance on third-party models.",
+      "unique": "Run-rate revenue rose from USD 492M in May to USD 900M by Sep 2026; customers include NASA, Goldman Sachs, Citi.",
+      "why_funded": "TechCrunch says VCs see AI coding as far from winner-take-all and room for several large players; revenue nearly doubled in four months.",
+      "urls": [
+        "https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling-investors-believe-ai-coding-is-far-from-a-winner-take-all-market",
+        "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m",
+        "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
+        "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding"
+      ],
+      "claim_id": "CLM-0423",
+      "source_ids": [
+        "SRC-0714",
+        "SRC-0716",
+        "SRC-0717",
+        "SRC-0718"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_02",
+    "c_03",
+    "c_04",
+    "c_10",
+    "c_21"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 2,
+    "yc_late": 1,
+    "antler": 2,
+    "recent": 3,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.09,
+    "active_share": 0.67,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "ci",
+      "build",
+      "failure",
+      "pipeline"
+    ],
+    "ai_share": 0.33,
+    "peers": [
+      {
+        "name": "Waypoint Transit",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "We automate urban planning so cities can build cheaper and faster.",
+        "source": "YC"
+      },
+      {
+        "name": "Model Share AI",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "Model Playgrounds (all in one ML project pipelines) are our core offering. Use them to instantly deploy ML models, continuously improve them in collaboration with your team, and get rich model architecture analytics. We are also rapidly growing the largest database of reusable ML models in the world. Our platform further offers ML model reproducibility and a large repository of reusable code. And our users can also build a LinkedIn like data science portfolio page along the way. All-in-one machine learning project pipeline that improves models and deploys instantly.",
+        "source": "Antler"
+      },
+      {
+        "name": "zupply AI",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "Decarbonizing the built environment with AI-powered digital twins that automate the tracking, management, and circularity of building materials.",
+        "source": "Antler"
+      },
+      {
+        "name": "Pipekit",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Pipekit scales data & CI pipelines for enterprises",
+        "source": "YC"
+      },
+      {
+        "name": "webapp.io",
+        "cohort": "Summer 2020",
+        "status": "Acquired",
+        "one_liner": "Build webapps faster with 10x better CI/CD + preview envs",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "AI code generation and assistants: USD 7.88B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "CAGR 27.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "task software_coding: level A, counter-evidence (5 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "3 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.36x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Cognition (adjacent): Over USD 2B Series E at USD 48B valuation, Sep 2026, led by a16z, Accel, Founders Fund, General Catalyst and Avenir. Prior: over USD 1B at USD 26B post-money, May 2026. Bloomberg reported talks at USD 75B on Nov 20, 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.5,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.3,
+    "judgments_one_notch_worse": 83.1
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior DEV with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0265",
+    "CLM-0427",
+    "CLM-0423",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0509",
+    "CLM-0510",
+    "CLM-0511",
+    "CLM-0517",
+    "CLM-0528"
+  ],
+  "source_ids": [
+    "SRC-0263",
+    "SRC-0264",
+    "SRC-0265",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0714",
+    "SRC-0716",
+    "SRC-0717",
+    "SRC-0718",
+    "SRC-0731",
+    "SRC-0732",
+    "SRC-0733",
+    "SRC-0734",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798",
+    "SRC-0809",
+    "SRC-0810",
+    "SRC-0811",
+    "SRC-0817",
+    "SRC-0828"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 59
+}

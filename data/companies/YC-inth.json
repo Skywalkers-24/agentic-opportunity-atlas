@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-inth",
+  "name": "Inth",
+  "domain": "inth.com",
+  "former_names": [
+    "Consent.io",
+    "Consent"
+  ],
+  "one_liner": "Privacy and consent infrastructure that ships with your code",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Spring 2026",
+  "status": "Active",
+  "industry": "B2B",
+  "sector": "B2B -> Infrastructure",
+  "tags": [
+    "Developer Tools",
+    "Compliance",
+    "Web Development",
+    "Trust & Safety",
+    "AI"
+  ],
+  "regions": [
+    "United Kingdom",
+    "Europe",
+    "Remote",
+    "Partly Remote"
+  ],
+  "locations": "London, England, United Kingdom",
+  "team_size": {
+    "value": 3,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/inth",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": null
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Compliance / risk teams",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "grc_compliance",
+    "infra_devops",
+    "documents_privacy",
+    "dev_tools"
+  ],
+  "cluster_primary_inferred": "grc_compliance",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "grc_compliance",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "Privacy and consent infrastructure that ships with your code",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

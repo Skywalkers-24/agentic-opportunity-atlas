@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-003",
+  "name": "PII-in-telemetry scanner & redactor for Indian identifiers (DPDP)",
+  "proposition": "For engineering teams at Indian startups running self-hosted logging (OTel/Loki/ELK), when preparing for DPDP obligations from 13 May 2027 or a customer audit, this tool finds and redacts Aadhaar, PAN, GSTIN, UPI IDs, phone numbers and names in logs/traces and produces an audit report, replacing ad-hoc regex.",
+  "cluster": "PRB-04",
+  "status": "shortlisted",
+  "decision": "test",
+  "buyer": "CTO/platform lead at Indian SaaS, fintech, D2C (50 to 1,000 staff)",
+  "price_hypothesis": "₹8,000 to 25,000/month per environment; US$99 to 299 abroad",
+  "recurring_founder_hours_week": 3,
+  "operating_cost_month_inr": 3000,
+  "biggest_risk": "Indian buyers' low willingness to pay; DPDP enforcement may be slow; Datadog/Grafana add Indian recognizers",
+  "dimension_scores": {
+    "pain_urgency": 5,
+    "budget_payment": 4,
+    "solo_feasibility": 8,
+    "distribution": 5,
+    "unit_economics": 8,
+    "differentiation": 3,
+    "technical_feasibility": 8,
+    "expansion": 6
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 57.5,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      57.5,
+      57.5
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "unknown"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0025",
+    "CLM-0028",
+    "CLM-0027",
+    "CLM-0065",
+    "CLM-0063",
+    "CLM-0064",
+    "CLM-0066",
+    "CLM-0052",
+    "CLM-0073"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0021",
+    "SRC-0022",
+    "SRC-0025",
+    "SRC-0029",
+    "SRC-0030",
+    "SRC-0075",
+    "SRC-0076",
+    "SRC-0077",
+    "SRC-0078",
+    "SRC-0079",
+    "SRC-0092",
+    "SRC-0096",
+    "SRC-0097",
+    "SRC-0098"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For engineering teams at Indian startups running self-hosted logging (OTel/Loki/ELK), when preparing for DPDP obligations from 13 May 2027 or a customer audit, this tool finds and redacts Aadhaar, PAN, GSTIN, UPI IDs, phone numbers and names in logs/traces and produces an audit report, replacing ad-hoc regex.",
+      "buyer": "CTO/platform lead at Indian SaaS, fintech, D2C (50 to 1,000 staff)",
+      "daily_user": "Platform/SRE engineer",
+      "budget_owner": "CTO / DPO",
+      "sector_cluster": "PRB-04",
+      "geography": "India first; later global with GDPR identifiers",
+      "buying_trigger": "DPDP readiness project; customer DPA; audit finding of PII in logs"
+    },
+    "02_problem_evidence": [
+      "CLM-0025 [third_party_reported/medium] India DPDP Rules 2025: 2027-05-13 (rules notified 2025-11-13)",
+      "CLM-0028 [company_reported/medium] Datadog: Sensitive Data Scanner redaction in logs/APM/RUM, incl. pre-egress via Observability Pipelines",
+      "CLM-0027 [analyst_estimate/low] Indian startups: claimed <₹50,000/yr sufficient for small startups vs ₹15L to ₹2cr vendor quotes",
+      "CLM-0065 [observed/medium] Indian PII detection (spike): Synthetic 2,000-line subset: Presidio + In* recognizers at score≥0.5 matched validators exactly on Aadhaar (P 0.876), PAN (P 0.728), GSTIN (P 1.0), all R=1.0; Presidio lacks UPI and loses phone recall at ≥0.5; validators ~140k lines/s vs Presidio+spaCy ~550 lines/s",
+      "CLM-0063 [company_reported/high] Datadog Sensitive Data Scanner: $0.30 to $0.45 per scanned GB per month",
+      "CLM-0064 [company_reported/medium] India DPIIT-recognised startups: >2.62 lakh (Nov 2026)",
+      "CLM-0066 [observed/medium] Indian PII detection (test 2): Field-name context lifted precision to 0.971 (Aadhaar), 1.0 (PAN), 1.0 (phone) at recall 1.0 on known field names; with renamed (unseen) field names precision fell back to 0.887 / 0.719 / 0.702",
+      "CLM-0052 [third_party_reported/medium] Indian PII detection: Presidio has Aadhaar recognizer (not enabled by default per practitioner test); PyPI packages and public guides add PAN/GSTIN",
+      "CLM-0073 [observed/medium] PII-in-telemetry scanner & redactor for Indian identifiers (DPDP): 1 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Redacto (Antler 2025)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: DPDP readiness project; customer DPA; audit finding of PII in logs. Dependencies that could invalidate: Indian buyers' low willingness to pay; DPDP enforcement may be slow; Datadog/Grafana add Indian recognizers",
+    "04_wedge": {
+      "initial_wedge": "Scanner over sampled log exports + OTel Collector processor with Indian validators (Verhoeff checksum for Aadhaar), findings report",
+      "first_sellable_outcome": "Scanner over sampled log exports + OTel Collector processor with Indian validators (Verhoeff checksum for Aadhaar), findings report",
+      "mvp_exclusions": "No consent manager, no DSR workflow, no SaaS log hosting",
+      "prototype_scope": "~120 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Datadog Sensitive Data Scanner",
+          "note": "only for Datadog customers; per-volume billing"
+        },
+        {
+          "name": "OTel Collector redaction/transform processors (OSS)",
+          "note": "regex DIY"
+        },
+        {
+          "name": "Microsoft Presidio (OSS)",
+          "note": "general PII detection; Indian recognizers limited (feature_unknown)"
+        },
+        {
+          "name": "Nightfall / Private AI",
+          "note": "commercial DLP APIs (feature_unknown on Indian IDs)"
+        },
+        {
+          "name": "Indian DPDP platforms (PII discovery)",
+          "note": "data-store discovery focus"
+        },
+        {
+          "name": "Redacto",
+          "note": "look-alike in Antler 2025: Redacto is a provider of software privacy solutions. The company will enable customers to be compliant with GDPR, DPDP, and similar regulations."
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 3/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Deterministic validators do most detection; a small NER model (self-hosted) catches names/addresses. No LLM on raw customer data by default.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Not applicable to deterministic core",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 120,
+      "recurring_founder_hours_week": 3,
+      "operating_cost_month_inr": 3000,
+      "weeks_at_12h": 10.0,
+      "weeks_at_5h": 24.0,
+      "weeks_at_20h": 6.0
+    },
+    "08_economics": {
+      "price_hypothesis": "₹8,000 to 25,000/month per environment; US$99 to 299 abroad",
+      "price_usd_month_planning": 120,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Infra + model cost per tenant estimated <10% of price at MVP scale (assumption; no measured usage)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "80%",
+        "pessimistic": "65%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 9,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 90,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "15 to 23 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": {
+      "observed_inputs": {
+        "dpiit_recognised_startups": "262,000+ (k_dpiit_count, Nov 2026)",
+        "incumbent_price_anchor": "Datadog SDS $0.30 to 0.45/scanned GB (k_dd_sds_price)"
+      },
+      "assumptions": {
+        "share_running_own_software_with_personal_data_in_logs": [
+          0.01,
+          0.03
+        ],
+        "share_on_self_hosted_or_non_Datadog_logging": 0.6,
+        "price_inr_year": 120000
+      },
+      "calc": "262,000 × 1 to 3% × 60% ≈ 1,570 to 4,720 companies; × ₹1.2 lakh/yr ≈ ₹19 to 57 crore/yr (≈$2.2 to 6.7M at assumed ₹85/$)",
+      "reachable_year1": "10 to 30 paying teams via OSS + Indian engineering communities (assumption)",
+      "excludes": "Non-startup Indian enterprises/MNC GCCs (not counted; would enlarge SAM but need enterprise sales)",
+      "verdict": "India-only SAM supports a small profitable business, not venture scale; global expansion requires GDPR/HIPAA identifiers and competes with Datadog/Grafana bundles."
+    },
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $120/month that is ~69444 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Observability vendors, Indian DPDP platforms (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Indian buyers' low willingness to pay; DPDP enforcement may be slow; Datadog/Grafana add Indian recognizers",
+      "falsification_experiment_2_4_weeks": "Scan 3 volunteer teams' sample logs (their own data, under their control) and show findings; ask for ₹10k/month pilot; pass if ≥2 accept"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Scan 3 volunteer teams' sample logs (their own data, under their control) and show findings; ask for ₹10k/month pilot; pass if ≥2 accept",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 5,
+        "budget_payment": 4,
+        "solo_feasibility": 8,
+        "distribution": 5,
+        "unit_economics": 8,
+        "differentiation": 3,
+        "technical_feasibility": 8,
+        "expansion": 6
+      },
+      "weighted": {
+        "idea_id": "IDEA-003",
+        "name": "PII-in-telemetry scanner & redactor for Indian identifiers (DPDP)",
+        "score": 57.5,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          57.5,
+          57.5
+        ],
+        "official": true,
+        "band": "B",
+        "gates_failed": [],
+        "gates_unknown": [
+          "workflow_advantage"
+        ],
+        "founder_ready": false,
+        "decision": "test",
+        "persona_mean": 5.2,
+        "persona_min": 3,
+        "persona_max": 7,
+        "persona_spread": 4,
+        "in_top30": true,
+        "origin": "original_30",
+        "lookalikes": 1,
+        "rank": 9
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "unknown"
+      },
+      "decision": "test"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "G_red_team",
+      "dimension": "differentiation",
+      "old": 5,
+      "new": 3,
+      "claim_ref": "k_presidio_in",
+      "rationale": "Indian-ID recognizers exist in OSS and public guides; edge reduces to packaging for self-hosted log pipelines plus audit reporting.",
+      "at": "2026-11-21T17:25:19Z"
+    }
+  ],
+  "origin": "original_30",
+  "in_top30": true,
+  "lookalikes": [
+    {
+      "name": "Redacto",
+      "cohort": "Antler 2025",
+      "status": "unknown",
+      "one_liner": "Redacto is a provider of software privacy solutions. The company will enable customers to be compliant with GDPR, DPDP, and similar regulations."
+    }
+  ],
+  "lookalike_count": 1,
+  "keywords": [
+    "pii",
+    "redact",
+    "logs",
+    "privacy"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": false,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

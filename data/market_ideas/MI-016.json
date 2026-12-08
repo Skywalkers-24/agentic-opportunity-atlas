@@ -1,0 +1,274 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-016",
+  "title": "AgentKeys",
+  "name": "Permission audit and credential control for AI agents",
+  "rewrites": "IDEA-016",
+  "buyer": "Security teams approving agent access",
+  "agent_does": "inventories agent tools and credentials, flags excess permissions and recommends scoped access",
+  "human_gate": "security approves changes",
+  "wedge_vs_analog": "Cyera's roughly USD 1B Oasis deal and Cisco's roughly USD 400M Astrix deal show acquirers pay for agent identity. Both vendors are now being absorbed.",
+  "price_usd_month": 299,
+  "biggest_risk": "Big security suites bundle agent identity",
+  "category_market": {
+    "key": "iam",
+    "name": "Identity and access management",
+    "median_size_usd_b": 25.96,
+    "min_usd_b": 22.27,
+    "max_usd_b": 26.8,
+    "median_cagr_pct": 11.3,
+    "spread_x": 1.2,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 25.96,
+        "cagr_pct": 10.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/identity-access-management-iam-market-1168.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 22.27,
+        "cagr_pct": 15.1,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/identity-and-access-management-market-100373"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 26.8,
+        "cagr_pct": 11.3,
+        "url": "https://www.grandviewresearch.com/industry-analysis/identity-and-access-management-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.298,
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ],
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ]
+    },
+    {
+      "key": "astrix",
+      "company": "Astrix Security",
+      "relevance": "direct",
+      "points": 10,
+      "funding": "Cisco acquisition about USD 400M (announced 4 May 2026).",
+      "val_b": 0.4,
+      "as_of": "2026-05",
+      "does": "Non-human identity security for API keys, service accounts and OAuth tokens.",
+      "how": "Maps and secures machine credentials.",
+      "unique": "Early NHI vendor.",
+      "why_funded": "Cisco announced intent to acquire it in May 2026.",
+      "claim_id": "CLM-0287",
+      "source_ids": [
+        "SRC-0305",
+        "SRC-0306"
+      ],
+      "urls": [
+        "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/05/CSA_research_note_cisco_astrix_AI_agent_identity_market_consolidation_20260506-csa-styled.pdf",
+        "https://convergedigest.com/cisco-to-acquire-astrix-security-to-address-ai-agent-identity-risks/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 59,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 14,
+    "yc_demand": 12,
+    "ai_shift": 0,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 54,
+      "share_doubled": 63
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 31,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 6,
+      "yc_demand": 3,
+      "ai_shift": 15,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 7,
+    "yc_early": 0,
+    "yc_late": 7,
+    "antler": 0,
+    "recent": 7,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.64,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Agentic Fabriq",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "The control plane for AI agents.",
+        "source": "YC"
+      },
+      {
+        "name": "Codag",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "The AI gateway for cheaper, faster, permissioned agents.",
+        "source": "YC"
+      },
+      {
+        "name": "Pomerado",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Turn any website into an MCP for your agents, in minutes",
+        "source": "YC"
+      },
+      {
+        "name": "Alter",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Privileged Access Management for AI Agents",
+        "source": "YC"
+      },
+      {
+        "name": "Gumloop",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "The multiplayer AI agent builder. Let anyone build, IT controls access",
+        "source": "YC"
+      },
+      {
+        "name": "Saga AI",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI agents for patient access: referral intake, eligibility, and prior…",
+        "source": "YC"
+      },
+      {
+        "name": "Vespper",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "The best DOCX MCP for agents to edit microsoft word documents",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 49.0,
+    "basis": "carried over from the earlier evaluation of IDEA-016; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 4,
+      "solo_feasibility": 6,
+      "distribution": 5,
+      "unit_economics": 7,
+      "differentiation": 0,
+      "technical_feasibility": 7,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 7,
+  "lookalikes": [
+    {
+      "name": "Gumloop",
+      "cohort": "YC Winter 2024",
+      "one_liner": "The multiplayer AI agent builder. Let anyone build, IT controls access"
+    },
+    {
+      "name": "Saga AI",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI agents for patient access: referral intake, eligibility, and prior…"
+    },
+    {
+      "name": "Vespper",
+      "cohort": "YC Fall 2024",
+      "one_liner": "The best DOCX MCP for agents to edit microsoft word documents"
+    },
+    {
+      "name": "Alter",
+      "cohort": "YC Summer 2025",
+      "one_liner": "Privileged Access Management for AI Agents"
+    },
+    {
+      "name": "Agentic Fabriq",
+      "cohort": "YC Winter 2026",
+      "one_liner": "The control plane for AI agents."
+    },
+    {
+      "name": "Codag",
+      "cohort": "YC Summer 2026",
+      "one_liner": "The AI gateway for cheaper, faster, permissioned agents."
+    },
+    {
+      "name": "Pomerado",
+      "cohort": "YC Fall 2026",
+      "one_liner": "Turn any website into an MCP for your agents, in minutes"
+    }
+  ],
+  "keywords": [
+    "agent",
+    "permission",
+    "identity",
+    "access",
+    "mcp"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": true
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.077,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0243",
+    "CLM-0286",
+    "CLM-0287"
+  ],
+  "source_ids": [
+    "SRC-0199",
+    "SRC-0200",
+    "SRC-0201",
+    "SRC-0303",
+    "SRC-0304",
+    "SRC-0305",
+    "SRC-0306"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 15
+}

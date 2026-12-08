@@ -1,0 +1,413 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-101",
+  "title": "InsureOps India",
+  "name": "AI-native insurance back office run from India",
+  "upgrades": null,
+  "buyer": "US and UK insurers and MGAs",
+  "agent_does": "runs policy servicing, endorsements and claims admin as an outcome-priced service with agents and Indian reviewers",
+  "human_gate": "reviewers approve every exception",
+  "revolution": "Insurers buy finished work at a lower cost per policy, not seats.",
+  "biggest_risk": "BPO incumbents copy it",
+  "price_usd_month": 25000,
+  "themes": [
+    "insurance",
+    "services_as_software",
+    "india"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "insurance",
+    "outsourcing",
+    "policy servicing",
+    "back office"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "large BPO firms",
+    "regulation": "insurer outsourcing rules"
+  },
+  "market": {
+    "key": "bpo",
+    "name": "business process outsourcing",
+    "median": 338.175,
+    "min": 327.01,
+    "max": 406.34,
+    "n": 4,
+    "spread_x": 1.2,
+    "cagr_median": 9.8,
+    "conservative": false,
+    "size_used": 338.175,
+    "cagr_used": 9.8,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 327.01,
+        "cagr_pct": 9.7,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/business-process-outsourcing-market-111583"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 328.4,
+        "cagr_pct": 9.9,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/business-process-outsourcing-bpo-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 406.34,
+        "cagr_pct": 7.39,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/business-processing-outsourcing-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 347.95,
+        "cagr_pct": 10.05,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/business-process-outsourcing-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_insurance"
+  ],
+  "labor": [],
+  "occupations": [
+    "439041"
+  ],
+  "analogs": [
+    {
+      "key": "pibit",
+      "company": "Pibit.ai",
+      "relevance": "adjacent",
+      "points": 54,
+      "funding": "USD 7M Series A (round size), Nov 2025, led by Stellaris Venture Partners with Y Combinator and Arali Ventures; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "AI underwriting platform (CURE) for commercial insurers and MGAs that turns messy submissions into decision-ready output.",
+      "how": "Modules handle triage, document parsing, data enrichment, portfolio-specific risk scoring and workflow orchestration, with a human verification layer.",
+      "unique": "Focus on explainable, audit-ready AI that supports underwriters rather than replacing them.",
+      "why_funded": "Stellaris cited automating manual, inconsistent underwriting reviews; clients report up to 85% faster cycles and 700 bps loss ratio gains.",
+      "urls": [
+        "https://finance.yahoo.com/news/pibit-ai-lands-7m-series-140000893.html",
+        "https://iireporter.com/pibit-ai-raises-7m-to-advance-ai-underwriting-platform/",
+        "https://b2b.economictimes.indiatimes.com/news/entrepreneur/pibitai-secures-7-million-series-a-funding-to-revolutionize-underwriting-automation/125485535"
+      ],
+      "claim_id": "CLM-0380",
+      "source_ids": [
+        "SRC-0572",
+        "SRC-0573",
+        "SRC-0574"
+      ]
+    },
+    {
+      "key": "five_sigma",
+      "company": "Five Sigma",
+      "relevance": "adjacent",
+      "points": 48,
+      "funding": "Series A extension from Aquiline Technology Growth (amount not stated), Jan 2022, after a USD 12M Series A led by 83North in Sep 2021; total over USD 20M; no 2024 to 2026 round found",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2022-01",
+      "does": "AI-native claims management platform for insurers, MGAs, TPAs and self-insured groups, with multi-agent assistant Clive.",
+      "how": "Cloud-native claims system with embedded AI and ML automates claim workflows and gives adjusters recommendations; adds no-code n8n automation.",
+      "unique": "Pushing toward no-touch claims where AI advances the claim and adjusters oversee; Starr selected it in Jan 2026.",
+      "why_funded": "CEO said Aquiline's investment supports its plan for agile, fully digital, data-driven claims solutions.",
+      "urls": [
+        "https://fintech.global/2022/01/21/five-sigma-extends-series-a-for-claims-management/",
+        "https://www.businesswire.com/news/home/20210913005173/en/Insuretech-Innovator-Five-Sigma-Raises-$12-Million-to-Accelerate-Growth-and-Expansion-Plans",
+        "https://www.prnewswire.com/il/news-releases/starr-modernizes-pc-and-specialty-claims-with-five-sigmas-ai-claims-platform-and-clive-302669986.html"
+      ],
+      "claim_id": "CLM-0379",
+      "source_ids": [
+        "SRC-0569",
+        "SRC-0570",
+        "SRC-0571"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40",
+    "b2_20",
+    "b2_22",
+    "b2_23"
+  ],
+  "predictions_warning": [
+    "b1_33",
+    "b1_37",
+    "b2_21",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "insurance",
+      "outsourcing",
+      "policy servicing",
+      "back office"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Clicks Health",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "AI agents for your healthcare back-office operations.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "business process outsourcing: USD 338.175B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 9.8% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 54,
+      "abstained": false,
+      "evidence": "Pibit.ai (adjacent): USD 7M Series A (round size), Nov 2025, led by Stellaris Venture Partners with Y Combinator and Arali Ventures; valuation not disclosed"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.9,
+    "min": 54,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.3,
+    "judgments_one_notch_worse": 81.4
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0351",
+    "CLM-0380",
+    "CLM-0379",
+    "CLM-0472",
+    "CLM-0492",
+    "CLM-0494",
+    "CLM-0495",
+    "CLM-0467",
+    "CLM-0470",
+    "CLM-0493",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0473",
+    "SRC-0474",
+    "SRC-0475",
+    "SRC-0476",
+    "SRC-0569",
+    "SRC-0570",
+    "SRC-0571",
+    "SRC-0572",
+    "SRC-0573",
+    "SRC-0574",
+    "SRC-0780",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0803",
+    "SRC-0804",
+    "SRC-0805",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 93
+}

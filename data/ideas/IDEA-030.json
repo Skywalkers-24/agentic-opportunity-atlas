@@ -1,0 +1,348 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-030",
+  "name": "Service-assisted support-agent quality audit (fixed-fee)",
+  "proposition": "For B2B SaaS teams with an LLM support agent in production, when leadership asks 'how often is the bot wrong?', this fixed-fee audit samples their traces, labels failures with a taxonomy, and delivers a regression set plus a report, replacing guesswork; the regression set seeds the CI gate product.",
+  "cluster": "PRB-01",
+  "status": "hypothesis",
+  "decision": "watch",
+  "buyer": "Head of Support / CTO at 20 to 300 person B2B SaaS",
+  "price_hypothesis": "$1,500 to 3,000 per audit; converts to $99 to 199/mo gate",
+  "recurring_founder_hours_week": 6,
+  "operating_cost_month_inr": 4000,
+  "biggest_risk": "Service work does not scale; customers may not share traces",
+  "dimension_scores": {
+    "pain_urgency": 7,
+    "budget_payment": 6,
+    "solo_feasibility": 6,
+    "distribution": 5,
+    "unit_economics": 5,
+    "differentiation": 1,
+    "technical_feasibility": 7,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 55.0,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      55.0,
+      55.0
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "unknown",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "fail"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": "workflow_advantage",
+  "claim_ids": [
+    "CLM-0022",
+    "CLM-0023",
+    "CLM-0057",
+    "CLM-0055",
+    "CLM-0061",
+    "CLM-0068",
+    "CLM-0051",
+    "CLM-0100"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0019",
+    "SRC-0073",
+    "SRC-0074",
+    "SRC-0079",
+    "SRC-0083",
+    "SRC-0085",
+    "SRC-0093",
+    "SRC-0101",
+    "SRC-0102"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For B2B SaaS teams with an LLM support agent in production, when leadership asks 'how often is the bot wrong?', this fixed-fee audit samples their traces, labels failures with a taxonomy, and delivers a regression set plus a report, replacing guesswork; the regression set seeds the CI gate product.",
+      "buyer": "Head of Support / CTO at 20 to 300 person B2B SaaS",
+      "daily_user": "AI engineer",
+      "budget_owner": "CTO / Head of Support",
+      "sector_cluster": "PRB-01",
+      "geography": "Global (US/EU remote)",
+      "buying_trigger": "Board/customer escalation about bot quality; before expanding bot scope"
+    },
+    "02_problem_evidence": [
+      "CLM-0022 [third_party_reported/medium] AI agent teams: quality cited by ~1/3 (32%); latency 20%",
+      "CLM-0023 [third_party_reported/medium] AI agent teams: 89% observability; 52.4% offline evals; 37.3% online evals",
+      "CLM-0057 [company_reported/medium] Fin AI agent: >12,000 companies use Fin's products",
+      "CLM-0055 [third_party_reported/medium] Conversational AI for customer service: rapid consolidation: Salesforce buying Fin, Salesforce buying Cresta, Dialpad buying Ada, SoundHound buying LivePerson, Five9 buying Level AI (pending); acquired functions include automated QA",
+      "CLM-0061 [company_reported/high] Langfuse: ClickHouse (announced with $400M Series D, 2026-01-16)",
+      "CLM-0068 [company_reported/medium] Freshdesk Freddy AI Agent: built-in test runs of up to 100 queries with answered/unanswered status, ratings and PDF export (pre-deployment), Insights on Enterprise",
+      "CLM-0051 [company_reported/medium] Langfuse: CI regression gate via GitHub Action on datasets (May 2026)",
+      "CLM-0100 [observed/medium] Service-assisted support-agent quality audit (fixed-fee): 8 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Intryc (YC Summer 2024); Tergle (YC Winter 2025); Clarm (YC Spring 2025); Minimal AI (YC Summer 2025); Multifactor (YC Fall 2025); Papaya (YC Fall 2026); Magpie (Antler 2024); Super IT (Antler 2025)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Board/customer escalation about bot quality; before expanding bot scope. Dependencies that could invalidate: Service work does not scale; customers may not share traces",
+    "04_wedge": {
+      "initial_wedge": "Export traces → founder-run labelling with tooling → report + 100-case eval set",
+      "first_sellable_outcome": "Export traces → founder-run labelling with tooling → report + 100-case eval set",
+      "mvp_exclusions": "No ongoing monitoring in MVP; no access to production systems (exports only)",
+      "prototype_scope": "~80 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Langfuse / LangSmith (self-serve evals)",
+          "note": "tools, not done-for-you"
+        },
+        {
+          "name": "AI consultancies / agencies",
+          "note": "custom engagements"
+        },
+        {
+          "name": "Promptfoo (OpenAI acquiring)",
+          "note": "OSS red-team"
+        },
+        {
+          "name": "Internal QA teams",
+          "note": "default"
+        },
+        {
+          "name": "Intryc",
+          "note": "look-alike in YC Summer 2024: Intryc is the unified quality assurance, governance, and training…"
+        },
+        {
+          "name": "Tergle",
+          "note": "look-alike in YC Winter 2025: AI Agents for Audit"
+        },
+        {
+          "name": "Clarm",
+          "note": "look-alike in YC Spring 2025: Build governed AI agents on your own data, without code"
+        },
+        {
+          "name": "Minimal AI",
+          "note": "look-alike in YC Summer 2025: AI Agents for E-commerce Customer Support"
+        },
+        {
+          "name": "Multifactor",
+          "note": "look-alike in YC Fall 2025: Zero-trust authentication, authorization, and auditing for AI agents"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 1/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "LLM pre-labels; founder reviews every label (human-in-loop disclosed). Not marketed as autonomous.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 80,
+      "recurring_founder_hours_week": 6,
+      "operating_cost_month_inr": 4000,
+      "weeks_at_12h": 6.7,
+      "weeks_at_5h": 16.0,
+      "weeks_at_20h": 4.0
+    },
+    "08_economics": {
+      "price_hypothesis": "$1,500 to 3,000 per audit; converts to $99 to 199/mo gate",
+      "price_usd_month_planning": 1500,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 1,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 10,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "2 to 3 weeks of selling after MVP (assumption)",
+      "metric_note": "One-time fees are not MRR; report as revenue."
+    },
+    "11_market_size": {
+      "observed_inputs": {
+        "fin_ai_agent_companies": ">12,000 (k_fin_users; vendor claim, one platform)",
+        "consolidation": "k_cx_consolidation"
+      },
+      "assumptions": {
+        "share_buying_external_audit_per_year": [
+          0.005,
+          0.02
+        ],
+        "audit_price_usd": 1500,
+        "other_platform_multiplier": "not applied (unsourced)"
+      },
+      "calc": "12,000 × 0.5 to 2% ≈ 60 to 240 audits/yr × $1,500 ≈ $90k to 360k/yr service revenue on Fin's base alone",
+      "reachable_year1": "5 to 20 audits (assumption; founder-hour capped at ~10 h/audit)",
+      "excludes": "Other AI-agent platforms (Zendesk, Ada, Decagon, Sierra, in-house), unsourced counts",
+      "verdict": "Service-capped; useful as paid discovery. Platform owners (Salesforce/Fin) increasingly ship QA themselves."
+    },
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $1500/month that is ~5556 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Observability vendors (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Service work does not scale; customers may not share traces",
+      "falsification_experiment_2_4_weeks": "Offer 3 audits at $500 founding price; pass if 2 buy and 1 converts to subscription"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Offer 3 audits at $500 founding price; pass if 2 buy and 1 converts to subscription",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 7,
+        "budget_payment": 6,
+        "solo_feasibility": 6,
+        "distribution": 5,
+        "unit_economics": 5,
+        "differentiation": 1,
+        "technical_feasibility": 7,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-030",
+        "name": "Service-assisted support-agent quality audit (fixed-fee)",
+        "score": 55.0,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          55.0,
+          55.0
+        ],
+        "official": true,
+        "band": "B",
+        "gates_failed": [
+          "workflow_advantage"
+        ],
+        "gates_unknown": [
+          "part_time_operable"
+        ],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 8,
+        "rank": 35
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "unknown",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "fail"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "G_red_team",
+      "dimension": "differentiation",
+      "old": 4,
+      "new": 3,
+      "claim_ref": "k_langfuse_ci",
+      "rationale": "Self-serve tooling for the deliverable exists; differentiation is founder labour and taxonomy only.",
+      "at": "2026-11-21T17:25:19Z"
+    },
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 3,
+      "new": 1,
+      "claim_ref": "k_crowd_IDEA-030",
+      "rationale": "8 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:20Z"
+    }
+  ],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Intryc",
+      "cohort": "YC Summer 2024",
+      "status": "Active",
+      "one_liner": "Intryc is the unified quality assurance, governance, and training…"
+    },
+    {
+      "name": "Tergle",
+      "cohort": "YC Winter 2025",
+      "status": "Active",
+      "one_liner": "AI Agents for Audit"
+    },
+    {
+      "name": "Clarm",
+      "cohort": "YC Spring 2025",
+      "status": "Active",
+      "one_liner": "Build governed AI agents on your own data, without code"
+    },
+    {
+      "name": "Minimal AI",
+      "cohort": "YC Summer 2025",
+      "status": "Active",
+      "one_liner": "AI Agents for E-commerce Customer Support"
+    },
+    {
+      "name": "Multifactor",
+      "cohort": "YC Fall 2025",
+      "status": "Active",
+      "one_liner": "Zero-trust authentication, authorization, and auditing for AI agents"
+    },
+    {
+      "name": "Papaya",
+      "cohort": "YC Fall 2026",
+      "status": "Active",
+      "one_liner": "Continuously improve the quality of your AI agents."
+    },
+    {
+      "name": "Magpie",
+      "cohort": "Antler 2024",
+      "status": "unknown",
+      "one_liner": "Magpie is an AI-driven platform that automates quality assessments and coaching for customer support teams, unlocking insights and enhancing performance across all support channels."
+    },
+    {
+      "name": "Super IT",
+      "cohort": "Antler 2025",
+      "status": "unknown",
+      "one_liner": "AI agents delivering superhuman IT support"
+    }
+  ],
+  "lookalike_count": 8,
+  "keywords": [
+    "support",
+    "ai agent",
+    "quality",
+    "audit"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-002",
+  "title": "AuthFlow",
+  "name": "Prior authorization agent for specialty practices",
+  "upgrades": "MI-042",
+  "buyer": "Practice managers at specialty groups (oncology, imaging, orthopaedics)",
+  "agent_does": "reads the order and chart, checks payer rules, fills and submits the request, answers payer questions and chases status",
+  "human_gate": "staff approve each submission",
+  "revolution": "Prior authorization moves from fax and phone to agent-to-payer exchange as payers must open APIs.",
+  "biggest_risk": "Payer APIs may make simple requests trivial and free",
+  "price_usd_month": 1500,
+  "themes": [
+    "healthcare_admin"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "prior authorization",
+    "prior auth",
+    "payer",
+    "clinic"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "payer portals and EHR add-ons",
+    "regulation": "CMS interoperability and prior authorization rule (CMS-0057-F) sets payer API deadlines in 2026 to 2027 (not re-sourced this session)"
+  },
+  "market": {
+    "key": "prior_auth",
+    "name": "Prior-authorization software",
+    "median": 1.5,
+    "min": 0.7219,
+    "max": 2.76,
+    "n": 3,
+    "spread_x": 3.8,
+    "cagr_median": 19.38,
+    "conservative": false,
+    "size_used": 1.5,
+    "cagr_used": 19.38,
+    "estimates": [
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 2.76,
+        "cagr_pct": 10.2,
+        "url": "https://www.verifiedmarketresearch.com/product/prior-authorization-software-market/",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights (AI-based)",
+        "size_usd_b": 0.7219,
+        "cagr_pct": 31.69,
+        "url": "https://www.fortunebusinessinsights.com/ai-based-prior-authorization-automation-market-118733",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence (AI-based)",
+        "size_usd_b": 1.5,
+        "cagr_pct": 19.38,
+        "url": "https://www.mordorintelligence.com/pt/industry-reports/ai-based-prior-authorization-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "rcm"
+  ],
+  "labor": [],
+  "occupations": [
+    "436013",
+    "292072"
+  ],
+  "analogs": [
+    {
+      "key": "cohere_health",
+      "company": "Cohere Health",
+      "relevance": "adjacent",
+      "points": 66,
+      "funding": "USD 90M Series C (round size), May 2025, led by Temasek; total funding USD 200M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-05",
+      "does": "Clinical intelligence and AI prior authorization platform for health plans and risk-bearing providers.",
+      "how": "Cohere Unify combines clinical notes and claims data to speed coverage decisions; AI auto-approves up to 90% of requests.",
+      "unique": "Clinician-led model; processes 12M+ prior authorization requests a year for about 600,000 providers.",
+      "why_funded": "Flare Capital cited real clinical intelligence, a rebuilt prior authorization approach and 93% provider satisfaction.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/cohere-health-secures-90m-series-c-to-expand-ai-powered-platform-transforming-health-plan-clinical-decision-making-302454527.html",
+        "https://www.coherehealth.com/news/cohere-health-raises-90m-scale-ai-powered-services"
+      ],
+      "claim_id": "CLM-0366",
+      "source_ids": [
+        "SRC-0532",
+        "SRC-0533"
+      ]
+    },
+    {
+      "key": "anterior",
+      "company": "Anterior",
+      "relevance": "adjacent",
+      "points": 54,
+      "funding": "USD 40M oversubscribed round (round size, series not named), Feb 2026, with NEA, Sequoia, FPV and Kinnevik; lead not stated; total USD 64M",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "Clinician-led AI platform for health plans covering prior authorization, payment integrity and risk adjustment workflows.",
+      "how": "Deploys AI inside plan clinical workflows alongside embedded Forward Deployed Clinicians; reports a five-day average deployment.",
+      "unique": "Implementation-led model with embedded clinicians; KLAS-validated 99.24% clinical accuracy in live production.",
+      "why_funded": "FPV cited measurable return on AI; company cited production deployments at major plans such as Geisinger, supporting organizations covering 50M lives.",
+      "urls": [
+        "https://anterior.com/insights/announcements/anterior-raises-40m-series/",
+        "https://www.mobihealthnews.com/news/anterior-raises-40m-scale-genai-health-plan-workflows"
+      ],
+      "claim_id": "CLM-0367",
+      "source_ids": [
+        "SRC-0534",
+        "SRC-0535"
+      ]
+    },
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ]
+    },
+    {
+      "key": "tennr",
+      "company": "Tennr",
+      "relevance": "adjacent",
+      "points": 76,
+      "funding": "USD 101M Series C (round size) at USD 605M valuation, Jun 2025, led by IVP with a16z, Lightspeed, GV, ICONIQ, Foundation Capital",
+      "val_b": 0.605,
+      "exit": false,
+      "as_of": "2025-06",
+      "does": "Automates patient referral intake for referral-based care providers, turning faxed documents into processed patient intakes.",
+      "how": "Document models trained on 100M+ medical documents classify and extract referral data; Tennr Network gives all parties real-time referral status.",
+      "unique": "Works with existing workflows: no EMR replacement, no provider retraining, no change in how documents are shared.",
+      "why_funded": "IVP cited fit with existing healthcare workflows; company said revenue more than tripled since its Series B two quarters earlier.",
+      "urls": [
+        "https://fortune.com/2025/06/18/tennr-health-tech-ai-patient-referral-ivp-a16z-lightspeed-iconiq-series-c/",
+        "https://www.homecaremag.com/tennr-raises-101m-series-c-improve-patient-referrals-process/",
+        "https://siliconangle.com/2025/06/18/ai-startup-tennr-raises-101m-revolutionize-patient-referrals",
+        "https://www.mobihealthnews.com/news/tennr-openai-test-ai-agents-prior-authorization"
+      ],
+      "claim_id": "CLM-0364",
+      "source_ids": [
+        "SRC-0524",
+        "SRC-0525",
+        "SRC-0526",
+        "SRC-0527"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "prior authorization",
+      "prior auth",
+      "payer",
+      "clinic"
+    ],
+    "ai_share": 0.0,
+    "peers": [
+      {
+        "name": "Janeen",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Prior auths and benefits investigation for infusion clinics ",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "Prior-authorization software: USD 1.5B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 19.38% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Commure (direct): USD 70M at USD 7B post-money, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 90.8,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.7,
+    "judgments_one_notch_worse": 83.8
+  },
+  "founder_fit": {
+    "score": 50.0,
+    "basis": "carried over from MI-042 (category prior 'HC' (agent judgment) with the crowding rule applied (6 look-alikes, penalty 2))"
+  },
+  "claim_ids": [
+    "CLM-0252",
+    "CLM-0366",
+    "CLM-0367",
+    "CLM-0290",
+    "CLM-0364",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0226",
+    "SRC-0227",
+    "SRC-0228",
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0524",
+    "SRC-0525",
+    "SRC-0526",
+    "SRC-0527",
+    "SRC-0532",
+    "SRC-0533",
+    "SRC-0534",
+    "SRC-0535",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 24
+}

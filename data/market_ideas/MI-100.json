@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-100",
+  "title": "ApprovalGate",
+  "name": "Human approval workflow for agent actions",
+  "rewrites": null,
+  "buyer": "Teams deploying agents",
+  "agent_does": "routes risky agent actions to approvers in Slack with context and logs decisions",
+  "human_gate": "approvers decide",
+  "wedge_vs_analog": "Agent identity vendors sold for about USD 1B; approval routing is the human side.",
+  "price_usd_month": 199,
+  "biggest_risk": "Agent platforms build it",
+  "category_market": {
+    "key": "aigov",
+    "name": "AI governance",
+    "median_size_usd_b": 0.37,
+    "min_usd_b": 0.34,
+    "max_usd_b": 0.8392,
+    "median_cagr_pct": 28.15,
+    "spread_x": 2.5,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 0.8392,
+        "cagr_pct": 31.4,
+        "url": "https://www.gminsights.com/industry-analysis/ai-governance-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 0.34,
+        "cagr_pct": 28.15,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-governance-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 0.37,
+        "cagr_pct": 27.08,
+        "url": "https://straitsresearch.com/report/ai-governance-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.019,
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ],
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 44,
+    "size": 2,
+    "growth": 15,
+    "analog_proof": 8,
+    "yc_demand": 8,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 44,
+      "share_doubled": 44
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 46,
+    "by_part": {
+      "size": 23,
+      "growth": 0,
+      "analog_proof": 12,
+      "yc_demand": 7,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 4,
+    "yc_early": 2,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.18,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Golf",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Agentic AI Security and Governance",
+        "source": "YC"
+      },
+      {
+        "name": "truthsystems",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Automatically blocking risky behavior with real-time governance agents",
+        "source": "YC"
+      },
+      {
+        "name": "withHuman",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "The Approval Layer for AI Agents",
+        "source": "YC"
+      },
+      {
+        "name": "Velt",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "SDK for adding an agent and human governance layer to your product",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "category prior 'SEC' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Golf",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Agentic AI Security and Governance"
+    },
+    {
+      "name": "truthsystems",
+      "cohort": "YC Summer 2025",
+      "one_liner": "Automatically blocking risky behavior with real-time governance agents"
+    }
+  ],
+  "keywords": [
+    "approval",
+    "agent",
+    "governance",
+    "human in the loop"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 5.263,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0257",
+    "CLM-0286"
+  ],
+  "source_ids": [
+    "SRC-0241",
+    "SRC-0242",
+    "SRC-0243",
+    "SRC-0303",
+    "SRC-0304"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SEC",
+  "market_rank": 64
+}

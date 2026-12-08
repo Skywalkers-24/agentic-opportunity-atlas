@@ -1,0 +1,65 @@
+{
+ "jobs": 300,
+ "ground_truth": {
+  "dependency": 21,
+  "ok": 195,
+  "transient": 45,
+  "poison": 24,
+  "regression": 15
+ },
+ "failed_first_pass": 105,
+ "groups": 4,
+ "pure_groups": 4,
+ "jobs_classified_correctly": 105,
+ "classification_accuracy": 1.0,
+ "plan": {
+  "RuntimeError|duplicate key value violates unique constraint \"payments_order_id_key\"|qtasks.py:charge": {
+   "class": "data_conflict_needs_human",
+   "count": 21,
+   "deploys": {
+    "v1": 12,
+    "v2": 9
+   }
+  },
+  "ConnectionError|upstream payments API timed out|qtasks.py:charge": {
+   "class": "retry",
+   "count": 45,
+   "deploys": {
+    "v1": 28,
+    "v2": 17
+   }
+  },
+  "TypeError|can only concatenate str (not \"float\") to str|qtasks.py:charge": {
+   "class": "poison_quarantine",
+   "count": 24,
+   "deploys": {
+    "v1": 13,
+    "v2": 11
+   }
+  },
+  "AttributeError|'NoneType' object has no attribute 'currency'|qtasks.py:charge": {
+   "class": "regression_since_deploy",
+   "count": 15,
+   "deploys": {
+    "v2": 15
+   }
+  }
+ },
+ "requeue": {
+  "retryable": 45,
+  "sent_before_crash": 22,
+  "sent_after_resume": 23,
+  "sent_on_second_run": 0,
+  "ledger_size_minus_retryable": 0
+ },
+ "after_retry_still_failed_by_truth": {
+  "dependency": 21,
+  "poison": 24,
+  "regression": 15
+ },
+ "not_tested": [
+  "LLM-written summaries and fix suggestions (no model API key authorised)",
+  "real Celery/Sidekiq, real Redis, multi-worker races",
+  "real production logs"
+ ]
+}

@@ -1,0 +1,409 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-035",
+  "title": "APFlow",
+  "name": "Invoice-to-pay agent with exception resolution",
+  "upgrades": "MI-034",
+  "buyer": "AP teams at mid-market companies",
+  "agent_does": "captures invoices, matches POs and receipts, resolves exceptions with buyers and vendors, and schedules payment",
+  "human_gate": "AP approves payment runs",
+  "revolution": "AP clerks become reviewers of the few invoices the agent cannot clear.",
+  "biggest_risk": "Crowded and consolidating",
+  "price_usd_month": 1500,
+  "themes": [
+    "finance_accounting"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "accounts payable",
+    "invoice",
+    "ap automation",
+    "match"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "AP suites and spend platforms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ap",
+    "name": "Accounts payable automation",
+    "median": 5.7,
+    "min": 5.42,
+    "max": 6.17,
+    "n": 3,
+    "spread_x": 1.1,
+    "cagr_median": 14.0,
+    "conservative": false,
+    "size_used": 5.7,
+    "cagr_used": 14.0,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 6.17,
+        "cagr_pct": 12.44,
+        "url": "https://www.mordorintelligence.com/industry-reports/ap-automation-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "The Business Research Company",
+        "size_usd_b": 5.42,
+        "cagr_pct": 21.6,
+        "url": "https://www.thebusinessresearchcompany.com/report/accounts-payable-automation-global-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Custom Market Insights",
+        "size_usd_b": 5.7,
+        "cagr_pct": 14.0,
+        "url": "https://www.custommarketinsights.com/press-releases/accounts-payable-automation-apa-market-size/",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "acct"
+  ],
+  "labor": [],
+  "occupations": [
+    "433031"
+  ],
+  "analogs": [
+    {
+      "key": "ramp",
+      "company": "Ramp",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'.",
+      "val_b": 44.0,
+      "exit": false,
+      "as_of": "2026-06",
+      "does": "Corporate cards and spend management with automated controls.",
+      "how": "Software layer over card spend that auto-categorises, enforces policy and closes books faster.",
+      "unique": "Finance automation sold on savings; expanded from cards into procurement and bill pay.",
+      "why_funded": "Large, recurring finance-ops spend with measurable savings.",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/ramp-raises-series-f-44-120000632.html"
+      ],
+      "claim_id": "CLM-0276",
+      "source_ids": [
+        "SRC-0289"
+      ]
+    },
+    {
+      "key": "rillet",
+      "company": "Rillet",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ],
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ]
+    },
+    {
+      "key": "brex_capital_one",
+      "company": "Brex",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Acquired by Capital One for USD 5.15B in cash and stock; announced Jan 22, 2026, completed Apr 2026 (about USD 2.56B cash plus 10.7M COF shares); prior private valuation USD 12.3B per CNBC",
+      "val_b": 5.15,
+      "exit": true,
+      "as_of": "2026-04",
+      "does": "AI-native business finance platform combining corporate cards, expense management, bill pay and business banking.",
+      "how": "Pairs every money movement with spend controls; expenses file themselves and accounting is automated from the card swipe.",
+      "unique": "Global card-issuing infrastructure for local cards in 50+ countries; serves 1 in 3 US startups.",
+      "why_funded": "Brex framed the deal around growth using Capital One's scale, distribution and balance sheet; Forbes cites USD 700M gross revenue run-rate.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20260122016437/en/Brex",
+        "https://www.brex.com/journal/brex-and-capital-one-join-forces",
+        "https://finance.yahoo.com/markets/stocks/articles/capital-one-completes-brex-buyout-152400899.html",
+        "https://www.forbes.com/sites/jeffkauflin/2026/01/23/why-capital-ones-5-billion-acquisition-of-fintech-brex-could-be-another-masterstroke-for-billionaire-richard-fairbank/"
+      ],
+      "claim_id": "CLM-0390",
+      "source_ids": [
+        "SRC-0601",
+        "SRC-0602",
+        "SRC-0603",
+        "SRC-0604"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "accounts payable",
+      "invoice",
+      "ap automation",
+      "match"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Accounts payable automation: USD 5.7B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 14.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Ramp (adjacent): USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 89.7,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.7,
+    "judgments_one_notch_worse": 83.9
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from MI-034 (category prior 'FIN' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0234",
+    "CLM-0276",
+    "CLM-0274",
+    "CLM-0390",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0171",
+    "SRC-0172",
+    "SRC-0173",
+    "SRC-0285",
+    "SRC-0286",
+    "SRC-0289",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0601",
+    "SRC-0602",
+    "SRC-0603",
+    "SRC-0604",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 52
+}

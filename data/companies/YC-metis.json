@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-metis",
+  "name": "Metis",
+  "domain": "withmetis.ai",
+  "former_names": [],
+  "one_liner": "Infrastructure to build reliable agents",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Summer 2025",
+  "status": "Acquired",
+  "industry": "B2B",
+  "sector": "B2B -> Infrastructure",
+  "tags": [],
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Remote",
+    "Fully Remote"
+  ],
+  "locations": "San Francisco, CA, USA; Remote",
+  "team_size": {
+    "value": 13,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/metis",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": true
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Platform / SRE / DevOps teams",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "infra_devops"
+  ],
+  "cluster_primary_inferred": "infra_devops",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "infra_devops",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "Infrastructure to build reliable agents",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

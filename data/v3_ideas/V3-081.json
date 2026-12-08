@@ -1,0 +1,380 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-081",
+  "title": "DemandAgent",
+  "name": "Demand planning agent for mid-market brands",
+  "upgrades": null,
+  "buyer": "Planning teams at consumer and industrial brands",
+  "agent_does": "forecasts demand from sales and signals, explains changes and drafts purchase plans",
+  "human_gate": "planners approve plans",
+  "revolution": "Gartner expects 70% of large firms on AI demand forecasting by 2030.",
+  "biggest_risk": "Planning suites add AI",
+  "price_usd_month": 2000,
+  "themes": [
+    "supply_chain_logistics",
+    "manufacturing_industrial"
+  ],
+  "task_type": "financial_analysis",
+  "keywords": [
+    "demand planning",
+    "forecasting",
+    "inventory",
+    "supply chain"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "planning suites",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ai_supply_chain",
+    "name": "AI in supply chain",
+    "median": 9.95,
+    "min": 7.67,
+    "max": 13.93,
+    "n": 4,
+    "spread_x": 1.8,
+    "cagr_median": 35.7,
+    "conservative": false,
+    "size_used": 9.95,
+    "cagr_used": 35.7,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2025,
+        "size_usd_b": 13.93,
+        "cagr_pct": 20.2,
+        "forecast_period": "2025-2032",
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-in-supply-chain-market-114588383.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 9.96,
+        "cagr_pct": 39.53,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-supply-chain-market-118270"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 7.67,
+        "cagr_pct": 34.12,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/artificial-intelligence-supply-chain-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 9.94,
+        "cagr_pct": 37.29,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/ai-in-supply-chain-market"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "131081"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_19",
+    "b1_20",
+    "b1_21",
+    "b1_22"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_29",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_17"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 4,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.18,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "demand planning",
+      "forecasting",
+      "inventory",
+      "supply chain"
+    ],
+    "ai_share": 0.4,
+    "peers": [
+      {
+        "name": "Waybill",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "Agentic procurement & inventory for deep tech teams.",
+        "source": "YC"
+      },
+      {
+        "name": "Guac",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-powered forecasting & replenishment for grocery",
+        "source": "YC"
+      },
+      {
+        "name": "Attain",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "One-Stop Shop for Convenience Store Inventory",
+        "source": "YC"
+      },
+      {
+        "name": "autone",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Inventory management SaaS for Retail & Consumer brands",
+        "source": "YC"
+      },
+      {
+        "name": "Response",
+        "cohort": "Summer 2020",
+        "status": "Active",
+        "one_liner": "Organizing the world's inventory.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AI in supply chain: USD 9.95B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 35.7% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task financial_analysis: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "5 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.18x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.8,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.4,
+    "judgments_one_notch_worse": 79.5
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "category prior SC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0338",
+    "CLM-0453",
+    "CLM-0454",
+    "CLM-0455",
+    "CLM-0456",
+    "CLM-0452",
+    "CLM-0463",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0524"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0422",
+    "SRC-0423",
+    "SRC-0424",
+    "SRC-0425",
+    "SRC-0766",
+    "SRC-0767",
+    "SRC-0768",
+    "SRC-0769",
+    "SRC-0770",
+    "SRC-0777",
+    "SRC-0783",
+    "SRC-0824"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 97
+}

@@ -1,0 +1,391 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-010",
+  "title": "GapCloser",
+  "name": "Value-based care gap closure agent",
+  "upgrades": null,
+  "buyer": "Population health teams at ACOs and health plans",
+  "agent_does": "finds open care gaps and risk-adjustment gaps across claims and charts, reaches patients and schedules visits",
+  "human_gate": "clinicians approve outreach plans",
+  "revolution": "Quality bonuses are earned by agents that work every gap, not by staff who reach a fraction.",
+  "biggest_risk": "Risk-adjustment audits",
+  "price_usd_month": 5000,
+  "themes": [
+    "healthcare_admin",
+    "clinical"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "care gap",
+    "value based",
+    "population health",
+    "risk adjustment"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "population health platforms",
+    "regulation": "CMS quality rules; audit risk on risk adjustment"
+  },
+  "market": {
+    "key": "ai_healthcare",
+    "name": "AI in healthcare",
+    "median": 26.05,
+    "min": 9.8,
+    "max": 39.34,
+    "n": 4,
+    "spread_x": 4.0,
+    "cagr_median": 31.45,
+    "conservative": false,
+    "size_used": 26.05,
+    "cagr_used": 31.45,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 39.34,
+        "cagr_pct": 43.96,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/artificial-intelligence-in-healthcare-market-100534"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 36.7,
+        "cagr_pct": 38.9,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-healthcare-market"
+      },
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 9.8,
+        "cagr_pct": 24.0,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/artifical-intelligence-healthcare-market"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 15.4,
+        "cagr_pct": 17.2,
+        "forecast_period": "to 2033",
+        "url": "https://www.verifiedmarketresearch.com/product/artificial-intelligence-ai-in-healthcare-market/"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "436013"
+  ],
+  "analogs": [
+    {
+      "key": "innovaccer",
+      "company": "Innovaccer",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 275M Series F (round size, primary plus secondary), Jan 2025, with B Capital, Kaiser Permanente, M12 and others; primary post-money about USD 3.45B per TechCrunch sources; total USD 675M. Axios Pro (Aug 2026) says it is seeking about USD 250M more",
+      "val_b": 3.45,
+      "exit": false,
+      "as_of": "2025-01",
+      "does": "Healthcare data and AI platform unifying patient data across EHRs for value-based care, population health and admin work.",
+      "how": "Data Activation Platform unifies EHR data; adds copilots and agents for prior authorization, documentation, care management and contact center.",
+      "unique": "Aims to be a one-stop shop for healthcare AI; serves six of the top 10 US health systems.",
+      "why_funded": "Danaher cited an aligned data and AI vision; company cited 50% yearly revenue growth for five years and positive Q4 2024 cash flow.",
+      "urls": [
+        "https://www.fiercehealthcare.com/health-tech/innovaccer-clinches-275m-series-f-funding-build-out-ai-cloud-capabilities",
+        "https://www.businesswire.com/news/home/20250109241872/en",
+        "https://www.axios.com/pro/health-tech-deals/2026/08/10/innovaccer-raising-200m-primary"
+      ],
+      "claim_id": "CLM-0371",
+      "source_ids": [
+        "SRC-0546",
+        "SRC-0547",
+        "SRC-0548"
+      ]
+    },
+    {
+      "key": "hippocratic",
+      "company": "Hippocratic AI",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 126M Series C (round size) at USD 3.5B valuation, Nov 2025, led by Avenir Growth; total funding USD 404M",
+      "val_b": 3.5,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "Safety-focused generative AI agents for patient-facing, non-diagnostic clinical tasks for health systems, payers and pharma.",
+      "how": "Deploys AI agents that run patient interactions; company reports 1,000+ clinical use cases and 115M+ patient interactions with no safety issues.",
+      "unique": "Safety is the core pitch; Avenir says it became the safe choice for executives deploying healthcare AI agents.",
+      "why_funded": "Avenir cited category leadership and safety-earned trust after speaking with many customers; a16z cited rapid growth amid labor and patient access crisis.",
+      "urls": [
+        "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+        "https://www.businesswire.com/news/home/20251103432446/en/Hippocratic-AI-",
+        "https://www.fiercehealthcare.com/ai-and-machine-learning/hippocratic-ai-lands-126m-series-c-expand-patient-facing-ai-agents-fuel-ma"
+      ],
+      "claim_id": "CLM-0363",
+      "source_ids": [
+        "SRC-0521",
+        "SRC-0522",
+        "SRC-0523"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "care gap",
+      "value based",
+      "population health",
+      "risk adjustment"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "AI in healthcare: USD 26.05B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 31.45% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Innovaccer (direct): USD 275M Series F (round size, primary plus secondary), Jan 2025, with B Capital, Kaiser Permanente, M12 and others; primary post-money about USD 3.45B per TechCrunch sources; total USD 675M. Axios Pro (Aug 2026) says it is seeking about USD 250M more"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.5,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.3,
+    "judgments_one_notch_worse": 82.7
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior HC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0319",
+    "CLM-0371",
+    "CLM-0363",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0347",
+    "SRC-0348",
+    "SRC-0349",
+    "SRC-0350",
+    "SRC-0521",
+    "SRC-0522",
+    "SRC-0523",
+    "SRC-0546",
+    "SRC-0547",
+    "SRC-0548",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 60
+}

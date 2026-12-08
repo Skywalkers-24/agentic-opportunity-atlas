@@ -1,0 +1,501 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-113",
+  "title": "SaaS Support Agent",
+  "name": "Resolution agent for B2B software support",
+  "upgrades": null,
+  "buyer": "Support teams at B2B software companies",
+  "agent_does": "resolves technical tickets using docs, logs and account data, reproduces issues and files bugs with context",
+  "human_gate": "engineers approve product changes",
+  "revolution": "Most tickets close with a fix, not a reply.",
+  "biggest_risk": "Crowded",
+  "price_usd_month": 2000,
+  "themes": [
+    "customer_service"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "support",
+    "ticket",
+    "customer support",
+    "saas"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "helpdesk platforms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "customer_service_sw",
+    "name": "customer service software or help desk software",
+    "median": 14.6,
+    "min": 10.95,
+    "max": 19.11,
+    "n": 4,
+    "spread_x": 1.7,
+    "cagr_median": 19.4,
+    "conservative": false,
+    "size_used": 14.6,
+    "cagr_used": 19.4,
+    "estimates": [
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 14.9,
+        "cagr_pct": 20.9,
+        "forecast_period": "2025-2033",
+        "url": "https://www.verifiedmarketresearch.com/product/customer-service-software-market/"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 10.95,
+        "cagr_pct": 19.1,
+        "forecast_period": "2025-2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/customer-service-software-global-market-report"
+      },
+      {
+        "publisher": "SkyQuest Technology",
+        "base_year": 2025,
+        "size_usd_b": 14.3,
+        "cagr_pct": 9.4,
+        "forecast_period": "2026-2033",
+        "url": "https://www.skyquestt.com/report/help-desk-software-market"
+      },
+      {
+        "publisher": "Cognitive Market Research",
+        "base_year": 2026,
+        "size_usd_b": 19.11,
+        "cagr_pct": 19.7,
+        "forecast_period": "2026-2033",
+        "url": "https://www.cognitivemarketresearch.com/customer-service-software-market-report"
+      }
+    ]
+  },
+  "other_markets": [
+    "contact"
+  ],
+  "labor": [
+    {
+      "soc": "434051",
+      "title": "Customer service representatives",
+      "employment": 2900000,
+      "median_pay": 45760,
+      "wage_bill_usd_b": 132.7
+    }
+  ],
+  "occupations": [
+    "434051",
+    "151232"
+  ],
+  "analogs": [
+    {
+      "key": "decagon",
+      "company": "Decagon",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    },
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "direct",
+      "points": 100,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 29,
+    "yc_early": 18,
+    "yc_late": 11,
+    "antler": 1,
+    "recent": 12,
+    "rate_multiple": 0.44,
+    "early_per_batch": 2.25,
+    "late_per_batch": 1.0,
+    "active_share": 0.72,
+    "yc_acquired": 2,
+    "keywords_used": [
+      "support",
+      "ticket",
+      "customer support"
+    ],
+    "ai_share": 0.93,
+    "peers": [
+      {
+        "name": "Cignara",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "AI Customer Support for Fortune 500-scale enterprises",
+        "source": "YC"
+      },
+      {
+        "name": "Clad Labs",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "AI support done right",
+        "source": "YC"
+      },
+      {
+        "name": "Clarm",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Build governed AI agents on your own data, without code",
+        "source": "YC"
+      },
+      {
+        "name": "Lapel",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Infrastructure to power every customer interaction.",
+        "source": "YC"
+      },
+      {
+        "name": "Minimal AI",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI Agents for E-commerce Customer Support",
+        "source": "YC"
+      },
+      {
+        "name": "Duckie",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Build AI Support Agents in Minutes",
+        "source": "YC"
+      },
+      {
+        "name": "Intryc",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Intryc is the unified quality assurance, governance, and training…",
+        "source": "YC"
+      },
+      {
+        "name": "Magpie",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Magpie is an AI-driven platform that automates quality assessments and coaching for customer support teams, unlocking insights and enhancing performance across all support channels.",
+        "source": "Antler"
+      },
+      {
+        "name": "Open",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Enterprise AI customer support",
+        "source": "YC"
+      },
+      {
+        "name": "Parahelp",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Build an AI support agent that securely uses all your tools",
+        "source": "YC"
+      },
+      {
+        "name": "Rulebase",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "AI customer operations for regulated industries.",
+        "source": "YC"
+      },
+      {
+        "name": "Wavelength",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Build Magical Customer Experiences",
+        "source": "YC"
+      },
+      {
+        "name": "Ariglad",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Knowledge base maintenance on auto-pilot",
+        "source": "YC"
+      },
+      {
+        "name": "Gluetrail",
+        "cohort": "Winter 2023",
+        "status": "Inactive",
+        "one_liner": "Create step by step articles with screenshots and videos 10x faster",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "customer service software or help desk software: USD 14.6B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "US wage bill USD 132.7B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 19.4% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "29 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.44x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Sierra (direct): USD 950M at USD 15.8B, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "12 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 90.2,
+    "min": 62,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.2,
+    "judgments_one_notch_worse": 83.3
+  },
+  "founder_fit": {
+    "score": 50.0,
+    "basis": "category prior CX with crowding penalty 2 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0348",
+    "CLM-0279",
+    "CLM-0278",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530",
+    "CLM-0539"
+  ],
+  "source_ids": [
+    "SRC-0292",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0460",
+    "SRC-0461",
+    "SRC-0462",
+    "SRC-0463",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0783",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830",
+    "SRC-0840",
+    "SRC-0841"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 37
+}

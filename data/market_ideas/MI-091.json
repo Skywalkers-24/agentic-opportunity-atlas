@@ -1,0 +1,155 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-091",
+  "title": "SiteLog",
+  "name": "Inspection video to defect report",
+  "rewrites": null,
+  "buyer": "Inspectors and QA leads",
+  "agent_does": "turns walkthrough video into a defect list with locations",
+  "human_gate": "an inspector approves",
+  "wedge_vs_analog": "Field capture is an adoption path Trunk Tools uses.",
+  "price_usd_month": 199,
+  "biggest_risk": "Accuracy on defects",
+  "category_market": {
+    "key": "constr_sw",
+    "name": "Construction software",
+    "median_size_usd_b": 14.125,
+    "min_usd_b": 10.4,
+    "max_usd_b": 17.85,
+    "median_cagr_pct": 11.45,
+    "spread_x": 1.7,
+    "n_estimates": 2,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 17.85,
+        "cagr_pct": 13.5,
+        "url": "https://www.emergenresearch.com/industry-report/construction-software-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 10.4,
+        "cagr_pct": 9.4,
+        "url": "https://straitsresearch.com/report/construction-software-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.706,
+  "analogs": [
+    {
+      "key": "trunk",
+      "company": "Trunk Tools",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "as_of": "2026",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ],
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 35,
+    "size": 16,
+    "growth": 5,
+    "analog_proof": 4,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 30,
+      "share_doubled": 40
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 55,
+    "by_part": {
+      "size": 9,
+      "growth": 10,
+      "analog_proof": 16,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior 'IND' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 5,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 4,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "inspection",
+    "defect",
+    "video",
+    "construction"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 0.142,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0264",
+    "CLM-0305"
+  ],
+  "source_ids": [
+    "SRC-0261",
+    "SRC-0262",
+    "SRC-0331",
+    "SRC-0332"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "IND",
+  "market_rank": 89
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-066",
+  "title": "BookingVoice",
+  "name": "Voice receptionist for service businesses",
+  "rewrites": null,
+  "buyer": "Salons, garages and repair shops",
+  "agent_does": "answers calls, books slots and takes messages",
+  "human_gate": "owner handles exceptions",
+  "wedge_vs_analog": "Same voice stack, small-business buyer.",
+  "price_usd_month": 99,
+  "biggest_risk": "Many cheap competitors",
+  "category_market": {
+    "key": "voice",
+    "name": "AI voice agents",
+    "median_size_usd_b": 2.5,
+    "min_usd_b": 2.32,
+    "max_usd_b": 3.0,
+    "median_cagr_pct": 39.0,
+    "spread_x": 1.3,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 2.5,
+        "cagr_pct": 39.0,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-voice-agents-market-report"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 2.32,
+        "cagr_pct": 42.0,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/voice-agents-market-174295232.html"
+      },
+      {
+        "publisher": "Astute Analytica",
+        "size_usd_b": 3.0,
+        "cagr_pct": 31.1,
+        "url": "https://www.astuteanalytica.com/ja/industry-report/ai-voice-agent-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.125,
+  "analogs": [
+    {
+      "key": "elevenlabs",
+      "company": "ElevenLabs",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 500M at USD 11B, Feb 2026; USD 300M tender at USD 22B, Sep 2026.",
+      "val_b": 11.0,
+      "as_of": "2026-02",
+      "does": "Voice AI: speech synthesis and conversational voice agents.",
+      "how": "Models plus an agent platform.",
+      "unique": "Quality voice models with a large developer base; over USD 500M ARR in early 2026.",
+      "why_funded": "Voice is the interface for support, sales and media.",
+      "claim_id": "CLM-0297",
+      "source_ids": [
+        "SRC-0320",
+        "SRC-0321"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation",
+        "https://www.unite.ai/elevenlabs-closes-300m-employee-tender-offer-at-22b-valuation/"
+      ]
+    },
+    {
+      "key": "vapi",
+      "company": "Vapi",
+      "relevance": "adjacent",
+      "points": 6,
+      "funding": "USD 50M Series B at about USD 500M, May 2026, led by Peak XV.",
+      "val_b": 0.5,
+      "as_of": "2026-05",
+      "does": "Voice-agent developer platform.",
+      "how": "Infrastructure for building phone agents; chosen by Amazon Ring over 40 rivals.",
+      "unique": "Developer-first voice agent stack.",
+      "why_funded": "Enterprise voice-agent rollouts.",
+      "claim_id": "CLM-0298",
+      "source_ids": [
+        "SRC-0322"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/05/12/vapi-hits-500m-valuation-as-amazon-ring-chose-its-ai-platform-over-40-rivals/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 43,
+    "size": 6,
+    "growth": 15,
+    "analog_proof": 12,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 39,
+      "share_doubled": 48
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 47,
+    "by_part": {
+      "size": 19,
+      "growth": 0,
+      "analog_proof": 8,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior 'CX' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "receptionist",
+    "booking",
+    "voice",
+    "appointment"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.8,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0262",
+    "CLM-0297",
+    "CLM-0298"
+  ],
+  "source_ids": [
+    "SRC-0256",
+    "SRC-0257",
+    "SRC-0258",
+    "SRC-0320",
+    "SRC-0321",
+    "SRC-0322"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "CX",
+  "market_rank": 70
+}

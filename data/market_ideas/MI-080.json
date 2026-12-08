@@ -1,0 +1,273 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-080",
+  "title": "FreightAudit",
+  "name": "Carrier invoice audit agent",
+  "rewrites": null,
+  "buyer": "Shippers and 3PLs",
+  "agent_does": "compares invoices with contracted rates and shipment data and disputes overcharges",
+  "human_gate": "approval before dispute",
+  "wedge_vs_analog": "Freight audit runs on contingency fees today; an agent lowers the cost to serve.",
+  "price_usd_month": 299,
+  "biggest_risk": "Established audit firms",
+  "category_market": {
+    "key": "tms",
+    "name": "Transportation management systems",
+    "median_size_usd_b": 18.6,
+    "min_usd_b": 15.0,
+    "max_usd_b": 18.7,
+    "median_cagr_pct": 10.6,
+    "spread_x": 1.2,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 18.7,
+        "cagr_pct": 9.8,
+        "url": "https://www.fortunebusinessinsights.com/transportation-management-system-market-105954"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 18.6,
+        "cagr_pct": 17.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/transportation-management-systems-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.0,
+        "cagr_pct": 10.6,
+        "url": "https://www.gminsights.com/industry-analysis/transportation-management-system-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.93,
+  "analogs": [
+    {
+      "key": "augment",
+      "company": "Augment (logistics)",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 85M Series A, USD 110M total.",
+      "val_b": null,
+      "as_of": "2025-09",
+      "does": "AI trained on logistics workflows.",
+      "how": "Assistant for logistics teams.",
+      "unique": "Launched in 2024 with large seed funding.",
+      "why_funded": "Logistics paperwork and communication volume.",
+      "claim_id": "CLM-0296",
+      "source_ids": [
+        "SRC-0319"
+      ],
+      "urls": [
+        "https://techfundingnews.com/with-85m-funding-augment-develops-chatgpt-like-ai-trained-on-logistics-workflows/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 51,
+    "size": 16,
+    "growth": 5,
+    "analog_proof": 4,
+    "yc_demand": 15,
+    "ai_shift": 4,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 46,
+      "share_doubled": 56
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 39,
+    "by_part": {
+      "size": 9,
+      "growth": 10,
+      "analog_proof": 16,
+      "yc_demand": 0,
+      "ai_shift": 11,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 11,
+    "yc_early": 4,
+    "yc_late": 7,
+    "antler": 0,
+    "recent": 7,
+    "rate_multiple": 1.27,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.64,
+    "active_share": 1.0,
+    "ai_share": 0.73,
+    "peers": [
+      {
+        "name": "Ekho Labs",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "World Model for Freight",
+        "source": "YC"
+      },
+      {
+        "name": "Peer",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI-native freight brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "transload",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Measure freight with security cameras",
+        "source": "YC"
+      },
+      {
+        "name": "Cartage",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Autonomous freight coordination",
+        "source": "YC"
+      },
+      {
+        "name": "Forge",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI native freight forwarder and customs broker",
+        "source": "YC"
+      },
+      {
+        "name": "Lighthouz AI",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…",
+        "source": "YC"
+      },
+      {
+        "name": "Manifold Freight",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Aggregating Spot Freight Opportunities for Carriers",
+        "source": "YC"
+      },
+      {
+        "name": "BiggerPicture",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The freight appointment network for carriers, shippers and warehouses",
+        "source": "YC"
+      },
+      {
+        "name": "Tiriel AI",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "The AI workforce for freight dispatch",
+        "source": "YC"
+      },
+      {
+        "name": "BeGo",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "BeGo Connects cargo shippers with truck suppliers in Mexico and US",
+        "source": "YC"
+      },
+      {
+        "name": "SEND",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "Flexport for Africa - Digital Freight forwarder and Customs Broker.",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 48.5,
+    "basis": "category prior 'SC' (agent judgment) with the crowding rule applied (7 look-alikes, penalty 2)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 4,
+      "unit_economics": 6,
+      "differentiation": 2,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 7,
+  "lookalikes": [
+    {
+      "name": "Manifold Freight",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Aggregating Spot Freight Opportunities for Carriers"
+    },
+    {
+      "name": "Forge",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI native freight forwarder and customs broker"
+    },
+    {
+      "name": "Lighthouz AI",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…"
+    },
+    {
+      "name": "Cartage",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Autonomous freight coordination"
+    },
+    {
+      "name": "transload",
+      "cohort": "YC Spring 2026",
+      "one_liner": "Measure freight with security cameras"
+    },
+    {
+      "name": "Peer",
+      "cohort": "YC Summer 2026",
+      "one_liner": "AI-native freight brokerage"
+    },
+    {
+      "name": "Ekho Labs",
+      "cohort": "YC Summer 2026",
+      "one_liner": "World Model for Freight"
+    }
+  ],
+  "keywords": [
+    "freight",
+    "audit",
+    "invoice",
+    "logistics"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.108,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0261",
+    "CLM-0296"
+  ],
+  "source_ids": [
+    "SRC-0253",
+    "SRC-0254",
+    "SRC-0255",
+    "SRC-0319"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SC",
+  "market_rank": 41
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-037",
+  "title": "CollectAI",
+  "name": "Collections agent that negotiates payment plans",
+  "rewrites": null,
+  "buyer": "Finance teams with overdue B2B invoices",
+  "agent_does": "contacts customers, finds the dispute reason, offers plans within limits and records promises",
+  "human_gate": "finance sets limits",
+  "wedge_vs_analog": "AR automation is a USD 3 to 12.6B category. The agent handles disputes and plans, not just reminders.",
+  "price_usd_month": 249,
+  "biggest_risk": "AR vendors add agents",
+  "category_market": {
+    "key": "ar",
+    "name": "Accounts receivable automation",
+    "median_size_usd_b": 4.84,
+    "min_usd_b": 3.0,
+    "max_usd_b": 12.6,
+    "median_cagr_pct": 13.31,
+    "spread_x": 4.2,
+    "n_estimates": 4,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 4.88,
+        "cagr_pct": 13.42,
+        "url": "https://www.fortunebusinessinsights.com/accounts-receivable-automation-market-116151"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 4.8,
+        "cagr_pct": 13.2,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounts-receivable-automation-market-report"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 12.6,
+        "cagr_pct": 13.6,
+        "url": "https://www.verifiedmarketresearch.com/product/accounts-receivable-automation-market/"
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 3.0,
+        "cagr_pct": 9.34,
+        "url": "https://www.imarcgroup.com/accounts-receivable-automation-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.242,
+  "analogs": [
+    {
+      "key": "rillet",
+      "company": "Rillet",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "as_of": "2026-08",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 33,
+    "size": 6,
+    "growth": 9,
+    "analog_proof": 8,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 33,
+      "share_doubled": 38
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 57,
+    "by_part": {
+      "size": 19,
+      "growth": 6,
+      "analog_proof": 12,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 3,
+    "recent": 3,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "ABIVO",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AI collections staff that can call, text, and email clients ensuring timely follow-ups and reducing overdue invoices.",
+        "source": "Antler"
+      },
+      {
+        "name": "Paysaction",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Accelerate your accounts receivable collection through instant payment splits",
+        "source": "Antler"
+      },
+      {
+        "name": "Tennis Finance",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "Automated Collections for Accounts Receivable through AI-driven collections via phone, text, and email.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 54.0,
+    "basis": "category prior 'FIN' (agent judgment) with the crowding rule applied (3 look-alikes, penalty 1)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 3,
+  "lookalikes": [
+    {
+      "name": "ABIVO",
+      "cohort": "Antler 2025",
+      "one_liner": "AI collections staff that can call, text, and email clients ensuring timely follow-ups and reducing overdue invoices."
+    },
+    {
+      "name": "Paysaction",
+      "cohort": "Antler 2023",
+      "one_liner": "Accelerate your accounts receivable collection through instant payment splits"
+    },
+    {
+      "name": "Tennis Finance",
+      "cohort": "Antler 2022",
+      "one_liner": "Automated Collections for Accounts Receivable through AI-driven collections via phone, text, and email."
+    }
+  ],
+  "keywords": [
+    "collection",
+    "receivable",
+    "dunning",
+    "invoice"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 33468,
+  "share_of_serviceable_for_100m_arr": 0.413,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0235",
+    "CLM-0274"
+  ],
+  "source_ids": [
+    "SRC-0174",
+    "SRC-0175",
+    "SRC-0176",
+    "SRC-0177",
+    "SRC-0285",
+    "SRC-0286"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "FIN",
+  "market_rank": 92
+}

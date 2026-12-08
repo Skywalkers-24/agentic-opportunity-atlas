@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-08",
+  "name": "Indian SMB finance compliance (GST/43B(h))",
+  "who_experiences": "Accountants, CA firms, SMB finance",
+  "budget_owner": "Owner/CA partner",
+  "buying_trigger": "Monthly GST filing; year-end audit",
+  "current_workflow": "Tally, Excel, Vyapar TaxOne/Suvit, ClearTax",
+  "why_unsolved": "Price anchors very low (₹7,000/yr unlimited); many tools; GSTN data access via GSP licensing.",
+  "model_progress_persistence": "Persists; but low willingness to pay.",
+  "claim_ids": [
+    "CLM-0049",
+    "CLM-0034"
+  ],
+  "source_ids": [
+    "SRC-0020",
+    "SRC-0038",
+    "SRC-0039",
+    "SRC-0040",
+    "SRC-0068",
+    "SRC-0069"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

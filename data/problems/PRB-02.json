@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-02",
+  "name": "Kafka/stream operations incidents",
+  "who_experiences": "Platform/data-infra engineers on-call",
+  "budget_owner": "Head of platform",
+  "buying_trigger": "Consumer lag alert, poison message, DLQ growth",
+  "current_workflow": "Grafana/Datadog lag dashboards, kcat/CLI, custom replay consumers, Conduktor/Kpow UIs",
+  "why_unsolved": "Tools show lag well; remediation (safe skip/replay with tracking) remains scripted/custom.",
+  "model_progress_persistence": "Persists: operational, not model-limited; incumbents could add features.",
+  "claim_ids": [
+    "CLM-0037",
+    "CLM-0036",
+    "CLM-0035"
+  ],
+  "source_ids": [
+    "SRC-0041",
+    "SRC-0042",
+    "SRC-0043",
+    "SRC-0044"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

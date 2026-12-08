@@ -1,0 +1,452 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-013",
+  "title": "RecordsAI",
+  "name": "Medical records retrieval and summary for claims and litigation",
+  "upgrades": null,
+  "buyer": "Insurers and law firms handling injury claims",
+  "agent_does": "requests records from providers, follows up, organises thousands of pages and writes a chronology with page citations",
+  "human_gate": "a reviewer approves the summary",
+  "revolution": "Weeks of paralegal page-turning become a cited chronology the same day.",
+  "biggest_risk": "Crowded in plaintiff law",
+  "price_usd_month": 2000,
+  "themes": [
+    "legal",
+    "insurance"
+  ],
+  "task_type": "legal_review_drafting",
+  "keywords": [
+    "medical records",
+    "chronology",
+    "personal injury",
+    "claims"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "record retrieval vendors",
+    "regulation": "HIPAA authorisations"
+  },
+  "market": {
+    "key": "legal_tech",
+    "name": "legal technology",
+    "median": 32.875,
+    "min": 29.81,
+    "max": 34.15,
+    "n": 4,
+    "spread_x": 1.1,
+    "cagr_median": 10.6,
+    "conservative": false,
+    "size_used": 32.875,
+    "cagr_used": 10.6,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 33.97,
+        "cagr_pct": 9.9,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/legal-technology-market-109527"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 34.15,
+        "cagr_pct": 13.22,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/de/industry-reports/global-legal-tech-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 31.78,
+        "cagr_pct": 11.3,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/legal-technology-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 29.81,
+        "cagr_pct": 9.42,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/legal-technology-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "claims_sw"
+  ],
+  "labor": [
+    {
+      "soc": "131031",
+      "title": "Claims adjusters, examiners and investigators",
+      "employment": 365300,
+      "median_pay": 76790,
+      "wage_bill_usd_b": 28.05
+    }
+  ],
+  "occupations": [
+    "232011",
+    "131031"
+  ],
+  "analogs": [
+    {
+      "key": "supio",
+      "company": "Supio",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 60M Series B (round size), Apr 2025, led by Sapphire Ventures with Mayfield and Thomson Reuters Ventures; total USD 91M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-04",
+      "does": "AI platform for personal injury and mass tort plaintiff firms that turns case documents into insights and drafts.",
+      "how": "Document Intelligence Platform pairs specialized AI with human expert verification to cut hallucinations in case analysis and drafting.",
+      "unique": "Human expert verification layer for accuracy; helped TorHoerman Law win a USD 495M verdict against Abbott.",
+      "why_funded": "Sapphire cited exponential growth showing firms adopt AI with measurable case advantages; ARR grew 4x after its Series A.",
+      "urls": [
+        "https://www.supio.com/press/supio-announces-60m-series-b-to-accelerate-adoption-of-legal-ai-in-plaintiff-law",
+        "https://www.supio.com/press/g2-next-generation-of-legal-ai"
+      ],
+      "claim_id": "CLM-0406",
+      "source_ids": [
+        "SRC-0652",
+        "SRC-0653"
+      ]
+    },
+    {
+      "key": "evenup",
+      "company": "EvenUp",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 150M Series E (round size) at over USD 2B valuation, Oct 2025, led by Bessemer with REV (RELX), B Capital, SignalFire, Lightspeed and others; total USD 385M",
+      "val_b": 2.0,
+      "exit": false,
+      "as_of": "2025-10",
+      "does": "AI platform for personal injury firms automating demand letters, medical summaries and case work across the case lifecycle.",
+      "how": "Claims Intelligence Platform uses its Piai model, trained on hundreds of thousands of injury cases and millions of medical records, to draft and review.",
+      "unique": "Proprietary injury-case training data; AI drafts, reviews and suggests strategy proactively rather than on request.",
+      "why_funded": "Fourth round in two years, each preempted by investors; valuation more than doubled in under a year; RELX's REV invested.",
+      "urls": [
+        "https://www.evenuplaw.com/blog/evenup-2b-valuation/",
+        "https://finance.yahoo.com/news/evenup-raises-150m-series-e-123000389.html",
+        "https://www.lawnext.com/2025/10/evenup-ai-platform-for-personal-injury-lawyers-raises-150m-at-2b-valuation.html",
+        "https://ecosystem.techto.org/companies/evenup"
+      ],
+      "claim_id": "CLM-0401",
+      "source_ids": [
+        "SRC-0634",
+        "SRC-0635",
+        "SRC-0636",
+        "SRC-0637"
+      ]
+    },
+    {
+      "key": "eve_legal",
+      "company": "Eve",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 103M Series B (round size) at over USD 1B valuation, Sep 2025, led by Spark Capital with a16z, Lightspeed and Menlo; no later round found",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2025-09",
+      "does": "Legal AI platform for plaintiff law firms handling case work from intake to resolution.",
+      "how": "Agents summarize records and draft documents; Auditor reviews every document for risk; Analyst finds patterns across the docket, with human checkpoints.",
+      "unique": "Pairs a fast-updating AI architecture with a client transformation team that tailors workflows to each firm.",
+      "why_funded": "Spark cited traction with hundreds of plaintiff firms in under two years; Eve added 350+ firms in eight months.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/eve-raises-103-million-at-1-billion-valuation-to-help-plaintiff-firms-deliver-justice-through-ai-transformation-302570807.html",
+        "https://legaltechnology.com/plaintiff-legal-ai-startup-eve-raises-103m-series-b-at-a-1bn-valuation/",
+        "https://www.eve.legal/tort-report/eve-named-to-the-agentic-list-2026",
+        "https://finance.yahoo.com/technology/ai/articles/more-350-000-plaintiff-cases-130100811.html"
+      ],
+      "claim_id": "CLM-0402",
+      "source_ids": [
+        "SRC-0638",
+        "SRC-0639",
+        "SRC-0640",
+        "SRC-0641"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_23",
+    "b1_24",
+    "b1_25",
+    "b1_26",
+    "b1_27",
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_11",
+    "c_12"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "medical records",
+      "chronology",
+      "personal injury",
+      "claims"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "legal technology: USD 32.875B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 95,
+      "abstained": false,
+      "evidence": "US wage bill USD 28.05B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task legal_review_drafting: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "EvenUp (direct): USD 150M Series E (round size) at over USD 2B valuation, Oct 2025, led by Bessemer with REV (RELX), B Capital, SignalFire, Lightspeed and others; total USD 385M"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 91.2,
+    "min": 60,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 15,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.8,
+    "judgments_one_notch_worse": 84.8
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0333",
+    "CLM-0406",
+    "CLM-0401",
+    "CLM-0402",
+    "CLM-0457",
+    "CLM-0458",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0461",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0518",
+    "CLM-0519",
+    "CLM-0538"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0403",
+    "SRC-0404",
+    "SRC-0405",
+    "SRC-0406",
+    "SRC-0634",
+    "SRC-0635",
+    "SRC-0636",
+    "SRC-0637",
+    "SRC-0638",
+    "SRC-0639",
+    "SRC-0640",
+    "SRC-0641",
+    "SRC-0652",
+    "SRC-0653",
+    "SRC-0771",
+    "SRC-0772",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0775",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0818",
+    "SRC-0819",
+    "SRC-0838",
+    "SRC-0839"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 19
+}

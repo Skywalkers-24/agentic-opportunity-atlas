@@ -1,0 +1,363 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-019",
+  "title": "PolicyCheck",
+  "name": "Policy checking and coverage comparison agent",
+  "upgrades": null,
+  "buyer": "Brokers and corporate risk managers",
+  "agent_does": "compares issued policies with binders and quotes, flags coverage gaps and drafts correction requests",
+  "human_gate": "a broker approves requests",
+  "revolution": "Coverage gaps are caught before the claim, not after.",
+  "biggest_risk": "Narrow",
+  "price_usd_month": 800,
+  "themes": [
+    "insurance"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "policy",
+    "coverage",
+    "insurance",
+    "comparison"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "agency systems",
+    "regulation": "E&O exposure is reduced"
+  },
+  "market": {
+    "key": "insurtech",
+    "name": "Insurtech",
+    "median": 17.54,
+    "min": 14.14,
+    "max": 19.06,
+    "n": 3,
+    "spread_x": 1.3,
+    "cagr_median": 15.36,
+    "conservative": false,
+    "size_used": 17.54,
+    "cagr_used": 15.36,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 19.06,
+        "cagr_pct": 24.1,
+        "url": "https://www.fortunebusinessinsights.com/insurtech-market-112110",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Credence Research",
+        "size_usd_b": 17.54,
+        "cagr_pct": 15.36,
+        "url": "https://www.credenceresearch.com/report/insurtech-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence (insurance software)",
+        "size_usd_b": 14.14,
+        "cagr_pct": 6.31,
+        "url": "https://www.mordorintelligence.com/industry-reports/insurance-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "idp"
+  ],
+  "labor": [],
+  "occupations": [
+    "413021"
+  ],
+  "analogs": [
+    {
+      "key": "sixfold",
+      "company": "Sixfold",
+      "relevance": "adjacent",
+      "points": 54,
+      "funding": "USD 30M Series B (round size), Jan 2026, led by Brewer Lane with strategic investment from Guidewire, plus Bessemer and Salesforce Ventures; total over USD 50M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI underwriting platform that runs underwriting tasks end to end for P&C and life and health insurers.",
+      "how": "AI agents execute submission work inside underwriters' existing workbenches, policy admin systems and email, while underwriters set risk appetite.",
+      "unique": "No rip-and-replace; 1M+ submissions processed across 40+ lines for insurers with USD 265B gross written premium.",
+      "why_funded": "Company cites proven production use: Skyward cut quote response time 35%; Zurich saves up to 2 hours per submission.",
+      "urls": [
+        "https://www.sixfold.ai/content/post/series-b-ai-underwriter",
+        "https://iireporter.com/sixfold-raises-30-million-series-b/",
+        "https://coverager.com/sixfold-raises-30m-series-b/"
+      ],
+      "claim_id": "CLM-0377",
+      "source_ids": [
+        "SRC-0563",
+        "SRC-0564",
+        "SRC-0565"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "policy",
+      "coverage",
+      "insurance",
+      "comparison"
+    ],
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Inka Insurance",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "We simplify insurance so that you get coverage that works for you with no jargon, no confusion—just clarity and protection that fits your life, not the other way around.",
+        "source": "Antler"
+      },
+      {
+        "name": "Covrzy",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Business Insurance Incredibly Simple - Best coverage for your business - Affordable plans - Tailored benefits for your business - Expert consultation",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Insurtech: USD 17.54B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 15.36% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "0 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 54,
+      "abstained": false,
+      "evidence": "Sixfold (adjacent): USD 30M Series B (round size), Jan 2026, led by Brewer Lane with strategic investment from Guidewire, plus Bessemer and Salesforce Ventures; total over USD 50M; valuation not disclosed"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.1,
+    "min": 54,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.4,
+    "judgments_one_notch_worse": 79.6
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0242",
+    "CLM-0377",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0196",
+    "SRC-0197",
+    "SRC-0198",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0563",
+    "SRC-0564",
+    "SRC-0565",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 108
+}

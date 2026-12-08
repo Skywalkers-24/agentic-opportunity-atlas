@@ -1,0 +1,394 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-006",
+  "title": "BenefitCall",
+  "name": "Payer call agent for benefits verification and claim status",
+  "upgrades": null,
+  "buyer": "Revenue cycle teams at providers and billing companies",
+  "agent_does": "calls payers to verify benefits, check claim status and get reference numbers, then posts results to the billing system",
+  "human_gate": "staff review exceptions",
+  "revolution": "Hold time with payers, a large hidden labor cost, is handed to agents that call in parallel.",
+  "biggest_risk": "Payer IVRs and APIs may remove the need for calls",
+  "price_usd_month": 1500,
+  "themes": [
+    "healthcare_admin"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "payer",
+    "benefits",
+    "verification",
+    "claim status",
+    "voice"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "clearinghouses with eligibility APIs",
+    "regulation": "HIPAA"
+  },
+  "market": {
+    "key": "rcm",
+    "name": "Revenue cycle management (healthcare)",
+    "median": 85.2,
+    "min": 65.49,
+    "max": 163.72,
+    "n": 3,
+    "spread_x": 2.5,
+    "cagr_median": 12.4,
+    "conservative": false,
+    "size_used": 85.2,
+    "cagr_used": 12.4,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 163.72,
+        "cagr_pct": 12.75,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/revenue-cycle-management-market-100275",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 65.49,
+        "cagr_pct": 12.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/revenue-cycle-management-market-153900104.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 85.2,
+        "cagr_pct": 11.53,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/revenue-cycle-management-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "voice"
+  ],
+  "labor": [
+    {
+      "soc": "434051",
+      "title": "Customer service representatives",
+      "employment": 2900000,
+      "median_pay": 45760,
+      "wage_bill_usd_b": 132.7
+    }
+  ],
+  "occupations": [
+    "433021",
+    "434051"
+  ],
+  "analogs": [
+    {
+      "key": "infinitus",
+      "company": "Infinitus Systems",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 51.5M Series C (round size), Oct 2024, led by Andreessen Horowitz with Memorial Hermann; total USD 102.9M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2024-10",
+      "does": "Voice AI agents that automate healthcare phone calls such as benefit verification, prior authorization and patient outreach.",
+      "how": "Agents run long payer calls under a coordination layer limiting talk to approved topics; FastTrack navigates IVR menus and hold queues.",
+      "unique": "Guardrails restricting topics to prevent hallucinations; payer knowledge graph built from millions of calls; 100M+ call minutes.",
+      "why_funded": "Round was announced on the strength of its AI guardrails; CEO cited a large opportunity to change how healthcare exchanges administrative data.",
+      "urls": [
+        "https://hitconsultant.net/2024/10/25/infinitus-secures-51-5m-to-advance-ai-powered-phone-automation-in-healthcare/",
+        "https://theaiinsider.tech/2024/10/24/infinitus-systems-raises-51-5m-series-c-funding-on-the-strength-of-ai-guardrails/",
+        "https://www.pmf.show/blog/infinitus-ankit-jain-voice-ai-healthcare-51-5m-series-c-a16z"
+      ],
+      "claim_id": "CLM-0369",
+      "source_ids": [
+        "SRC-0540",
+        "SRC-0541",
+        "SRC-0542"
+      ]
+    },
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "payer",
+      "benefits",
+      "verification",
+      "claim status",
+      "voice"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Revenue cycle management (healthcare): USD 85.2B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "US wage bill USD 132.7B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 12.4% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Commure (adjacent): USD 70M at USD 7B post-money, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.3,
+    "min": 60,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.0,
+    "judgments_one_notch_worse": 80.8
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior HC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0230",
+    "CLM-0369",
+    "CLM-0290",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530",
+    "CLM-0539"
+  ],
+  "source_ids": [
+    "SRC-0160",
+    "SRC-0161",
+    "SRC-0162",
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0540",
+    "SRC-0541",
+    "SRC-0542",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0808",
+    "SRC-0830",
+    "SRC-0840",
+    "SRC-0841"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 86
+}

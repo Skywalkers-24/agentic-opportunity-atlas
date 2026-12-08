@@ -1,0 +1,379 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-036",
+  "title": "CashApply",
+  "name": "Cash application and collections agent",
+  "upgrades": "MI-037",
+  "buyer": "AR teams at B2B companies",
+  "agent_does": "matches incoming payments to invoices from remittances and emails, chases overdue accounts and logs disputes",
+  "human_gate": "finance sets collection limits",
+  "revolution": "Days sales outstanding falls because every payment and promise is tracked.",
+  "biggest_risk": "AR vendors add agents",
+  "price_usd_month": 1500,
+  "themes": [
+    "finance_accounting"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "receivable",
+    "collections",
+    "cash application",
+    "invoice"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "AR platforms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ar",
+    "name": "Accounts receivable automation",
+    "median": 4.84,
+    "min": 3.0,
+    "max": 12.6,
+    "n": 4,
+    "spread_x": 4.2,
+    "cagr_median": 13.31,
+    "conservative": false,
+    "size_used": 4.84,
+    "cagr_used": 13.31,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 4.88,
+        "cagr_pct": 13.42,
+        "url": "https://www.fortunebusinessinsights.com/accounts-receivable-automation-market-116151",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 4.8,
+        "cagr_pct": 13.2,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounts-receivable-automation-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 12.6,
+        "cagr_pct": 13.6,
+        "url": "https://www.verifiedmarketresearch.com/product/accounts-receivable-automation-market/",
+        "base_year": 2025
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 3.0,
+        "cagr_pct": 9.34,
+        "url": "https://www.imarcgroup.com/accounts-receivable-automation-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "433011",
+    "433031"
+  ],
+  "analogs": [
+    {
+      "key": "tabs",
+      "company": "Tabs",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "USD 55M Series B (round size), Sep 2025, led by Lightspeed with General Catalyst, Primary and WiL; total over USD 91M; CEO told Crunchbase News it was last valued at USD 400M",
+      "val_b": 0.4,
+      "exit": false,
+      "as_of": "2025-09",
+      "does": "AI-native revenue platform automating contract-to-cash: billing, collections, revenue recognition and reporting for finance teams.",
+      "how": "Billing agents read contracts, create and send invoices and sync with CRM and ERP; collections agents track due dates and reconcile payments.",
+      "unique": "Generates invoices directly from contracts and automates ASC 606 revenue recognition for usage-based and hybrid pricing.",
+      "why_funded": "Lightspeed cited deep finance expertise plus purpose-built agents and rapid adoption; 5x ARR growth and 200+ customers in a year.",
+      "urls": [
+        "https://www.citybiz.co/article/745819/tabs-raises-55m-series-b-led-by-lightspeed/",
+        "https://www.businesswire.com/news/home/20250915745370/en/",
+        "https://news.crunchbase.com/venture/ai-fintech-startup-tabs-founder-hussain/"
+      ],
+      "claim_id": "CLM-0393",
+      "source_ids": [
+        "SRC-0609",
+        "SRC-0610",
+        "SRC-0611"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "receivable",
+      "collections",
+      "cash application",
+      "invoice"
+    ],
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "ABIVO",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AI collections staff that can call, text, and email clients ensuring timely follow-ups and reducing overdue invoices.",
+        "source": "Antler"
+      },
+      {
+        "name": "Tennis Finance",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "Automated Collections for Accounts Receivable through AI-driven collections via phone, text, and email.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "Accounts receivable automation: USD 4.84B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 13.31% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "0 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Tabs (direct): USD 55M Series B (round size), Sep 2025, led by Lightspeed with General Catalyst, Primary and WiL; total over USD 91M; CEO told Crunchbase News it was last valued at USD 400M"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 90.4,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.7,
+    "judgments_one_notch_worse": 83.3
+  },
+  "founder_fit": {
+    "score": 54.0,
+    "basis": "carried over from MI-037 (category prior 'FIN' (agent judgment) with the crowding rule applied (3 look-alikes, penalty 1))"
+  },
+  "claim_ids": [
+    "CLM-0235",
+    "CLM-0393",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0174",
+    "SRC-0175",
+    "SRC-0176",
+    "SRC-0177",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0609",
+    "SRC-0610",
+    "SRC-0611",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 33
+}

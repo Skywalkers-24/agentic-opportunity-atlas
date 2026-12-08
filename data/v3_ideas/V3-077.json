@@ -1,0 +1,482 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-077",
+  "title": "BrokerCall",
+  "name": "Freight brokerage operations agent",
+  "upgrades": "MI-078",
+  "buyer": "Freight brokerages and 3PLs",
+  "agent_does": "books carriers, makes check calls, handles track-and-trace and updates the TMS",
+  "human_gate": "brokers handle exceptions",
+  "revolution": "A brokerage runs more loads per person than ever.",
+  "biggest_risk": "HappyRobot is far ahead",
+  "price_usd_month": 3000,
+  "themes": [
+    "supply_chain_logistics"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "freight",
+    "broker",
+    "carrier",
+    "logistics",
+    "truckload"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "HappyRobot and TMS vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "tms",
+    "name": "Transportation management systems",
+    "median": 18.6,
+    "min": 15.0,
+    "max": 18.7,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 10.6,
+    "conservative": false,
+    "size_used": 18.6,
+    "cagr_used": 10.6,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 18.7,
+        "cagr_pct": 9.8,
+        "url": "https://www.fortunebusinessinsights.com/transportation-management-system-market-105954",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 18.6,
+        "cagr_pct": 17.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/transportation-management-systems-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.0,
+        "cagr_pct": 10.6,
+        "url": "https://www.gminsights.com/industry-analysis/transportation-management-system-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_logistics"
+  ],
+  "labor": [],
+  "occupations": [
+    "435011",
+    "435032"
+  ],
+  "analogs": [
+    {
+      "key": "happyrobot",
+      "company": "HappyRobot",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 150M Series C at USD 1.2B (2026).",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026",
+      "does": "AI agents for freight operations (calls and workflow).",
+      "how": "Voice and workflow agents handle brokerage and carrier tasks.",
+      "unique": "Reached unicorn level 20 months after its first institutional round.",
+      "why_funded": "Freight brokers run on phone calls and email.",
+      "urls": [
+        "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+      ],
+      "claim_id": "CLM-0295",
+      "source_ids": [
+        "SRC-0318"
+      ]
+    },
+    {
+      "key": "augment",
+      "company": "Augment (logistics)",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 85M Series A, USD 110M total.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-09",
+      "does": "AI trained on logistics workflows.",
+      "how": "Assistant for logistics teams.",
+      "unique": "Launched in 2024 with large seed funding.",
+      "why_funded": "Logistics paperwork and communication volume.",
+      "urls": [
+        "https://techfundingnews.com/with-85m-funding-augment-develops-chatgpt-like-ai-trained-on-logistics-workflows/"
+      ],
+      "claim_id": "CLM-0296",
+      "source_ids": [
+        "SRC-0319"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_19",
+    "b1_20",
+    "b1_21",
+    "b1_22"
+  ],
+  "predictions_warning": [
+    "b1_29",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 16,
+    "yc_early": 5,
+    "yc_late": 11,
+    "antler": 0,
+    "recent": 11,
+    "rate_multiple": 1.6,
+    "early_per_batch": 0.62,
+    "late_per_batch": 1.0,
+    "active_share": 0.94,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "freight",
+      "broker",
+      "carrier",
+      "logistics",
+      "truckload"
+    ],
+    "ai_share": 0.75,
+    "peers": [
+      {
+        "name": "Alchemize",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Building AI Native Customs Brokerages",
+        "source": "YC"
+      },
+      {
+        "name": "Derya",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI Brokers for Industrial Trade",
+        "source": "YC"
+      },
+      {
+        "name": "Ekho Labs",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "World Model for Freight",
+        "source": "YC"
+      },
+      {
+        "name": "Peer",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI-native freight brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "transload",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Measure freight with security cameras",
+        "source": "YC"
+      },
+      {
+        "name": "Lunavo",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "Lunavo is the AI assistant for carriers.",
+        "source": "YC"
+      },
+      {
+        "name": "Maximal",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Truckload Planning at Machine Precision",
+        "source": "YC"
+      },
+      {
+        "name": "Cartage",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Autonomous freight coordination",
+        "source": "YC"
+      },
+      {
+        "name": "Forge",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI native freight forwarder and customs broker",
+        "source": "YC"
+      },
+      {
+        "name": "Lighthouz AI",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…",
+        "source": "YC"
+      },
+      {
+        "name": "Manifold Freight",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Aggregating Spot Freight Opportunities for Carriers",
+        "source": "YC"
+      },
+      {
+        "name": "BiggerPicture",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The freight appointment network for carriers, shippers and warehouses",
+        "source": "YC"
+      },
+      {
+        "name": "Pivo Technology Inc",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Digital Bank for Freight Carriers in Africa.",
+        "source": "YC"
+      },
+      {
+        "name": "Tiriel AI",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "The AI workforce for freight dispatch",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Transportation management systems: USD 18.6B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "16 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "1.6x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "HappyRobot (direct): USD 150M Series C at USD 1.2B (2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "11 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 91.4,
+    "min": 72,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.9,
+    "judgments_one_notch_worse": 83.5
+  },
+  "founder_fit": {
+    "score": 49.5,
+    "basis": "carried over from MI-078 (category prior 'SC' (agent judgment) with the crowding rule applied (4 look-alikes, penalty 1))"
+  },
+  "claim_ids": [
+    "CLM-0261",
+    "CLM-0295",
+    "CLM-0296",
+    "CLM-0453",
+    "CLM-0454",
+    "CLM-0455",
+    "CLM-0456",
+    "CLM-0463",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0253",
+    "SRC-0254",
+    "SRC-0255",
+    "SRC-0318",
+    "SRC-0319",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0767",
+    "SRC-0768",
+    "SRC-0769",
+    "SRC-0770",
+    "SRC-0777",
+    "SRC-0783",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 13
+}

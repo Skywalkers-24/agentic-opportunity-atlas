@@ -1,0 +1,16 @@
+{"agent": "main", "retrieved": "2026-11-21", "note": "Collected directly by the main agent after sub-agents D3 and D4 stalled. Paraphrased from the cited pages (search snippets).",
+ "items": [
+  {"key": "mercor", "company": "Mercor", "theme": "ai_infrastructure", "does": "Pays domain experts to train and evaluate AI models and agents.", "how": "Recruits professionals to produce training data, evaluations and simulated work settings where agents practise professional tasks.",
+   "unique": "Human expertise marketplace aimed at every job function; valuation doubled in about a year.", "why_funded": "Labs and enterprises need expert data and evaluations to make agents reliable on real jobs.",
+   "funding": "USD 750M Series D at USD 20B valuation, 10 Nov 2026 (includes an employee tender of undisclosed size); USD 10B in Oct 2025.", "val_b": 20.0, "raised_m": 750, "exit": false, "as_of": "2026-11",
+   "urls": ["https://thenextweb.com/news/mercor-750m-series-d-20bn-valuation", "https://growthlist.co/mercor-hits-20b-valuation-750m-series-d-nvidia-salesforce-zoom/"], "evidence_type": "company_reported", "confidence": "medium"},
+  {"key": "clay", "company": "Clay", "theme": "sales_marketing", "does": "Go-to-market data and workflow software for sales and marketing teams.", "how": "Combines many data providers and AI research steps into automated prospecting and enrichment workflows.",
+   "unique": "Valuation more than doubled from its 2025 price.", "why_funded": "Sales teams pay for pipeline; Wellington Management led the round.",
+   "funding": "USD 115M Series D at USD 7.1B valuation (2026), led by Wellington Management.", "val_b": 7.1, "raised_m": 115, "exit": false, "as_of": "2026-09",
+   "urls": ["https://thenextweb.com/news/clay-raises-115m-series-d-7-1bn-valuation-wellington"], "evidence_type": "third_party_reported", "confidence": "medium"},
+  {"key": "parloa", "company": "Parloa", "theme": "customer_service", "does": "AI agents for enterprise customer service, voice first.", "how": "An agent management platform that builds, tests and runs conversational agents across phone and chat.",
+   "unique": "Tripled its valuation in eight months; partnerships with SAP, Microsoft, OpenAI, Five9 and Epic.", "why_funded": "Enterprises want conversational agents that handle service calls end to end; led by General Catalyst.",
+   "funding": "USD 350M Series D at USD 3B valuation, 15 Jan 2026, led by General Catalyst; USD 1B eight months earlier.", "val_b": 3.0, "raised_m": 350, "exit": false, "as_of": "2026-01",
+   "urls": ["https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/", "https://siliconangle.com/2026/01/15/parloa-raises-350m-make-enterprise-customer-experience-fully-conversational"], "evidence_type": "company_reported", "confidence": "medium"}
+ ],
+ "not_found": []}

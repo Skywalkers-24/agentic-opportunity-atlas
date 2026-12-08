@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-056",
+  "title": "PatchPilot",
+  "name": "Vulnerability remediation pull requests",
+  "rewrites": null,
+  "buyer": "Engineering teams with scanner backlogs",
+  "agent_does": "checks reachability, ranks findings and opens fix pull requests",
+  "human_gate": "a developer merges",
+  "wedge_vs_analog": "Scanners find; few fix. The agent turns findings into merged fixes.",
+  "price_usd_month": 149,
+  "biggest_risk": "Scanner vendors add auto-fix",
+  "category_market": {
+    "key": "sectest",
+    "name": "Security testing",
+    "median_size_usd_b": 10.96,
+    "min_usd_b": 8.4,
+    "max_usd_b": 15.4,
+    "median_cagr_pct": 16.72,
+    "spread_x": 1.8,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 10.96,
+        "cagr_pct": 24.6,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/security-testing-market-150407261.html"
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 8.4,
+        "cagr_pct": 13.8,
+        "url": "https://www.emergenresearch.com/industry-report/security-testing-market"
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 15.4,
+        "cagr_pct": 16.72,
+        "url": "https://www.imarcgroup.com/security-testing-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.548,
+  "analogs": [
+    {
+      "key": "torq",
+      "company": "Torq",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 140M Series D at USD 1.2B, Jan 2026.",
+      "val_b": 1.2,
+      "as_of": "2026-01",
+      "does": "Security operations automation using autonomous AI agents.",
+      "how": "Agents triage and respond to SOC alerts.",
+      "unique": "Hyper-automation for SOC workflows.",
+      "why_funded": "SOC analyst shortage and alert volume.",
+      "claim_id": "CLM-0285",
+      "source_ids": [
+        "SRC-0302"
+      ],
+      "urls": [
+        "https://www.calcalistech.com/ctechnews/article/bkaxxwwhzx"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 43,
+    "size": 16,
+    "growth": 9,
+    "analog_proof": 8,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 38,
+      "share_doubled": 48
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 47,
+    "by_part": {
+      "size": 9,
+      "growth": 6,
+      "analog_proof": 12,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "category prior 'SEC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "vulnerability",
+    "cve",
+    "patch",
+    "dependency"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.182,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0247",
+    "CLM-0285"
+  ],
+  "source_ids": [
+    "SRC-0211",
+    "SRC-0212",
+    "SRC-0213",
+    "SRC-0302"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SEC",
+  "market_rank": 68
+}

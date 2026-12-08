@@ -1,0 +1,456 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-063",
+  "title": "TestForge",
+  "name": "Autonomous QA and test generation agent",
+  "upgrades": "MI-076",
+  "buyer": "Engineering and QA teams",
+  "agent_does": "writes and maintains end-to-end tests from product changes, runs them and triages failures",
+  "human_gate": "a developer approves new tests",
+  "revolution": "Test suites keep up with AI-written code.",
+  "biggest_risk": "Coding agents include testing",
+  "price_usd_month": 1000,
+  "themes": [
+    "software_engineering"
+  ],
+  "task_type": "software_testing",
+  "keywords": [
+    "test",
+    "testing",
+    "qa",
+    "end-to-end"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "coding agents and test platforms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ai_test",
+    "name": "AI-enabled software testing",
+    "median": 2.31,
+    "min": 1.01,
+    "max": 8.81,
+    "n": 3,
+    "spread_x": 8.7,
+    "cagr_median": 18.3,
+    "conservative": false,
+    "size_used": 2.31,
+    "cagr_used": 18.3,
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 2.31,
+        "cagr_pct": 12.5,
+        "url": "https://www.emergenresearch.com/jp/industry-report/ai-enabled-testing-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 1.01,
+        "cagr_pct": 18.3,
+        "url": "https://www.fortunebusinessinsights.com/ai-enabled-testing-market-108825",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets (AI test automation)",
+        "size_usd_b": 8.81,
+        "cagr_pct": 22.3,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-test-automation-market-3693343.html",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151253"
+  ],
+  "analogs": [
+    {
+      "key": "anysphere",
+      "company": "Anysphere (Cursor)",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "Acquired by SpaceX in an all-stock deal valued at about USD 60B; agreement disclosed Jun 2026, closed Aug 14, 2026. Prior: USD 2.3B Series D at USD 29.3B.",
+      "val_b": 60.0,
+      "exit": true,
+      "as_of": "2026-08",
+      "does": "Makes Cursor, an AI coding editor and coding agent used by developers and enterprises.",
+      "how": "AI-assisted code editor; was training its own model on open-source bases; now part of SpaceXAI with access to its GPU fleet.",
+      "unique": "Grew from about USD 1M annual revenue in 2024 to over USD 2B annualized by early 2026.",
+      "why_funded": "Investors told TechCrunch Cursor sold largely because it was severely compute-constrained; SpaceX offered large GPU capacity.",
+      "urls": [
+        "https://techcrunch.com/?p=3153306",
+        "https://finance.yahoo.com/technology/ai/articles/spacex-closes-60bn-acquisition-ai-085713131.html",
+        "https://aimagazine.com/news/cursor-the-ai-coding-agent-spacex-bought-in-a-us-60bn-deal",
+        "https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling-investors-believe-ai-coding-is-far-from-a-winner-take-all-market",
+        "https://www.ainvest.com/news/spacex-paid-60-billion-cursor-model-cost-60-cents-million-tokens-2611/"
+      ],
+      "claim_id": "CLM-0422",
+      "source_ids": [
+        "SRC-0711",
+        "SRC-0712",
+        "SRC-0713",
+        "SRC-0714",
+        "SRC-0715"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [],
+  "research_level": "none",
+  "yc_signal": {
+    "yc_total": 18,
+    "yc_early": 10,
+    "yc_late": 8,
+    "antler": 9,
+    "recent": 17,
+    "rate_multiple": 0.58,
+    "early_per_batch": 1.25,
+    "late_per_batch": 0.73,
+    "active_share": 0.89,
+    "yc_acquired": 2,
+    "keywords_used": [
+      "test",
+      "testing",
+      "qa",
+      "end-to-end"
+    ],
+    "ai_share": 0.72,
+    "peers": [
+      {
+        "name": "Coframe",
+        "cohort": "Antler 2026",
+        "status": "unknown",
+        "one_liner": "Automated A/B testing, Web Optimization Platform for Enterprises",
+        "source": "Antler"
+      },
+      {
+        "name": "Hilstart",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "Autonomous Hardware Testing",
+        "source": "YC"
+      },
+      {
+        "name": "Autosana",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI agents for E2E testing across mobile & web",
+        "source": "YC"
+      },
+      {
+        "name": "Casco",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+        "source": "YC"
+      },
+      {
+        "name": "Docket",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "AI agents for web testing",
+        "source": "YC"
+      },
+      {
+        "name": "Duku AI",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Autonomous Testing Platform - AI-powered software testing that automatically ensures code quality as enterprises adopt AI-generated code tools.",
+        "source": "Antler"
+      },
+      {
+        "name": "Lark",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "The E2E testing layer for AI-driven development",
+        "source": "YC"
+      },
+      {
+        "name": "Cekura",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Voice AI and Chat AI agents: Testing and Observability",
+        "source": "YC"
+      },
+      {
+        "name": "Decipher AI",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "QA agents that write tests 10x faster with zero maintenance",
+        "source": "YC"
+      },
+      {
+        "name": "Midship",
+        "cohort": "Summer 2024",
+        "status": "Acquired",
+        "one_liner": "AI for SOX testing",
+        "source": "YC"
+      },
+      {
+        "name": "SAMMY",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "The AI that explores your app like a real user to automatically generate documentation, onboarding, and testing",
+        "source": "Antler"
+      },
+      {
+        "name": "Chatter",
+        "cohort": "Summer 2023",
+        "status": "Acquired",
+        "one_liner": "Dead simple LLM testing and iteration",
+        "source": "YC"
+      },
+      {
+        "name": "Kusho",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "AI-powered tool that automates API testing.",
+        "source": "Antler"
+      },
+      {
+        "name": "Langwatch",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "LangWatch is the infrastructure layer for Agentic AI, enabling scenario-based testing and agent simulations to validate, monitor, and control autonomous agents across their entire lifecycle.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "AI-enabled software testing: USD 2.31B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 18.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "task software_testing: level none (0 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "18 YC + 9 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.58x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Anysphere (Cursor) (adjacent): Acquired by SpaceX in an all-stock deal valued at about USD 60B; agreement disclosed Jun 2026, closed Aug 14, 2026. Prior: USD 2.3B Series D at USD 29.3B."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "3 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "17 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "crowded_15_plus_recent -8; incumbent_high -8; research_level_C_D_or_none -6; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 86.5,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.8,
+    "judgments_one_notch_worse": 79.4
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "carried over from MI-076 (category prior 'DEV' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0244",
+    "CLM-0422",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506"
+  ],
+  "source_ids": [
+    "SRC-0202",
+    "SRC-0203",
+    "SRC-0204",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0711",
+    "SRC-0712",
+    "SRC-0713",
+    "SRC-0714",
+    "SRC-0715",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 117
+}

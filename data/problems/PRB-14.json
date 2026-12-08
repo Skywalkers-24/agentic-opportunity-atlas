@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-14",
+  "name": "Accessibility conformance in procurement (EAA)",
+  "who_experiences": "Product/eng at B2B SaaS",
+  "budget_owner": "CPO/CRO",
+  "buying_trigger": "Enterprise buyer asks for ACR/VPAT",
+  "current_workflow": "Consultancies, scanners, Level Access/Deque",
+  "why_unsolved": "Liability for false conformance claims; manual testing required.",
+  "model_progress_persistence": "Persists; models assist but humans must test.",
+  "claim_ids": [
+    "CLM-0045"
+  ],
+  "source_ids": [
+    "SRC-0059",
+    "SRC-0060"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-15",
+  "name": "Database change safety",
+  "who_experiences": "Backend engineers",
+  "budget_owner": "Eng manager",
+  "buying_trigger": "Schema migration on large table",
+  "current_workflow": "Squawk/strong_migrations lint, pganalyze, reviewers",
+  "why_unsolved": "OSS linters exist; AI adds limited value over deterministic checks.",
+  "model_progress_persistence": "Persists; deterministic.",
+  "claim_ids": [
+    "CLM-0048"
+  ],
+  "source_ids": [
+    "SRC-0067"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

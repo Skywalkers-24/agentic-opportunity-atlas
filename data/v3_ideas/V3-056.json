@@ -1,0 +1,364 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-056",
+  "title": "PenTest Agent",
+  "name": "Continuous penetration testing agent",
+  "upgrades": null,
+  "buyer": "Security teams at software companies",
+  "agent_does": "tests authenticated apps and APIs within scope, chains findings and proves exploitability with safe evidence",
+  "human_gate": "scope approved by the customer",
+  "revolution": "Pentests run every release instead of once a year.",
+  "biggest_risk": "False positives and legal scope",
+  "price_usd_month": 2000,
+  "themes": [
+    "security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "penetration testing",
+    "pentest",
+    "security testing",
+    "vulnerability"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "pentest firms and platforms",
+    "regulation": "scope agreements"
+  },
+  "market": {
+    "key": "sectest",
+    "name": "Security testing",
+    "median": 10.96,
+    "min": 8.4,
+    "max": 15.4,
+    "n": 3,
+    "spread_x": 1.8,
+    "cagr_median": 16.72,
+    "conservative": false,
+    "size_used": 10.96,
+    "cagr_used": 16.72,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 10.96,
+        "cagr_pct": 24.6,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/security-testing-market-150407261.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 8.4,
+        "cagr_pct": 13.8,
+        "url": "https://www.emergenresearch.com/industry-report/security-testing-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 15.4,
+        "cagr_pct": 16.72,
+        "url": "https://www.imarcgroup.com/security-testing-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "aikido",
+      "company": "Aikido Security",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 60M Series B at USD 1B valuation, Jan 14, 2026, led by DST Global with PSG Equity, Notion Capital and Singular. Sifted later reported talks for a new round at about EUR 4B; not confirmed closed.",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "Developer-first application security platform covering code, cloud and runtime.",
+      "how": "Unifies code, cloud and runtime security in one platform and adds autonomous self-securing software and AI pen testing.",
+      "unique": "Called the fastest European cybersecurity company to reach unicorn status.",
+      "why_funded": "Raised to build autonomous security for AI-driven software development and scale automated AI pen testing.",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/01/14/3218567/0/en/aikido-security-raises-60-million-series-b-at-1-billion-valuation-to-lead-software-security.html",
+        "https://siliconangle.com/2026/01/14/aikido-security-raises-60m-series-b-1b-valuation-unify-application-security",
+        "https://finance.yahoo.com/news/belgian-cybersecurity-startup-aikido-hits-120614192.html",
+        "https://www.bankinfosecurity.com/aikido-gets-60m-to-scale-automate-ai-pen-testing-a-30556",
+        "https://sifted.eu/articles/exclusive-aikido-4bn-valuation"
+      ],
+      "claim_id": "CLM-0421",
+      "source_ids": [
+        "SRC-0706",
+        "SRC-0707",
+        "SRC-0708",
+        "SRC-0709",
+        "SRC-0710"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "penetration testing",
+      "pentest",
+      "security testing",
+      "vulnerability"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Security testing: USD 10.96B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 16.72% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Aikido Security (adjacent): USD 60M Series B at USD 1B valuation, Jan 14, 2026, led by DST Global with PSG Equity, Notion Capital and Singular. Sifted later reported talks for a new round at about EUR 4B; not confirmed closed."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 88.8,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.3,
+    "judgments_one_notch_worse": 80.6
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "category prior SEC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0247",
+    "CLM-0421",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0211",
+    "SRC-0212",
+    "SRC-0213",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0706",
+    "SRC-0707",
+    "SRC-0708",
+    "SRC-0709",
+    "SRC-0710",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 76
+}

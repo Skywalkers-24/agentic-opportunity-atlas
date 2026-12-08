@@ -1,0 +1,257 @@
+{
+  "agent": "A2",
+  "retrieved": "2026-11-21",
+  "markets": [
+    {
+      "key": "ai_manufacturing",
+      "name": "AI in manufacturing",
+      "estimates": [
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 34.18, "cagr_pct": 35.3, "forecast_period": "2025-2030", "url": "https://www.marketsandmarkets.com/Market-Reports/artificial-intelligence-manufacturing-market-72679105.html"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 7.1, "cagr_pct": 50.8, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-in-manufacturing-market"},
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 7.6, "cagr_pct": 37.9, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-ai-in-manufacturing-market-102824"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 8.1, "cagr_pct": 39.6, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/ai-in-manufacturing-market"}
+      ]
+    },
+    {
+      "key": "ai_supply_chain",
+      "name": "AI in supply chain",
+      "estimates": [
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 13.93, "cagr_pct": 20.2, "forecast_period": "2025-2032", "url": "https://www.marketsandmarkets.com/Market-Reports/ai-in-supply-chain-market-114588383.html"},
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 9.96, "cagr_pct": 39.53, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-supply-chain-market-118270"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 7.67, "cagr_pct": 34.12, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/artificial-intelligence-supply-chain-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 9.94, "cagr_pct": 37.29, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/ai-in-supply-chain-market"}
+      ]
+    },
+    {
+      "key": "ai_logistics",
+      "name": "AI in logistics",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 8.65, "cagr_pct": 41.5, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-in-logistics-market-115177"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 24.72, "cagr_pct": 45.93, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/ai-in-logistics-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 26.33, "cagr_pct": 47.0, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/ai-in-logistics-global-market-report"}
+      ]
+    },
+    {
+      "key": "digital_twin",
+      "name": "digital twin",
+      "estimates": [
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 21.14, "cagr_pct": 47.9, "forecast_period": "2025-2030", "url": "https://www.marketsandmarkets.com/Market-Reports/digital-twin-market-225269522.html"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 35.8, "cagr_pct": 31.1, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/digital-twin-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 36.19, "cagr_pct": 35.95, "forecast_period": "2026-2031", "url": "https://mordorintelligence.com/industry-reports/digital-twin-market"},
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 32.0, "cagr_pct": 25.6, "forecast_period": "2026-2035", "url": "https://www.gminsights.com/industry-analysis/digital-twin-market"}
+      ]
+    },
+    {
+      "key": "ai_energy",
+      "name": "AI in energy or utilities",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 33.48, "cagr_pct": 20.17, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-in-energy-market-117280"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 5.1, "cagr_pct": 20.4, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/ai-energy-market-report"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 18.1, "cagr_pct": 17.2, "forecast_period": "2025-2034", "url": "https://www.precedenceresearch.com/ai-in-energy-market"},
+        {"publisher": "MarketsandMarkets", "base_year": 2026, "size_usd_b": 17.62, "cagr_pct": 32.9, "forecast_period": "2026-2032", "url": "https://finance.yahoo.com/energy/articles/artificial-intelligence-energy-market-worth-150100923.html"}
+      ]
+    },
+    {
+      "key": "quality_inspection",
+      "name": "AI visual inspection or machine vision quality inspection",
+      "estimates": [
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 33.07, "cagr_pct": 17.5, "forecast_period": "2025-2032", "url": "https://www.marketsandmarkets.com/Market-Reports/ai-inspection-market-121885868.html"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 3.76, "cagr_pct": 22.67, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/ai-powered-visual-inspection-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 29.82, "cagr_pct": 23.3, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/artificial-intelligence-ai-visual-inspection-system-global-market-report"},
+        {"publisher": "Global Info Research", "base_year": 2025, "size_usd_b": 24.815, "cagr_pct": 12.2, "forecast_period": "2025-2032", "url": "https://pdf.marketpublishers.com/globalinfo/global-ai-automating-visual-inspection-market-gir.pdf"}
+      ]
+    },
+    {
+      "key": "ai_retail",
+      "name": "AI in retail",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 12.4, "cagr_pct": 26.1, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-ai-in-retail-market-101968"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 13.39, "cagr_pct": 34.3, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/artificial-intelligence-in-retail-market"},
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 17.1, "cagr_pct": 20.52, "forecast_period": "2026-2035", "url": "https://www.gminsights.com/industry-analysis/artificial-intelligence-ai-retail-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 14.23, "cagr_pct": 34.7, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/artificial-intelligence-in-retail-market"}
+      ]
+    },
+    {
+      "key": "ai_marketing",
+      "name": "AI in marketing",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 25.96, "cagr_pct": 25.42, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-in-marketing-market-116395"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 35.39, "cagr_pct": 31.1, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/artificial-intelligence-in-marketing-global-market-report"},
+        {"publisher": "Precedence Research", "base_year": 2026, "size_usd_b": 32.73, "cagr_pct": 26.7, "forecast_period": "2026-2034", "url": "https://www.precedenceresearch.com/artificial-intelligence-in-marketing-market"}
+      ]
+    },
+    {
+      "key": "ai_sales",
+      "name": "AI for sales or sales intelligence software",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 4.85, "cagr_pct": 11.1, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/sales-intelligence-market-109103"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 4.0, "cagr_pct": 10.1, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/sales-intelligence-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 4.42, "cagr_pct": 12.89, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/de/industry-reports/sales-intelligence-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 4.06, "cagr_pct": 9.95, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/sales-intelligence-market"}
+      ]
+    },
+    {
+      "key": "conversational_ai",
+      "name": "conversational AI",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 14.79, "cagr_pct": 21.0, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/conversational-ai-market-109850"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 15.8, "cagr_pct": 24.7, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/conversational-ai-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 19.21, "cagr_pct": 23.24, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/conversational-ai-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 17.6, "cagr_pct": 28.0, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/conversational-ai-market-statistics"}
+      ]
+    },
+    {
+      "key": "ccaas",
+      "name": "contact center as a service or contact center software",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 7.08, "cagr_pct": 17.4, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/index.php/contact-center-as-a-service-ccaas-markt-104160"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 6.8, "cagr_pct": 22.3, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/contact-center-as-a-service-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 8.3, "cagr_pct": 14.91, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/contact-center-as-a-service-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 6.9, "cagr_pct": 19.9, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/contact-center-as-a-service-market"}
+      ]
+    },
+    {
+      "key": "customer_service_sw",
+      "name": "customer service software or help desk software",
+      "estimates": [
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 14.9, "cagr_pct": 20.9, "forecast_period": "2025-2033", "url": "https://www.verifiedmarketresearch.com/product/customer-service-software-market/"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 10.95, "cagr_pct": 19.1, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/customer-service-software-global-market-report"},
+        {"publisher": "SkyQuest Technology", "base_year": 2025, "size_usd_b": 14.3, "cagr_pct": 9.4, "forecast_period": "2026-2033", "url": "https://www.skyquestt.com/report/help-desk-software-market"},
+        {"publisher": "Cognitive Market Research", "base_year": 2026, "size_usd_b": 19.11, "cagr_pct": 19.7, "forecast_period": "2026-2033", "url": "https://www.cognitivemarketresearch.com/customer-service-software-market-report"}
+      ]
+    },
+    {
+      "key": "rpa",
+      "name": "robotic process automation",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 22.58, "cagr_pct": 19.1, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/robotic-process-automation-rpa-market-102042"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 4.7, "cagr_pct": 29.0, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/robotic-process-automation-rpa-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 5.67, "cagr_pct": 28.64, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/robotic-process-automation-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 6.3, "cagr_pct": 22.94, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/robotic-process-automation-market"}
+      ]
+    },
+    {
+      "key": "hyperautomation",
+      "name": "intelligent process automation or hyperautomation",
+      "estimates": [
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 15.62, "cagr_pct": 19.36, "forecast_period": "2026-2031", "url": "https://mordorintelligence.com/industry-reports/hyperautomation-market"},
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 55.54, "cagr_pct": 17.38, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/hyper-automation-market-106642"},
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 21.99, "cagr_pct": 22.94, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/intelligent-process-automation-market-116152"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 19.87, "cagr_pct": 14.3, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/intelligent-process-automation-market"},
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 16.7, "cagr_pct": 14.8, "forecast_period": "2026-2034", "url": "https://www.gminsights.com/industry-analysis/intelligent-process-automation-market"}
+      ]
+    },
+    {
+      "key": "bpo",
+      "name": "business process outsourcing",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 327.01, "cagr_pct": 9.7, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/business-process-outsourcing-market-111583"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 328.4, "cagr_pct": 9.9, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/business-process-outsourcing-bpo-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 406.34, "cagr_pct": 7.39, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/business-processing-outsourcing-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 347.95, "cagr_pct": 10.05, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/business-process-outsourcing-market"}
+      ]
+    },
+    {
+      "key": "cx_outsourcing",
+      "name": "customer experience or contact center outsourcing",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 116.88, "cagr_pct": 12.98, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/customer-experience-outsourcing-services-market-104773"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 113.0, "cagr_pct": 13.0, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/customer-experience-business-process-outsourcing-market-report"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 111.95, "cagr_pct": 9.0, "forecast_period": "2025-2034", "url": "https://www.precedenceresearch.com/call-and-contact-center-outsourcing-market"},
+        {"publisher": "Cognitive Market Research", "base_year": 2025, "size_usd_b": 112.64, "cagr_pct": 9.5, "forecast_period": "2025-2033", "url": "https://www.cognitivemarketresearch.com/call-center-outsourcing-market-report"}
+      ]
+    },
+    {
+      "key": "mlops",
+      "name": "MLOps",
+      "estimates": [
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 4.15, "cagr_pct": 40.56, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/machine-learning-operations-mlops-market"},
+        {"publisher": "IMARC Group", "base_year": 2025, "size_usd_b": 4.0, "cagr_pct": 32.04, "forecast_period": "2026-2034", "url": "https://www.imarcgroup.com/mlops-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 2.37, "cagr_pct": 37.53, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/mlops-market"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 0.9025, "cagr_pct": 37.2, "forecast_period": "2025-2033", "url": "https://www.verifiedmarketresearch.com/product/mlops-market/"}
+      ]
+    },
+    {
+      "key": "llm_observability",
+      "name": "LLM observability or AI observability",
+      "estimates": [
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 1.24, "cagr_pct": 40.0, "forecast_period": "2026-2032", "url": "https://www.marketsandmarkets.com/Market-Reports/ai-observability-market-1103999.html"},
+        {"publisher": "Emergen Research", "base_year": 2025, "size_usd_b": 1.45, "cagr_pct": 30.0, "forecast_period": "2026-2035", "url": "https://www.emergenresearch.com/industry-report/ai-observability-market"},
+        {"publisher": "Meticulous Research", "base_year": 2025, "size_usd_b": 1.25, "cagr_pct": 22.8, "forecast_period": "2026-2036", "url": "https://www.meticulousresearch.com/product/ai-observability-market-6879"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 1.97, "cagr_pct": 36.2, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/large-language-model-llm-observability-platform-global-market-report"}
+      ]
+    },
+    {
+      "key": "data_labeling",
+      "name": "AI training data or data labeling",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 3.59, "cagr_pct": 22.9, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/ai-training-dataset-market-109241"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 1.89, "cagr_pct": 22.95, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/ai-data-labeling-market"},
+        {"publisher": "Meticulous Research", "base_year": 2025, "size_usd_b": 5.12, "cagr_pct": 18.6, "forecast_period": "2026-2036", "url": "https://www.meticulousresearch.com/product/ai-data-labeling-and-annotation-market-7094"},
+        {"publisher": "TechSci Research", "base_year": 2025, "size_usd_b": 20.93, "cagr_pct": 20.42, "forecast_period": "2025-2031", "url": "https://www.techsciresearch.com/report/data-labeling-solution-and-services-market/16953.html"}
+      ]
+    },
+    {
+      "key": "cloud_security",
+      "name": "cloud security",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 51.11, "cagr_pct": 17.8, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/index.php/cloud-sicherheitsmarkt-102427"},
+        {"publisher": "Polaris Market Research", "base_year": 2025, "size_usd_b": 39.6, "cagr_pct": 13.0, "forecast_period": "2026-2034", "url": "https://www.polarismarketresearch.com/industry-analysis/cloud-security-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 19.55, "cagr_pct": 21.8, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/cloud-security-global-market-report"},
+        {"publisher": "Frost & Sullivan", "base_year": 2025, "size_usd_b": 8.4, "cagr_pct": 21.4, "forecast_period": "2025-2031", "url": "https://ca.finance.yahoo.com/news/frost-sullivan-forecasts-global-cloud-143100570.html"}
+      ]
+    },
+    {
+      "key": "data_security",
+      "name": "data security or data security posture management",
+      "estimates": [
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 2.2, "cagr_pct": 13.9, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/data-security-posture-management-market-report"},
+        {"publisher": "SNS Insider", "base_year": 2025, "size_usd_b": 1.67, "cagr_pct": 10.99, "forecast_period": "2026-2035", "url": "https://www.snsinsider.com/reports/data-security-posture-management-market-10633"},
+        {"publisher": "Global Info Research", "base_year": 2025, "size_usd_b": 1.83, "cagr_pct": 10.4, "forecast_period": "2025-2032", "url": "https://pdf.marketpublishers.com/globalinfo/global-data-security-posture-management-dspm-market-gir.pdf"},
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 8.5, "cagr_pct": 14.5, "forecast_period": "2025-2033", "url": "https://www.verifiedmarketresearch.com/product/data-security-platform-market/"}
+      ]
+    },
+    {
+      "key": "enterprise_search",
+      "name": "enterprise search or knowledge management software",
+      "estimates": [
+        {"publisher": "Verified Market Research", "base_year": 2025, "size_usd_b": 4.9, "cagr_pct": 8.1, "forecast_period": "2025-2033", "url": "https://www.verifiedmarketresearch.com/product/enterprise-search-market/"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 5.08, "cagr_pct": 10.5, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/enterprise-search-market-report"},
+        {"publisher": "Global Info Research", "base_year": 2025, "size_usd_b": 6.945, "cagr_pct": 12.8, "forecast_period": "2025-2032", "url": "https://pdf.marketpublishers.com/globalinfo/global-enterprise-search-market-2018-by-manufacturers-countries-type-n-application-forecast-to-2023.pdf"},
+        {"publisher": "Mordor Intelligence", "base_year": 2026, "size_usd_b": 7.47, "cagr_pct": 9.31, "forecast_period": "2026-2031", "url": "https://mordorintelligence.com/industry-reports/enterprise-search-market"}
+      ]
+    },
+    {
+      "key": "itsm",
+      "name": "IT service management",
+      "estimates": [
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 12.84, "cagr_pct": 16.38, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/information-technology-service-management-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 13.46, "cagr_pct": 16.67, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/de/report/information-technology-service-management-market"},
+        {"publisher": "The Business Research Company", "base_year": 2025, "size_usd_b": 14.36, "cagr_pct": 13.9, "forecast_period": "2025-2030", "url": "https://www.thebusinessresearchcompany.com/report/it-service-management-itsm-global-market-report"},
+        {"publisher": "MarketsandMarkets", "base_year": 2026, "size_usd_b": 10.96, "cagr_pct": 15.9, "forecast_period": "2026-2031", "url": "https://www.marketsandmarkets.com/Market-Reports/it-service-management-itsm-market-232882076.html"}
+      ]
+    },
+    {
+      "key": "gen_ai",
+      "name": "generative AI (overall)",
+      "estimates": [
+        {"publisher": "Fortune Business Insights", "base_year": 2025, "size_usd_b": 103.58, "cagr_pct": 29.3, "forecast_period": "2026-2034", "url": "https://www.fortunebusinessinsights.com/generative-ai-market-107837"},
+        {"publisher": "MarketsandMarkets", "base_year": 2025, "size_usd_b": 71.36, "cagr_pct": 43.4, "forecast_period": "2025-2032", "url": "https://finance.yahoo.com/news/generative-ai-market-surges-890-143000612.html"},
+        {"publisher": "Global Market Insights", "base_year": 2025, "size_usd_b": 53.7, "cagr_pct": 31.6, "forecast_period": "2026-2035", "url": "https://www.gminsights.com/industry-analysis/generative-ai-market"},
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 22.2, "cagr_pct": 40.8, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/generative-AI-market-report"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 21.1, "cagr_pct": 34.82, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/generative-ai-market"}
+      ]
+    },
+    {
+      "key": "ai_telecom",
+      "name": "AI in telecom",
+      "estimates": [
+        {"publisher": "Grand View Research", "base_year": 2025, "size_usd_b": 4.6, "cagr_pct": 32.5, "forecast_period": "2026-2033", "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-telecommunication-market"},
+        {"publisher": "Mordor Intelligence", "base_year": 2025, "size_usd_b": 4.18, "cagr_pct": 38.23, "forecast_period": "2026-2031", "url": "https://www.mordorintelligence.com/industry-reports/ai-in-telecommunication-market"},
+        {"publisher": "Straits Research", "base_year": 2025, "size_usd_b": 5.0, "cagr_pct": 40.1, "forecast_period": "2026-2034", "url": "https://straitsresearch.com/report/ai-in-telecommunication-market"},
+        {"publisher": "Precedence Research", "base_year": 2025, "size_usd_b": 2.66, "cagr_pct": 34.76, "forecast_period": "2026-2035", "url": "https://www.precedenceresearch.com/ai-in-telecommunication-market"}
+      ]
+    }
+  ],
+  "not_found": []
+}

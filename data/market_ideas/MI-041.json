@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-041",
+  "title": "KYBPack",
+  "name": "Business onboarding document collection agent",
+  "rewrites": null,
+  "buyer": "Onboarding teams at fintechs",
+  "agent_does": "collects and verifies business documents and flags gaps",
+  "human_gate": "compliance approves",
+  "wedge_vs_analog": "No funded analog with a verified figure was found this session.",
+  "price_usd_month": 249,
+  "biggest_risk": "Identity vendors bundle it",
+  "category_market": {
+    "key": "idv",
+    "name": "Identity verification and KYC",
+    "median_size_usd_b": 13.44,
+    "min_usd_b": 12.85,
+    "max_usd_b": 15.12,
+    "median_cagr_pct": 15.4,
+    "spread_x": 1.2,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 12.85,
+        "cagr_pct": 15.4,
+        "url": "https://www.emergenresearch.com/industry-report/identity-verification-market"
+      },
+      {
+        "publisher": "Market Research Future",
+        "size_usd_b": 15.12,
+        "cagr_pct": 12.18,
+        "url": "https://www.marketresearchfuture.com/reports/identity-verification-market/companies"
+      },
+      {
+        "publisher": "Maximize Market Research",
+        "size_usd_b": 13.44,
+        "cagr_pct": 15.4,
+        "url": "https://www.maximizemarketresearch.com/market-report/global-identity-verification-market/91493/"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.672,
+  "analogs": [],
+  "market_score": {
+    "total": 35,
+    "size": 16,
+    "growth": 9,
+    "analog_proof": 0,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 30,
+      "share_doubled": 40
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 55,
+    "by_part": {
+      "size": 9,
+      "growth": 6,
+      "analog_proof": 20,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "SAMMY",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "The AI that explores your app like a real user to automatically generate documentation, onboarding, and testing",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior 'FIN' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 6,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "SAMMY",
+      "cohort": "Antler 2024",
+      "one_liner": "The AI that explores your app like a real user to automatically generate documentation, onboarding, and testing"
+    }
+  ],
+  "keywords": [
+    "kyb",
+    "onboarding",
+    "verification",
+    "document"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 33468,
+  "share_of_serviceable_for_100m_arr": 0.149,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0254"
+  ],
+  "source_ids": [
+    "SRC-0232",
+    "SRC-0233",
+    "SRC-0234"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "FIN",
+  "market_rank": 88
+}

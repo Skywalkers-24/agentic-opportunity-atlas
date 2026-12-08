@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-03",
+  "name": "India DPDP compliance operations",
+  "who_experiences": "CTO/DPO at Indian startups and mid-market",
+  "budget_owner": "Founder/CFO/DPO",
+  "buying_trigger": "13 May 2027 obligations; customer/vendor DPAs; investor diligence",
+  "current_workflow": "Lawyers, generic templates, spreadsheets of data maps, new DPDP platforms",
+  "why_unsolved": "Many new vendors; buyers price-sensitive; enforcement intensity unknown until Board acts.",
+  "model_progress_persistence": "Regulatory driver independent of model progress.",
+  "claim_ids": [
+    "CLM-0025",
+    "CLM-0026",
+    "CLM-0027"
+  ],
+  "source_ids": [
+    "SRC-0021",
+    "SRC-0022",
+    "SRC-0023",
+    "SRC-0024",
+    "SRC-0025",
+    "SRC-0026",
+    "SRC-0027",
+    "SRC-0028"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

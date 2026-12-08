@@ -1,0 +1,372 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-078",
+  "title": "CustomsPilot",
+  "name": "Customs classification and entry agent",
+  "upgrades": "MI-079",
+  "buyer": "Customs brokers and importers",
+  "agent_does": "classifies products, builds entry documents, checks duty and sanctions rules and answers customs queries",
+  "human_gate": "a licensed broker approves",
+  "revolution": "Tariff volatility turns classification into a daily job that agents do best.",
+  "biggest_risk": "Small software category",
+  "price_usd_month": 1500,
+  "themes": [
+    "supply_chain_logistics",
+    "compliance_risk"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "customs",
+    "tariff",
+    "trade compliance",
+    "import"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "trade compliance suites",
+    "regulation": "tariff changes and new trade rules"
+  },
+  "market": {
+    "key": "trade",
+    "name": "Trade management software",
+    "median": 1.3,
+    "min": 1.267,
+    "max": 1.4,
+    "n": 3,
+    "spread_x": 1.1,
+    "cagr_median": 9.3,
+    "conservative": false,
+    "size_used": 1.3,
+    "cagr_used": 9.3,
+    "estimates": [
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 1.3,
+        "cagr_pct": 9.3,
+        "url": "https://straitsresearch.com/report/trade-management-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 1.4,
+        "cagr_pct": 10.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/trade-management-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 1.267,
+        "cagr_pct": 8.5,
+        "url": "https://www.fortunebusinessinsights.com/trade-management-software-market-106816",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_logistics"
+  ],
+  "labor": [],
+  "occupations": [
+    "435011"
+  ],
+  "analogs": [
+    {
+      "key": "flexport",
+      "company": "Flexport",
+      "relevance": "adjacent",
+      "points": 82,
+      "funding": "Last primary valuation about USD 8B (2022); valuation reported near USD 3.5B after 2023 revenue halved.",
+      "val_b": 8.0,
+      "exit": false,
+      "as_of": "2022",
+      "does": "Freight forwarding and logistics platform.",
+      "how": "Software-led forwarder.",
+      "unique": "Digital-first forwarder; revenue fell after the 2022 rate normalisation.",
+      "why_funded": "Freight is a huge, paper-heavy market.",
+      "urls": [
+        "https://www.forbes.com/sites/jodiecook/2026/10/08/how-ryan-petersen-finds-billion-dollar-ideas-everyone-else-ignores/",
+        "https://www.failory.com/startups/shipping-unicorns"
+      ],
+      "claim_id": "CLM-0294",
+      "source_ids": [
+        "SRC-0316",
+        "SRC-0317"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_19",
+    "b1_20",
+    "b1_21",
+    "b1_22",
+    "b1_25",
+    "b1_26"
+  ],
+  "predictions_warning": [
+    "b1_29",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "customs",
+      "tariff",
+      "trade compliance",
+      "import"
+    ],
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Tariff Sense",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AI-Native customs compliance platform automating tariff classification and rule updates for Canadian and U.S exports.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "Trade management software: USD 1.3B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 9.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "0 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 82,
+      "abstained": false,
+      "evidence": "Flexport (adjacent): Last primary valuation about USD 8B (2022); valuation reported near USD 3.5B after 2023 revenue halved."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 88.8,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.8,
+    "judgments_one_notch_worse": 80.8
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "carried over from MI-079 (category prior 'SC' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0270",
+    "CLM-0294",
+    "CLM-0453",
+    "CLM-0454",
+    "CLM-0455",
+    "CLM-0456",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0463",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0278",
+    "SRC-0279",
+    "SRC-0280",
+    "SRC-0316",
+    "SRC-0317",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0767",
+    "SRC-0768",
+    "SRC-0769",
+    "SRC-0770",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0777",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 74
+}

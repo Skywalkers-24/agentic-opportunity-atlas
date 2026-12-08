@@ -1,0 +1,229 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-025",
+  "title": "HookRescue",
+  "name": "Webhook failure triage and replay",
+  "rewrites": "IDEA-025",
+  "buyer": "Developer teams",
+  "agent_does": "classifies failed deliveries, suggests fixes and replays after approval",
+  "human_gate": "a developer approves",
+  "wedge_vs_analog": "A narrow slice of the AI SRE pattern applied to integrations.",
+  "price_usd_month": 99,
+  "biggest_risk": "Webhook infrastructure vendors add replay",
+  "category_market": {
+    "key": "aiops",
+    "name": "AIOps and AI-driven IT operations",
+    "median_size_usd_b": 15.48,
+    "min_usd_b": 2.23,
+    "max_usd_b": 17.8,
+    "median_cagr_pct": 16.05,
+    "spread_x": 8.0,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.23,
+        "cagr_pct": 20.4,
+        "url": "https://www.fortunebusinessinsights.com/aiops-market-109984"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 17.8,
+        "cagr_pct": 11.4,
+        "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.48,
+        "cagr_pct": 16.05,
+        "url": "https://www.gminsights.com/industry-analysis/aiops-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.774,
+  "analogs": [
+    {
+      "key": "resolve",
+      "company": "Resolve AI",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "as_of": "2026-04",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 56,
+    "size": 16,
+    "growth": 9,
+    "analog_proof": 8,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 51,
+      "share_doubled": 61
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 34,
+    "by_part": {
+      "size": 9,
+      "growth": 6,
+      "analog_proof": 12,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 7,
+    "yc_early": 6,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": 0.12,
+    "early_per_batch": 0.75,
+    "late_per_batch": 0.09,
+    "active_share": 0.71,
+    "ai_share": 0.29,
+    "peers": [
+      {
+        "name": "ReJot",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "We turn complex API integrations into drop‑in full‑stack libraries ",
+        "source": "YC"
+      },
+      {
+        "name": "Infron",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Infron is an AI infrastructure platform that gives companies a single integration for inference, search, and training across 300 AI APIs—with intelligent routing, cost optimization, and enterprise security built-in.",
+        "source": "Antler"
+      },
+      {
+        "name": "Nango",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "A single API for all your integrations",
+        "source": "YC"
+      },
+      {
+        "name": "Versori",
+        "cohort": "Winter 2023",
+        "status": "Acquired",
+        "one_liner": "Agentic integrations & automations for enterprise",
+        "source": "YC"
+      },
+      {
+        "name": "Emobi",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "A single point integration for secure and automated EV charging.",
+        "source": "YC"
+      },
+      {
+        "name": "Vessel",
+        "cohort": "Winter 2022",
+        "status": "Inactive",
+        "one_liner": "Developer-first, native integration platform for GTM tools",
+        "source": "YC"
+      },
+      {
+        "name": "Svix",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Enterprise ready webhooks service, open-source and in the cloud",
+        "source": "YC"
+      },
+      {
+        "name": "Decentro",
+        "cohort": "Summer 2020",
+        "status": "Active",
+        "one_liner": "API Platform for Banking Integrations (Plaid for India and APAC)",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": null,
+    "basis": "carried over from the earlier evaluation of IDEA-025; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": null,
+      "budget_payment": null,
+      "solo_feasibility": 7,
+      "distribution": null,
+      "unit_economics": 7,
+      "differentiation": 2,
+      "technical_feasibility": 8,
+      "expansion": 4
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "ReJot",
+      "cohort": "YC Winter 2025",
+      "one_liner": "We turn complex API integrations into drop‑in full‑stack libraries "
+    },
+    {
+      "name": "Infron",
+      "cohort": "Antler 2024",
+      "one_liner": "Infron is an AI infrastructure platform that gives companies a single integration for inference, search, and training across 300 AI APIs—with intelligent routing, cost optimization, and enterprise security built-in."
+    }
+  ],
+  "keywords": [
+    "webhook",
+    "api",
+    "integration"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.129,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0232",
+    "CLM-0281"
+  ],
+  "source_ids": [
+    "SRC-0164",
+    "SRC-0165",
+    "SRC-0166",
+    "SRC-0295",
+    "SRC-0296"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 24
+}

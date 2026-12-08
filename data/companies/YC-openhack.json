@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-openhack",
+  "name": "OpenHack",
+  "domain": "openhack.com",
+  "former_names": [],
+  "one_liner": "Always-on AI security engineer",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Fall 2026",
+  "status": "Active",
+  "industry": "B2B",
+  "sector": "B2B -> Security",
+  "tags": [
+    "DevSecOps",
+    "Cybersecurity",
+    "AI"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Remote",
+    "Partly Remote"
+  ],
+  "locations": "San Francisco, CA, USA",
+  "team_size": {
+    "value": 1,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/openhack",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": null
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Security teams (CISO org)",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "security_ops",
+    "dev_tools"
+  ],
+  "cluster_primary_inferred": "security_ops",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "security_ops",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "Always-on AI security engineer",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

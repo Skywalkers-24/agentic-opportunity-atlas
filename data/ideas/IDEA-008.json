@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-008",
+  "name": "LLM cost & margin attribution per tenant for SaaS AI features",
+  "proposition": "For B2B SaaS teams shipping AI features, when finance asks which customers are unprofitable on AI usage, this tool attributes model/tool spend to tenants and features and alerts on margin breaches, replacing spreadsheet exports from provider dashboards.",
+  "cluster": "PRB-01",
+  "status": "hypothesis",
+  "decision": "watch",
+  "buyer": "Engineering + finance at AI-feature SaaS (20 to 500 staff)",
+  "price_hypothesis": "$99 to 299/month",
+  "recurring_founder_hours_week": 3,
+  "operating_cost_month_inr": 3000,
+  "biggest_risk": "Cost concern is declining per LangChain survey; feature bundled",
+  "dimension_scores": {
+    "pain_urgency": 4,
+    "budget_payment": 4,
+    "solo_feasibility": 7,
+    "distribution": 5,
+    "unit_economics": 8,
+    "differentiation": 1,
+    "technical_feasibility": 8,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 51.5,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      51.5,
+      51.5
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "fail"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": "workflow_advantage",
+  "claim_ids": [
+    "CLM-0024",
+    "CLM-0029",
+    "CLM-0078"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0019",
+    "SRC-0031",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For B2B SaaS teams shipping AI features, when finance asks which customers are unprofitable on AI usage, this tool attributes model/tool spend to tenants and features and alerts on margin breaches, replacing spreadsheet exports from provider dashboards.",
+      "buyer": "Engineering + finance at AI-feature SaaS (20 to 500 staff)",
+      "daily_user": "Engineer / FinOps",
+      "budget_owner": "CFO / CTO",
+      "sector_cluster": "PRB-01",
+      "geography": "Global",
+      "buying_trigger": "Rising AI bill; pricing redesign"
+    },
+    "02_problem_evidence": [
+      "CLM-0024 [third_party_reported/medium] AI agent teams: cost cited less often than prior year",
+      "CLM-0029 [company_reported/medium] Langfuse: Core 29; Pro 199; Enterprise 2,499; self-host free",
+      "CLM-0078 [observed/medium] LLM cost & margin attribution per tenant for SaaS AI features: 3 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Orchestra (YC Summer 2026); PowerX (Antler 2020); Tagflow AI (Antler 2024)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Rising AI bill; pricing redesign. Dependencies that could invalidate: Cost concern is declining per LangChain survey; feature bundled",
+    "04_wedge": {
+      "initial_wedge": "SDK/proxy tags + Postgres store + per-tenant dashboards",
+      "first_sellable_outcome": "SDK/proxy tags + Postgres store + per-tenant dashboards",
+      "mvp_exclusions": "No billing system; no model routing",
+      "prototype_scope": "~110 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Helicone",
+          "note": "LLM observability with cost"
+        },
+        {
+          "name": "Langfuse",
+          "note": "cost tracking"
+        },
+        {
+          "name": "OpenMeter / Paid.ai / Metronome",
+          "note": "usage billing"
+        },
+        {
+          "name": "Datadog LLM Observability",
+          "note": "incumbent"
+        },
+        {
+          "name": "Orchestra",
+          "note": "look-alike in YC Summer 2026: Self-optimizing neocloud that cuts LLM costs by 100x"
+        },
+        {
+          "name": "PowerX",
+          "note": "look-alike in Antler 2020: PowerX is the Nest for water heating. Its plug-and-play unit runs heaters more efficiently and converts them to utility-grade thermal batteries for grid balancing. PowerX is risk-free and attaches in minutes to 90% of existing water heaters. It saves users up to 65% on water heating cost and significantly reduces CO2 emissions. With PowerX, users save on energy expenses, utilities save by using water heaters as batteries for load balancing, and private grid companies pay for usage data"
+        },
+        {
+          "name": "Tagflow AI",
+          "note": "look-alike in Antler 2024: Simplifying LLM fine-tuning with cost-effective optimization"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 1/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Deterministic; AI not needed.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Not applicable to deterministic core",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 110,
+      "recurring_founder_hours_week": 3,
+      "operating_cost_month_inr": 3000,
+      "weeks_at_12h": 9.2,
+      "weeks_at_5h": 22.0,
+      "weeks_at_20h": 5.5
+    },
+    "08_economics": {
+      "price_hypothesis": "$99 to 299/month",
+      "price_usd_month_planning": 149,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Infra + model cost per tenant estimated <10% of price at MVP scale (assumption; no measured usage)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "80%",
+        "pessimistic": "65%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 7,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 70,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "12 to 18 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $149/month that is ~55928 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Billing/observability vendors (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Cost concern is declining per LangChain survey; feature bundled",
+      "falsification_experiment_2_4_weeks": "Ask 10 AI-feature SaaS CFOs/CTOs whether per-tenant AI margin is tracked; pass if 3 lack it and 1 pays"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Ask 10 AI-feature SaaS CFOs/CTOs whether per-tenant AI margin is tracked; pass if 3 lack it and 1 pays",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 4,
+        "budget_payment": 4,
+        "solo_feasibility": 7,
+        "distribution": 5,
+        "unit_economics": 8,
+        "differentiation": 1,
+        "technical_feasibility": 8,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-008",
+        "name": "LLM cost & margin attribution per tenant for SaaS AI features",
+        "score": 51.5,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          51.5,
+          51.5
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [
+          "workflow_advantage"
+        ],
+        "gates_unknown": [],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 3,
+        "rank": 86
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "fail"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 2,
+      "new": 1,
+      "claim_ref": "k_crowd_IDEA-008",
+      "rationale": "3 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:19Z"
+    }
+  ],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Orchestra",
+      "cohort": "YC Summer 2026",
+      "status": "Active",
+      "one_liner": "Self-optimizing neocloud that cuts LLM costs by 100x"
+    },
+    {
+      "name": "PowerX",
+      "cohort": "Antler 2020",
+      "status": "unknown",
+      "one_liner": "PowerX is the Nest for water heating. Its plug-and-play unit runs heaters more efficiently and converts them to utility-grade thermal batteries for grid balancing. PowerX is risk-free and attaches in minutes to 90% of existing water heaters. It saves users up to 65% on water heating cost and significantly reduces CO2 emissions. With PowerX, users save on energy expenses, utilities save by using water heaters as batteries for load balancing, and private grid companies pay for usage data"
+    },
+    {
+      "name": "Tagflow AI",
+      "cohort": "Antler 2024",
+      "status": "unknown",
+      "one_liner": "Simplifying LLM fine-tuning with cost-effective optimization"
+    }
+  ],
+  "lookalike_count": 3,
+  "keywords": [
+    "llm",
+    "cost",
+    "usage",
+    "billing"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": false,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

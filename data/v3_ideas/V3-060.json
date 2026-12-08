@@ -1,0 +1,420 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-060",
+  "title": "AI SRE Mid",
+  "name": "AI site reliability engineer for mid-size teams",
+  "upgrades": "MI-070",
+  "buyer": "Engineering teams of 20 to 300 without large SRE staff",
+  "agent_does": "investigates alerts across logs, metrics, traces and deploys, finds the cause and proposes or runs approved fixes",
+  "human_gate": "engineers approve write actions",
+  "revolution": "On-call stops being a human pager rotation for routine incidents.",
+  "biggest_risk": "Resolve AI and Traversal can move down-market",
+  "price_usd_month": 2000,
+  "themes": [
+    "it_operations",
+    "software_engineering"
+  ],
+  "task_type": "it_incident_response",
+  "keywords": [
+    "incident",
+    "sre",
+    "on-call",
+    "root cause",
+    "observability"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "observability vendors and two AI-SRE unicorns",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "aiops",
+    "name": "AIOps and AI-driven IT operations",
+    "median": 15.48,
+    "min": 2.23,
+    "max": 17.8,
+    "n": 3,
+    "spread_x": 8.0,
+    "cagr_median": 16.05,
+    "conservative": false,
+    "size_used": 15.48,
+    "cagr_used": 16.05,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.23,
+        "cagr_pct": 20.4,
+        "url": "https://www.fortunebusinessinsights.com/aiops-market-109984",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 17.8,
+        "cagr_pct": 11.4,
+        "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.48,
+        "cagr_pct": 16.05,
+        "url": "https://www.gminsights.com/industry-analysis/aiops-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151244",
+    "151252"
+  ],
+  "analogs": [
+    {
+      "key": "resolve",
+      "company": "Resolve AI",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "exit": false,
+      "as_of": "2026-04",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ],
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ]
+    },
+    {
+      "key": "traversal",
+      "company": "Traversal",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 120M Series B at USD 1B, Nov 2026.",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2026-11",
+      "does": "AI SRE that diagnoses and resolves production outages.",
+      "how": "Autonomous investigation of incidents.",
+      "unique": "Second AI-SRE unicorn within nine months of the first.",
+      "why_funded": "Same on-call cost thesis; co-led by Kleiner Perkins, Redpoint and Khosla.",
+      "urls": [
+        "https://techstartups.com/2026/11/03/traversal-raises-120m-at-1b-valuation-to-build-ai-engineers-that-tackle-software-outages/",
+        "https://theaiinsider.tech/2026/11/12/traversal-hits-1b-valuation-with-120m-series-b-to-build-self-driving-production/"
+      ],
+      "claim_id": "CLM-0282",
+      "source_ids": [
+        "SRC-0297",
+        "SRC-0298"
+      ]
+    },
+    {
+      "key": "dash0",
+      "company": "Dash0 and Observe (observability)",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "Dash0 USD 110M at USD 1B (Mar 2026); Snowflake agreed to pay about USD 1B for Observe (Jan 2026).",
+      "val_b": 1.0,
+      "exit": true,
+      "as_of": "2026-03",
+      "does": "Observability platforms (Dash0 OpenTelemetry-native; Observe data-lake based).",
+      "how": "Telemetry storage and analysis at lower cost.",
+      "unique": "Cheaper, newer architectures than the incumbents.",
+      "why_funded": "Observability bills are large; Snowflake agreed to pay about USD 1B for Observe.",
+      "urls": [
+        "https://bronto.io/resources/articles/ai-sre-landscape-2026-66-tools-evaluated"
+      ],
+      "claim_id": "CLM-0283",
+      "source_ids": [
+        "SRC-0299"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_19"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 1,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "incident",
+      "sre",
+      "on-call",
+      "root cause",
+      "observability"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "IncidentFox",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI SRE agent that triages, coordinates, and fixes production incidents",
+        "source": "YC"
+      },
+      {
+        "name": "Rootly",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "AI-native on-call and incident response carefully crafted to help…",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "AIOps and AI-driven IT operations: USD 15.48B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 16.05% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task it_incident_response: level A (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Resolve AI (direct): USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent_high -8; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 90.9,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.5,
+    "judgments_one_notch_worse": 84.4
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "carried over from MI-070 (category prior 'DEV' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0232",
+    "CLM-0281",
+    "CLM-0282",
+    "CLM-0283",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0526"
+  ],
+  "source_ids": [
+    "SRC-0164",
+    "SRC-0165",
+    "SRC-0166",
+    "SRC-0295",
+    "SRC-0296",
+    "SRC-0297",
+    "SRC-0298",
+    "SRC-0299",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798",
+    "SRC-0826"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 23
+}

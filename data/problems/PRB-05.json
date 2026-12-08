@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-05",
+  "name": "Incident response & on-call tooling",
+  "who_experiences": "SRE/on-call engineers",
+  "budget_owner": "VP Eng",
+  "buying_trigger": "Opsgenie end of support 2027-04-05; noisy alerts; incidents",
+  "current_workflow": "PagerDuty/Opsgenie/incident.io; AI SRE trials",
+  "why_unsolved": "Extremely crowded with funded vendors and hyperscalers; migration is one-time.",
+  "model_progress_persistence": "AI SRE value grows with models but so do incumbents.",
+  "claim_ids": [
+    "CLM-0033",
+    "CLM-0032"
+  ],
+  "source_ids": [
+    "SRC-0034",
+    "SRC-0035",
+    "SRC-0036",
+    "SRC-0037",
+    "SRC-0070"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

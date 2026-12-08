@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-arden",
+  "name": "Arden",
+  "domain": "ardentech.ai",
+  "former_names": [
+    "Veris"
+  ],
+  "one_liner": "AI operating system for factories",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Spring 2026",
+  "status": "Active",
+  "industry": "B2B",
+  "sector": "B2B -> Supply Chain and Logistics",
+  "tags": [],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "locations": "San Francisco, CA, USA",
+  "team_size": {
+    "value": 3,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/arden",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": null
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Logistics / supply-chain ops",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "logistics_supply"
+  ],
+  "cluster_primary_inferred": "logistics_supply",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "logistics_supply",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "AI operating system for factories",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

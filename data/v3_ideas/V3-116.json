@@ -1,0 +1,389 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-116",
+  "title": "DBMedic",
+  "name": "Database reliability and performance agent",
+  "upgrades": "MI-071",
+  "buyer": "Teams without a dedicated DBA",
+  "agent_does": "diagnoses slow queries, locks and capacity issues, tests fixes on a replica and opens migrations",
+  "human_gate": "developers merge",
+  "revolution": "Database incidents, a common outage cause, are fixed before customers notice.",
+  "biggest_risk": "Cloud providers bundle advice",
+  "price_usd_month": 800,
+  "themes": [
+    "it_operations",
+    "software_engineering"
+  ],
+  "task_type": "it_incident_response",
+  "keywords": [
+    "database",
+    "postgres",
+    "query",
+    "performance"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "cloud database advisors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "aiops",
+    "name": "AIOps and AI-driven IT operations",
+    "median": 15.48,
+    "min": 2.23,
+    "max": 17.8,
+    "n": 3,
+    "spread_x": 8.0,
+    "cagr_median": 16.05,
+    "conservative": false,
+    "size_used": 15.48,
+    "cagr_used": 16.05,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.23,
+        "cagr_pct": 20.4,
+        "url": "https://www.fortunebusinessinsights.com/aiops-market-109984",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 17.8,
+        "cagr_pct": 11.4,
+        "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.48,
+        "cagr_pct": 16.05,
+        "url": "https://www.gminsights.com/industry-analysis/aiops-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151244"
+  ],
+  "analogs": [
+    {
+      "key": "resolve",
+      "company": "Resolve AI",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "exit": false,
+      "as_of": "2026-04",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ],
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_19"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 3,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 0.48,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.18,
+    "active_share": 0.4,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "database",
+      "postgres",
+      "query",
+      "performance"
+    ],
+    "ai_share": 0.2,
+    "peers": [
+      {
+        "name": "PgDog",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Scaling engine for PostgreSQL",
+        "source": "YC"
+      },
+      {
+        "name": "Lantern",
+        "cohort": "Winter 2024",
+        "status": "Inactive",
+        "one_liner": "Postgres vector database extension to build AI applications",
+        "source": "YC"
+      },
+      {
+        "name": "ParadeDB",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "You should just use Postgres.",
+        "source": "YC"
+      },
+      {
+        "name": "PeerDB",
+        "cohort": "Summer 2023",
+        "status": "Acquired",
+        "one_liner": "Fast, native ETL for Postgres 🐘 🚀",
+        "source": "YC"
+      },
+      {
+        "name": "Scratch Data",
+        "cohort": "Summer 2021",
+        "status": "Inactive",
+        "one_liner": "Analytics for builders. Record and query billions of datapoints with…",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AIOps and AI-driven IT operations: USD 15.48B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 16.05% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task it_incident_response: level A (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "5 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.48x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Resolve AI (adjacent): USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "point_scope -6; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 90.2,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 88.5,
+    "judgments_one_notch_worse": 82.6
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "carried over from MI-071 (category prior 'DEV' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0232",
+    "CLM-0281",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0526"
+  ],
+  "source_ids": [
+    "SRC-0164",
+    "SRC-0165",
+    "SRC-0166",
+    "SRC-0295",
+    "SRC-0296",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798",
+    "SRC-0826"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 38
+}

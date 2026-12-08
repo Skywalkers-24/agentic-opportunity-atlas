@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-031",
+  "title": "CloseCrew",
+  "name": "Month-end close agent on top of existing ERPs",
+  "rewrites": null,
+  "buyer": "Controllers at mid-market companies",
+  "agent_does": "pulls bank, payroll and subledger data, matches and explains breaks and drafts journal entries",
+  "human_gate": "the controller approves entries",
+  "wedge_vs_analog": "Rillet replaces the ledger. CloseCrew works over NetSuite or QuickBooks, so no migration is needed.",
+  "price_usd_month": 299,
+  "biggest_risk": "Rillet and ERP vendors move into close",
+  "category_market": {
+    "key": "acct",
+    "name": "Accounting software",
+    "median_size_usd_b": 21.18,
+    "min_usd_b": 7.4,
+    "max_usd_b": 28.6,
+    "median_cagr_pct": 8.93,
+    "spread_x": 3.9,
+    "n_estimates": 4,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.4,
+        "cagr_pct": 10.16,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/accounting-software-market-100107"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 20.8,
+        "cagr_pct": 8.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounting-software-market-report"
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 28.6,
+        "cagr_pct": 9.0,
+        "url": "https://www.emergenresearch.com/industry-report/accounting-software-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.56,
+        "cagr_pct": 8.85,
+        "url": "https://www.mordorintelligence.com/industry-reports/accounting-software-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.059,
+  "analogs": [
+    {
+      "key": "rillet",
+      "company": "Rillet",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "as_of": "2026-08",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ]
+    },
+    {
+      "key": "basis",
+      "company": "Basis",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 100M Series B at USD 1.15B, Feb 2026 (Accel and GV per Business Wire; one source names a16z, so the lead is reported inconsistently).",
+      "val_b": 1.15,
+      "as_of": "2026-02",
+      "does": "AI agent platform for accounting firms across accounting, tax and audit.",
+      "how": "Deploys agents that do the firm's close, tax and audit tasks end to end.",
+      "unique": "Sold to accounting firms (the labour pool) rather than to the finance teams they serve.",
+      "why_funded": "Accounting firms are adopting agents for routine work; the round was described as the first pure-play AI accounting unicorn.",
+      "claim_id": "CLM-0275",
+      "source_ids": [
+        "SRC-0287",
+        "SRC-0288"
+      ],
+      "urls": [
+        "https://www.businesswire.com/news/home/20260224020999/en/Basis-Raises-$100M-at-a-$1.15B-Valuation-as-Accounting-Firms-Adopt-End-to-End-Agents-Across-Accounting-Tax-and-Audit",
+        "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 66,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 14,
+    "yc_demand": 8,
+    "ai_shift": 8,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 61,
+      "share_doubled": 70
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 24,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 6,
+      "yc_demand": 7,
+      "ai_shift": 7,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 1,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 1.45,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.18,
+    "active_share": 0.67,
+    "ai_share": 0.67,
+    "peers": [
+      {
+        "name": "End Close",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI powered reconciliation for high-volume payments companies",
+        "source": "YC"
+      },
+      {
+        "name": "Sintropix",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI-native ERP that closes your books and files your taxes",
+        "source": "YC"
+      },
+      {
+        "name": "Proper",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Reconciliation and financial operations platform",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior 'FIN' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 6,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "End Close",
+      "cohort": "YC Winter 2026",
+      "one_liner": "AI powered reconciliation for high-volume payments companies"
+    },
+    {
+      "name": "Sintropix",
+      "cohort": "YC Fall 2026",
+      "one_liner": "AI-native ERP that closes your books and files your taxes"
+    }
+  ],
+  "keywords": [
+    "close",
+    "reconciliation",
+    "accounting",
+    "ledger"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": false,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.094,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0236",
+    "CLM-0274",
+    "CLM-0275"
+  ],
+  "source_ids": [
+    "SRC-0178",
+    "SRC-0179",
+    "SRC-0180",
+    "SRC-0181",
+    "SRC-0285",
+    "SRC-0286",
+    "SRC-0287",
+    "SRC-0288"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "FIN",
+  "market_rank": 2
+}

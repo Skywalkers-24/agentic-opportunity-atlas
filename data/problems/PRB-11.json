@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-11",
+  "name": "Frontline SOP / work instructions",
+  "who_experiences": "Plant supervisors, trainers",
+  "budget_owner": "Plant head/quality",
+  "buying_trigger": "Audit, new hires, quality defects",
+  "current_workflow": "Paper SOPs, Word, Dozuki/SwipeGuide, Scribe for screen work",
+  "why_unsolved": "Video-to-SOP already shipped by LeanSuite/Glitter; enterprise tools expensive.",
+  "model_progress_persistence": "Persists; capability commoditizes.",
+  "claim_ids": [
+    "CLM-0044"
+  ],
+  "source_ids": [
+    "SRC-0056",
+    "SRC-0057",
+    "SRC-0058"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

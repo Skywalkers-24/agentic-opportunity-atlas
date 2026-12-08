@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-083",
+  "title": "TailSpend",
+  "name": "Tail-spend sourcing agent",
+  "rewrites": null,
+  "buyer": "Procurement teams",
+  "agent_does": "requests quotes for small purchases, compares them and recommends a vendor",
+  "human_gate": "procurement approves",
+  "wedge_vs_analog": "Tail spend is too small for human buyers; an agent can cover it.",
+  "price_usd_month": 199,
+  "biggest_risk": "Suites add it",
+  "category_market": {
+    "key": "procure",
+    "name": "Procurement software",
+    "median_size_usd_b": 8.88,
+    "min_usd_b": 8.3,
+    "max_usd_b": 10.1,
+    "median_cagr_pct": 10.0,
+    "spread_x": 1.2,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 8.88,
+        "cagr_pct": 8.05,
+        "url": "https://www.imarcgroup.com/procurement-software-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 10.1,
+        "cagr_pct": 10.0,
+        "url": "https://www.grandviewresearch.com/industry-analysis/procurement-software-market-report"
+      },
+      {
+        "publisher": "Expert Market Research",
+        "size_usd_b": 8.3,
+        "cagr_pct": 12.0,
+        "url": "https://www.expertmarketresearch.com/reports/procurement-software-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.444,
+  "analogs": [
+    {
+      "key": "zip",
+      "company": "Zip",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 371M raised; USD 190M Series D at USD 2.2B (Oct 2024).",
+      "val_b": 2.2,
+      "as_of": "2024-10",
+      "does": "Procurement orchestration platform.",
+      "how": "Intake-to-pay workflow with approvals, vendor and contract steps.",
+      "unique": "Single intake front door for purchase requests; launched AI contract orchestration.",
+      "why_funded": "Procurement teams lack one place to start a purchase.",
+      "claim_id": "CLM-0301",
+      "source_ids": [
+        "SRC-0325",
+        "SRC-0326"
+      ],
+      "urls": [
+        "https://ziphq.com/about",
+        "https://raindrop.com/zip-alternatives/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 38,
+    "size": 11,
+    "growth": 5,
+    "analog_proof": 8,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 33,
+      "share_doubled": 43
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 52,
+    "by_part": {
+      "size": 14,
+      "growth": 10,
+      "analog_proof": 12,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 0.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Enegma",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Enegma is rearchitecting procurement for speed and scale with AI agents that operate 24/7 to automate sourcing, vendor, and contract decisions. No more emails, spreadsheets, or outdated ERPs; just intelligent, real-time procurement that runs itself.",
+        "source": "Antler"
+      },
+      {
+        "name": "Mentum",
+        "cohort": "Summer 2021",
+        "status": "Acquired",
+        "one_liner": "AI-Powered Assistant for Procurement and Strategic Sourcing",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "category prior 'SC' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 4,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "Enegma",
+      "cohort": "Antler 2025",
+      "one_liner": "Enegma is rearchitecting procurement for speed and scale with AI agents that operate 24/7 to automate sourcing, vendor, and contract decisions. No more emails, spreadsheets, or outdated ERPs; just intelligent, real-time procurement that runs itself."
+    }
+  ],
+  "keywords": [
+    "tail spend",
+    "sourcing",
+    "quote",
+    "procurement"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 0.225,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0245",
+    "CLM-0301"
+  ],
+  "source_ids": [
+    "SRC-0205",
+    "SRC-0206",
+    "SRC-0207",
+    "SRC-0325",
+    "SRC-0326"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SC",
+  "market_rank": 85
+}

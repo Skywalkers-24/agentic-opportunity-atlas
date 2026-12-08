@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-conductor",
+  "name": "Conductor",
+  "domain": "conductor.build",
+  "former_names": [
+    "BookMe",
+    "Melty",
+    "Chorus"
+  ],
+  "one_liner": "Run a team of coding agents on your Mac",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Summer 2024",
+  "status": "Acquired",
+  "industry": "B2B",
+  "sector": "B2B -> Engineering, Product and Design",
+  "tags": [
+    "Developer Tools",
+    "AI"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada"
+  ],
+  "locations": "San Francisco, CA, USA",
+  "team_size": {
+    "value": 8,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/conductor",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": true
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Software engineering teams",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "dev_tools"
+  ],
+  "cluster_primary_inferred": "dev_tools",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "dev_tools",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "Run a team of coding agents on your Mac",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

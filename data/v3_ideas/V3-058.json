@@ -1,0 +1,421 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-058",
+  "title": "TrustReply",
+  "name": "Security questionnaire and trust agent",
+  "upgrades": "MI-017",
+  "buyer": "B2B software sellers",
+  "agent_does": "answers questionnaires and RFP security sections from evidence with citations and keeps the trust centre current",
+  "human_gate": "an owner approves new answers",
+  "revolution": "Security reviews stop slowing sales.",
+  "biggest_risk": "Bundled by compliance suites",
+  "price_usd_month": 500,
+  "themes": [
+    "compliance_risk",
+    "security"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "security questionnaire",
+    "rfp",
+    "trust",
+    "compliance"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Vanta and Drata bundle it",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "grc",
+    "name": "Governance, risk and compliance software",
+    "median": 49.85,
+    "min": 21.04,
+    "max": 72.4,
+    "n": 3,
+    "spread_x": 3.4,
+    "cagr_median": 10.84,
+    "conservative": false,
+    "size_used": 49.85,
+    "cagr_used": 10.84,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.04,
+        "cagr_pct": 10.84,
+        "url": "https://www.mordorintelligence.com/industry-reports/governance-risk-and-compliance-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights (eGRC)",
+        "size_usd_b": 49.85,
+        "cagr_pct": 10.8,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/enterprise-governance-risk-and-compliance-egrc-market-101415",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research (eGRC)",
+        "size_usd_b": 72.4,
+        "cagr_pct": 13.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/enterprise-governance-risk-compliance-egrc-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "131041"
+  ],
+  "analogs": [
+    {
+      "key": "vanta",
+      "company": "Vanta",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 150M Series D at USD 4.15B, Jul 2025.",
+      "val_b": 4.15,
+      "exit": false,
+      "as_of": "2025-07",
+      "does": "Compliance automation (SOC 2, ISO 27001 and 35+ frameworks).",
+      "how": "Integrates with 300+ systems, collects evidence continuously and maps controls.",
+      "unique": "Turned a compliance chore into a recurring subscription; added AI features and government/enterprise sales.",
+      "why_funded": "Compliance is a purchase trigger for every B2B software seller; USD 300M ARR (Sacra estimate, Apr 2026).",
+      "urls": [
+        "https://www.cnbc.com/2026/05/19/vanta-cnbc-disruptor-50-ranking.html",
+        "https://sacra.com/c/vanta/"
+      ],
+      "claim_id": "CLM-0292",
+      "source_ids": [
+        "SRC-0313",
+        "SRC-0314"
+      ]
+    },
+    {
+      "key": "drata",
+      "company": "Drata",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "Paid about USD 250M for SafeBase (Feb 2025).",
+      "val_b": 0.25,
+      "exit": false,
+      "as_of": "2025-02",
+      "does": "Compliance automation competitor to Vanta.",
+      "how": "Evidence collection and control mapping; bought trust-centre startup SafeBase.",
+      "unique": "Buy-and-bundle strategy.",
+      "why_funded": "Same trigger as Vanta.",
+      "urls": [
+        "https://devtoollab.com/blog/best-soc2-compliance-automation-platforms"
+      ],
+      "claim_id": "CLM-0293",
+      "source_ids": [
+        "SRC-0315"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15",
+    "b1_25",
+    "b1_26"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 4,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.18,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.09,
+    "active_share": 0.8,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "security questionnaire",
+      "rfp",
+      "trust",
+      "compliance"
+    ],
+    "ai_share": 0.8,
+    "peers": [
+      {
+        "name": "Inth",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Privacy and consent infrastructure that ships with your code",
+        "source": "YC"
+      },
+      {
+        "name": "Pier",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Stripe for Credit - Trusted Credit Compliance Partner",
+        "source": "YC"
+      },
+      {
+        "name": "SafetyKit",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI agents for risk, compliance, and safety",
+        "source": "YC"
+      },
+      {
+        "name": "Cinder",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Infrastructure to protect companies from AI abuse",
+        "source": "YC"
+      },
+      {
+        "name": "Stacksi",
+        "cohort": "Winter 2021",
+        "status": "Acquired",
+        "one_liner": "Automated Answers to Security Questionnaires",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Governance, risk and compliance software: USD 49.85B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.84% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "5 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.18x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Vanta (direct): USD 150M Series D at USD 4.15B, Jul 2025."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.5,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.5,
+    "judgments_one_notch_worse": 83.3
+  },
+  "founder_fit": {
+    "score": 56.5,
+    "basis": "carried over from MI-017 (carried over from the earlier evaluation of IDEA-017; scope is now broader, so treat as an upper bound)"
+  },
+  "claim_ids": [
+    "CLM-0237",
+    "CLM-0292",
+    "CLM-0293",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0182",
+    "SRC-0183",
+    "SRC-0184",
+    "SRC-0313",
+    "SRC-0314",
+    "SRC-0315",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 57
+}

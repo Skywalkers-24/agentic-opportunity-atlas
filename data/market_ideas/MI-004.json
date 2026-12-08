@@ -1,0 +1,201 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-004",
+  "title": "PromptShield",
+  "name": "Policy gateway for LLM traffic",
+  "rewrites": "IDEA-004",
+  "buyer": "Security leads rolling out LLM apps",
+  "agent_does": "sits between apps and model APIs, masks personal data, enforces allow-lists and logs every call",
+  "human_gate": "security approves policies",
+  "wedge_vs_analog": "Oasis and Cyera show buyers pay for control over AI access. PromptShield applies that control at the network layer for model calls.",
+  "price_usd_month": 299,
+  "biggest_risk": "Model providers and cloud gateways bundle masking",
+  "category_market": {
+    "key": "ai_security",
+    "name": "AI in cybersecurity",
+    "median_size_usd_b": 31.42,
+    "min_usd_b": 30.92,
+    "max_usd_b": 31.5,
+    "median_cagr_pct": 24.1,
+    "spread_x": 1.0,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 31.42,
+        "cagr_pct": 24.1,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/ai-in-cybersecurity-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 31.5,
+        "cagr_pct": 24.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-cybersecurity-market-report"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 30.92,
+        "cagr_pct": 22.8,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.571,
+  "analogs": [
+    {
+      "key": "cyera",
+      "company": "Cyera",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 600M at USD 12B, Jun 2026; over USD 2B raised in total.",
+      "val_b": 12.0,
+      "as_of": "2026-06",
+      "does": "Data security: discovers and classifies sensitive data across cloud, SaaS and AI systems.",
+      "how": "Scans data stores and applies AI classification to show where sensitive data sits and who can reach it.",
+      "unique": "Data-centric security posture; also buying agent-identity vendor Oasis.",
+      "why_funded": "AI adoption made 'where is our sensitive data' urgent; priced at about 80x ARR per TechCrunch, a bubble risk.",
+      "claim_id": "CLM-0284",
+      "source_ids": [
+        "SRC-0300",
+        "SRC-0301"
+      ],
+      "urls": [
+        "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+        "https://techcrunch.com/2026/06/02/cyera-eyes-12b-valuation-at-80x-arr-multiple-despite-operating-losses"
+      ]
+    },
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ],
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 59,
+    "size": 21,
+    "growth": 12,
+    "analog_proof": 12,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 54,
+      "share_doubled": 63
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 31,
+    "by_part": {
+      "size": 4,
+      "growth": 3,
+      "analog_proof": 8,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "PromptArmor",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "LLM Security and Compliance",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 54.5,
+    "basis": "carried over from the earlier evaluation of IDEA-004; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 5,
+      "solo_feasibility": 7,
+      "distribution": 4,
+      "unit_economics": 8,
+      "differentiation": 3,
+      "technical_feasibility": 7,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "PromptArmor",
+      "cohort": "YC Winter 2024",
+      "one_liner": "LLM Security and Compliance"
+    }
+  ],
+  "keywords": [
+    "llm",
+    "guardrail",
+    "gateway",
+    "security"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": true
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.064,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0229",
+    "CLM-0284",
+    "CLM-0286"
+  ],
+  "source_ids": [
+    "SRC-0157",
+    "SRC-0158",
+    "SRC-0159",
+    "SRC-0300",
+    "SRC-0301",
+    "SRC-0303",
+    "SRC-0304"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 12
+}

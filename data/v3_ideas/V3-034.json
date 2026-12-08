@@ -1,0 +1,400 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-034",
+  "title": "TaxPrep Agent",
+  "name": "Tax return preparation agent for accounting firms",
+  "upgrades": "MI-033",
+  "buyer": "Tax practices at CPA firms",
+  "agent_does": "collects client documents, extracts figures, prepares the return in the firm's software and lists open questions",
+  "human_gate": "a preparer reviews and signs",
+  "revolution": "Firms take on more clients during busy season without more staff.",
+  "biggest_risk": "Seasonal demand",
+  "price_usd_month": 3000,
+  "themes": [
+    "finance_accounting"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "tax",
+    "return",
+    "preparation",
+    "cpa",
+    "accounting firm"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "tax software vendors",
+    "regulation": "preparer liability; human signs"
+  },
+  "market": {
+    "key": "tax",
+    "name": "Tax software",
+    "median": 23.94,
+    "min": 22.78,
+    "max": 26.53,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 11.3,
+    "conservative": false,
+    "size_used": 23.94,
+    "cagr_used": 11.3,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 26.53,
+        "cagr_pct": 11.82,
+        "url": "https://mordorintelligence.com/industry-reports/tax-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research (tax management)",
+        "size_usd_b": 23.94,
+        "cagr_pct": 11.3,
+        "url": "https://www.grandviewresearch.com/horizon/outlook/tax-management-software-market-size/global",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Expert Market Research (tax management)",
+        "size_usd_b": 22.78,
+        "cagr_pct": 10.5,
+        "url": "https://www.expertmarketresearch.com/reports/tax-management-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "acct"
+  ],
+  "labor": [],
+  "occupations": [
+    "132082",
+    "132011"
+  ],
+  "analogs": [
+    {
+      "key": "basis",
+      "company": "Basis",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 100M Series B at USD 1.15B, Feb 2026 (Accel and GV per Business Wire; one source names a16z, so the lead is reported inconsistently).",
+      "val_b": 1.15,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "AI agent platform for accounting firms across accounting, tax and audit.",
+      "how": "Deploys agents that do the firm's close, tax and audit tasks end to end.",
+      "unique": "Sold to accounting firms (the labour pool) rather than to the finance teams they serve.",
+      "why_funded": "Accounting firms are adopting agents for routine work; the round was described as the first pure-play AI accounting unicorn.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20260224020999/en/Basis-Raises-$100M-at-a-$1.15B-Valuation-as-Accounting-Firms-Adopt-End-to-End-Agents-Across-Accounting-Tax-and-Audit",
+        "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/"
+      ],
+      "claim_id": "CLM-0275",
+      "source_ids": [
+        "SRC-0287",
+        "SRC-0288"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 2,
+    "yc_late": 3,
+    "antler": 1,
+    "recent": 4,
+    "rate_multiple": 1.09,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.27,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "tax",
+      "return",
+      "preparation",
+      "cpa",
+      "accounting firm"
+    ],
+    "ai_share": 0.8,
+    "peers": [
+      {
+        "name": "Luca IQ",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "API-first tax engine for CPA firms and developers",
+        "source": "YC"
+      },
+      {
+        "name": "Cranston AI",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "AI Tax prep and accounting software for CPA firms",
+        "source": "YC"
+      },
+      {
+        "name": "Magnetic",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI Tax Preparer for CPA firms",
+        "source": "YC"
+      },
+      {
+        "name": "SignalsHQ",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "SignalsHQ is building AI Tax Accountants that automate compliance workflows for US CPA firms",
+        "source": "Antler"
+      },
+      {
+        "name": "Soraban",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "AI tax workflow platform for accounting firms ",
+        "source": "YC"
+      },
+      {
+        "name": "Revenir",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "First API solution for tax returns.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Tax software: USD 23.94B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "5 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 82,
+      "abstained": false,
+      "evidence": "1.09x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Basis (direct): USD 100M Series B at USD 1.15B, Feb 2026 (Accel and GV per Business Wire; one source names a16z, so the lead is reported inconsistently)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "4 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 91.6,
+    "min": 72,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 91.6,
+    "judgments_one_notch_worse": 83.9
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from MI-033 (category prior 'FIN' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0260",
+    "CLM-0275",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0250",
+    "SRC-0251",
+    "SRC-0252",
+    "SRC-0287",
+    "SRC-0288",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 10
+}

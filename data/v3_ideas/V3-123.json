@@ -1,0 +1,337 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-123",
+  "title": "RecoverPay",
+  "name": "Duplicate and overpayment recovery agent",
+  "upgrades": null,
+  "buyer": "AP and finance teams at large companies",
+  "agent_does": "audits past payments for duplicates, overpayments and missed credits, and recovers them from vendors",
+  "human_gate": "finance approves vendor claims",
+  "revolution": "Cash lost to payment errors is recovered without contingency firms.",
+  "biggest_risk": "No verified analog",
+  "price_usd_month": 3000,
+  "themes": [
+    "finance_accounting",
+    "procurement"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "overpayment",
+    "recovery",
+    "accounts payable",
+    "audit"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "monthly",
+    "incumbent": "low",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "recovery audit firms",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ap",
+    "name": "Accounts payable automation",
+    "median": 5.7,
+    "min": 5.42,
+    "max": 6.17,
+    "n": 3,
+    "spread_x": 1.1,
+    "cagr_median": 14.0,
+    "conservative": false,
+    "size_used": 5.7,
+    "cagr_used": 14.0,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 6.17,
+        "cagr_pct": 12.44,
+        "url": "https://www.mordorintelligence.com/industry-reports/ap-automation-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "The Business Research Company",
+        "size_usd_b": 5.42,
+        "cagr_pct": 21.6,
+        "url": "https://www.thebusinessresearchcompany.com/report/accounts-payable-automation-global-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Custom Market Insights",
+        "size_usd_b": 5.7,
+        "cagr_pct": 14.0,
+        "url": "https://www.custommarketinsights.com/press-releases/accounts-payable-automation-apa-market-size/",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "433031"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08",
+    "b1_20"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "overpayment",
+      "recovery",
+      "accounts payable",
+      "audit"
+    ],
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Resollect",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "An intelligent, Agentic AI-powered recovery platform that seamlessly connects financial institutions, legal teams, recovery agents, and valuers on a single secure, auditable, and fully automated system.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "Accounts payable automation: USD 5.7B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 14.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "0 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "no_funded_analog -6; point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.3,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.3,
+    "judgments_one_notch_worse": 81.6
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0234",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0454",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0171",
+    "SRC-0172",
+    "SRC-0173",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0768",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 106
+}

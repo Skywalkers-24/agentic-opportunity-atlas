@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-07",
+  "name": "Security/compliance reviews in B2B sales",
+  "who_experiences": "Founders/security leads at small SaaS",
+  "budget_owner": "CEO/CRO",
+  "buying_trigger": "Enterprise prospect sends questionnaire",
+  "current_workflow": "Copy-paste from old answers, Vanta/Conveyor",
+  "why_unsolved": "Saturated category with free tiers.",
+  "model_progress_persistence": "Models make answering easier → commoditized.",
+  "claim_ids": [
+    "CLM-0030",
+    "CLM-0031"
+  ],
+  "source_ids": [
+    "SRC-0032",
+    "SRC-0033"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

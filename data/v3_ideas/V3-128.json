@@ -1,0 +1,345 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-128",
+  "title": "PayIntegrity",
+  "name": "Payment integrity agent for health plans",
+  "upgrades": null,
+  "buyer": "Payment integrity teams at health plans",
+  "agent_does": "reviews claims before and after payment for coding errors, duplicates and policy violations, and drafts recovery letters",
+  "human_gate": "analysts approve recoveries",
+  "revolution": "Plans recover more with fewer provider disputes.",
+  "biggest_risk": "Bot war with provider-side AI",
+  "price_usd_month": 10000,
+  "themes": [
+    "healthcare_admin",
+    "insurance"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "payment integrity",
+    "claims",
+    "health plan",
+    "overpayment"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "payment integrity vendors",
+    "regulation": "provider appeal rights"
+  },
+  "market": {
+    "key": "healthcare_claims_mgmt",
+    "name": "healthcare claims management",
+    "median": 31.729,
+    "min": 27.03,
+    "max": 52.33,
+    "n": 4,
+    "spread_x": 1.9,
+    "cagr_median": 17.73,
+    "conservative": false,
+    "size_used": 31.729,
+    "cagr_used": 17.73,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 27.72,
+        "cagr_pct": 16.05,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/healthcare-claims-management-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 52.33,
+        "cagr_pct": 24.7,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/healthcare-claims-management-market-106926"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 27.03,
+        "cagr_pct": 16.02,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/healthcare-claims-management-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 35.738,
+        "cagr_pct": 19.42,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/horizon/outlook/healthcare-claims-management-market-size/global"
+      }
+    ]
+  },
+  "other_markets": [
+    "fraud"
+  ],
+  "labor": [],
+  "occupations": [
+    "433021"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_36",
+    "b1_40",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "payment integrity",
+      "claims",
+      "health plan",
+      "overpayment"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Avelis Health",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "We audit medical claims for self-insured employers and health plans.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "healthcare claims management: USD 31.729B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 17.73% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6; no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.9,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.9,
+    "judgments_one_notch_worse": 81.1
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior HC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0323",
+    "CLM-0469",
+    "CLM-0472",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0363",
+    "SRC-0364",
+    "SRC-0365",
+    "SRC-0366",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 94
+}

@@ -1,0 +1,394 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-052",
+  "title": "AgentKeys",
+  "name": "Identity and access governance for AI agents",
+  "upgrades": "MI-016",
+  "buyer": "Identity and security teams",
+  "agent_does": "inventories agents and their credentials, assigns owners, enforces least privilege and rotates secrets",
+  "human_gate": "security approves access changes",
+  "revolution": "Agents get identities, owners and expiry dates like employees do.",
+  "biggest_risk": "Big vendors are acquiring this layer",
+  "price_usd_month": 3000,
+  "themes": [
+    "ai_governance_security",
+    "security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "identity",
+    "access",
+    "agent",
+    "credential",
+    "permission"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Cisco, Cyera and identity suites buying in",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "iam",
+    "name": "Identity and access management",
+    "median": 25.96,
+    "min": 22.27,
+    "max": 26.8,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 11.3,
+    "conservative": false,
+    "size_used": 25.96,
+    "cagr_used": 11.3,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 25.96,
+        "cagr_pct": 10.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/identity-access-management-iam-market-1168.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 22.27,
+        "cagr_pct": 15.1,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/identity-and-access-management-market-100373",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 26.8,
+        "cagr_pct": 11.3,
+        "url": "https://www.grandviewresearch.com/industry-analysis/identity-and-access-management-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_security"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "exit": true,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ],
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ]
+    },
+    {
+      "key": "astrix",
+      "company": "Astrix Security",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "Cisco acquisition about USD 400M (announced 4 May 2026).",
+      "val_b": 0.4,
+      "exit": true,
+      "as_of": "2026-05",
+      "does": "Non-human identity security for API keys, service accounts and OAuth tokens.",
+      "how": "Maps and secures machine credentials.",
+      "unique": "Early NHI vendor.",
+      "why_funded": "Cisco announced intent to acquire it in May 2026.",
+      "urls": [
+        "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/05/CSA_research_note_cisco_astrix_AI_agent_identity_market_consolidation_20260506-csa-styled.pdf",
+        "https://convergedigest.com/cisco-to-acquire-astrix-security-to-address-ai-agent-identity-risks/"
+      ],
+      "claim_id": "CLM-0287",
+      "source_ids": [
+        "SRC-0305",
+        "SRC-0306"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15",
+    "b1_16",
+    "b1_25"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "identity",
+      "access",
+      "credential",
+      "permission"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Identity and access management: USD 25.96B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Oasis Security (direct): USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 89.6,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.6,
+    "judgments_one_notch_worse": 82.8
+  },
+  "founder_fit": {
+    "score": 49.0,
+    "basis": "carried over from MI-016 (carried over from the earlier evaluation of IDEA-016; scope is now broader, so treat as an upper bound)"
+  },
+  "claim_ids": [
+    "CLM-0243",
+    "CLM-0286",
+    "CLM-0287",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0451",
+    "CLM-0459",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0199",
+    "SRC-0200",
+    "SRC-0201",
+    "SRC-0303",
+    "SRC-0304",
+    "SRC-0305",
+    "SRC-0306",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0765",
+    "SRC-0766",
+    "SRC-0773",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 54
+}

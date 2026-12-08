@@ -1,0 +1,216 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-071",
+  "title": "DBMedic",
+  "name": "Database reliability agent",
+  "rewrites": null,
+  "buyer": "Teams without a DBA",
+  "agent_does": "reads slow-query stats, proposes an index or rewrite, tests it on a replica and opens a migration",
+  "human_gate": "a developer merges",
+  "wedge_vs_analog": "Database incidents are a common root cause the SRE agents hand off.",
+  "price_usd_month": 149,
+  "biggest_risk": "pganalyze and cloud advisors",
+  "category_market": {
+    "key": "aiops",
+    "name": "AIOps and AI-driven IT operations",
+    "median_size_usd_b": 15.48,
+    "min_usd_b": 2.23,
+    "max_usd_b": 17.8,
+    "median_cagr_pct": 16.05,
+    "spread_x": 8.0,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.23,
+        "cagr_pct": 20.4,
+        "url": "https://www.fortunebusinessinsights.com/aiops-market-109984"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 17.8,
+        "cagr_pct": 11.4,
+        "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.48,
+        "cagr_pct": 16.05,
+        "url": "https://www.gminsights.com/industry-analysis/aiops-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.774,
+  "analogs": [
+    {
+      "key": "resolve",
+      "company": "Resolve AI",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "as_of": "2026-04",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 56,
+    "size": 16,
+    "growth": 9,
+    "analog_proof": 8,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 51,
+      "share_doubled": 61
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 34,
+    "by_part": {
+      "size": 9,
+      "growth": 6,
+      "analog_proof": 12,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 6,
+    "yc_early": 4,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.18,
+    "active_share": 0.33,
+    "ai_share": 0.17,
+    "peers": [
+      {
+        "name": "PgDog",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Scaling engine for PostgreSQL",
+        "source": "YC"
+      },
+      {
+        "name": "Lantern",
+        "cohort": "Winter 2024",
+        "status": "Inactive",
+        "one_liner": "Postgres vector database extension to build AI applications",
+        "source": "YC"
+      },
+      {
+        "name": "ParadeDB",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "You should just use Postgres.",
+        "source": "YC"
+      },
+      {
+        "name": "PeerDB",
+        "cohort": "Summer 2023",
+        "status": "Acquired",
+        "one_liner": "Fast, native ETL for Postgres 🐘 🚀",
+        "source": "YC"
+      },
+      {
+        "name": "Satsuma",
+        "cohort": "Summer 2021",
+        "status": "Acquired",
+        "one_liner": "Reliable blockchain indexing & querying for web3 engineering teams.",
+        "source": "YC"
+      },
+      {
+        "name": "Scratch Data",
+        "cohort": "Summer 2021",
+        "status": "Inactive",
+        "one_liner": "Analytics for builders. Record and query billions of datapoints with…",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior 'DEV' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 6,
+      "distribution": 6,
+      "unit_economics": 7,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Lantern",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Postgres vector database extension to build AI applications"
+    },
+    {
+      "name": "PgDog",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Scaling engine for PostgreSQL"
+    }
+  ],
+  "keywords": [
+    "postgres",
+    "database",
+    "query",
+    "index"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.129,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0232",
+    "CLM-0281"
+  ],
+  "source_ids": [
+    "SRC-0164",
+    "SRC-0165",
+    "SRC-0166",
+    "SRC-0295",
+    "SRC-0296"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DEV",
+  "market_rank": 21
+}

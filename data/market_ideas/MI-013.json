@@ -1,0 +1,221 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-013",
+  "title": "OrderDesk",
+  "name": "Conversational order desk for distributors",
+  "rewrites": "IDEA-013",
+  "buyer": "Distributors and wholesalers",
+  "agent_does": "reads orders from WhatsApp, email and calls, matches SKUs and stock, drafts the order and confirms with the buyer",
+  "human_gate": "a sales manager approves exceptions",
+  "wedge_vs_analog": "HappyRobot (USD 1.2B) shows phone-and-email trades pay for agents. Distribution is the same pattern in another vertical.",
+  "price_usd_month": 99,
+  "biggest_risk": "Many small buyers with low prices",
+  "category_market": {
+    "key": "scm",
+    "name": "Supply chain management software",
+    "median_size_usd_b": 33.39,
+    "min_usd_b": 29.34,
+    "max_usd_b": 38.51,
+    "median_cagr_pct": 9.01,
+    "spread_x": 1.3,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 33.39,
+        "cagr_pct": 9.01,
+        "url": "https://www.mordorintelligence.com/market-analysis/supply-chain-management-software"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 38.51,
+        "cagr_pct": 8.7,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/supply-chain-management-market-190997554.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 29.34,
+        "cagr_pct": 10.4,
+        "url": "https://www.fortunebusinessinsights.com/supply-chain-management-market-102977"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.669,
+  "analogs": [
+    {
+      "key": "happyrobot",
+      "company": "HappyRobot",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 150M Series C at USD 1.2B (2026).",
+      "val_b": 1.2,
+      "as_of": "2026",
+      "does": "AI agents for freight operations (calls and workflow).",
+      "how": "Voice and workflow agents handle brokerage and carrier tasks.",
+      "unique": "Reached unicorn level 20 months after its first institutional round.",
+      "why_funded": "Freight brokers run on phone calls and email.",
+      "claim_id": "CLM-0295",
+      "source_ids": [
+        "SRC-0318"
+      ],
+      "urls": [
+        "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 49,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 8,
+    "yc_demand": 8,
+    "ai_shift": 0,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 44,
+      "share_doubled": 53
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 41,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 12,
+      "yc_demand": 7,
+      "ai_shift": 15,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 4,
+    "yc_early": 0,
+    "yc_late": 4,
+    "antler": 1,
+    "recent": 5,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.36,
+    "active_share": 0.75,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Comena",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI agents for distributors and manufacturers to automate order entry.",
+        "source": "YC"
+      },
+      {
+        "name": "Kanava AI",
+        "cohort": "Spring 2025",
+        "status": "Inactive",
+        "one_liner": "Your First AI Sales Hire for Wholesale Distributors",
+        "source": "YC"
+      },
+      {
+        "name": "Mercura",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI quote & order processing for technical distributors & manufacturers",
+        "source": "YC"
+      },
+      {
+        "name": "Distro",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "The AI co-pilot for sales reps at industrial wholesale distributors.",
+        "source": "YC"
+      },
+      {
+        "name": "Flowcart",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "Flowcart has built an end-to-end WhatsApp sales solution for distributors",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 45.5,
+    "basis": "carried over from the earlier evaluation of IDEA-013; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 4,
+      "solo_feasibility": 4,
+      "distribution": 3,
+      "unit_economics": 5,
+      "differentiation": 2,
+      "technical_feasibility": 5,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 5,
+  "lookalikes": [
+    {
+      "name": "Distro",
+      "cohort": "YC Summer 2024",
+      "one_liner": "The AI co-pilot for sales reps at industrial wholesale distributors."
+    },
+    {
+      "name": "Mercura",
+      "cohort": "YC Winter 2025",
+      "one_liner": "AI quote & order processing for technical distributors & manufacturers"
+    },
+    {
+      "name": "Kanava AI",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Your First AI Sales Hire for Wholesale Distributors"
+    },
+    {
+      "name": "Comena",
+      "cohort": "YC Summer 2025",
+      "one_liner": "AI agents for distributors and manufacturers to automate order entry."
+    },
+    {
+      "name": "Flowcart",
+      "cohort": "Antler 2022",
+      "one_liner": "Flowcart has built an end-to-end WhatsApp sales solution for distributors"
+    }
+  ],
+  "keywords": [
+    "order",
+    "whatsapp",
+    "distributor",
+    "wholesale"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": false,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.06,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0248",
+    "CLM-0295"
+  ],
+  "source_ids": [
+    "SRC-0214",
+    "SRC-0215",
+    "SRC-0216",
+    "SRC-0318"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 51
+}

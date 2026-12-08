@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "company_id": "YC-saphira-ai",
+  "name": "Saphira AI",
+  "domain": "saphira.ai",
+  "former_names": [
+    "Saphira AI",
+    "Saphira"
+  ],
+  "one_liner": "The Enablement Layer for Physical AI",
+  "record_stage": "enriched",
+  "accelerator": "Y Combinator",
+  "batch": "Summer 2024",
+  "status": "Active",
+  "industry": "B2B",
+  "sector": "B2B -> Engineering, Product and Design",
+  "tags": [
+    "Hardware",
+    "Robotics",
+    "Compliance",
+    "Enterprise",
+    "AI"
+  ],
+  "regions": [
+    "United States of America",
+    "America / Canada",
+    "Remote",
+    "Partly Remote"
+  ],
+  "locations": "San Francisco, CA, USA",
+  "team_size": {
+    "value": 7,
+    "type": "self_reported_on_yc_profile",
+    "as_of": "2026-11-21"
+  },
+  "ai_related": true,
+  "yc_url": "https://www.ycombinator.com/companies/saphira-ai",
+  "cohort_flags": {
+    "accelerator_in_window": true,
+    "founded_in_window": null,
+    "founded_missing_reason": "not in dataset",
+    "funded_in_window": null,
+    "funded_missing_reason": "not enriched",
+    "acquired_in_window": null
+  },
+  "funding_total": null,
+  "funding_missing_reason": "not in dataset",
+  "valuation": null,
+  "valuation_missing_reason": "not disclosed in dataset",
+  "buyer": "Compliance / risk teams",
+  "source_ids": [
+    "SRC-0018"
+  ],
+  "last_verified": "2026-11-21",
+  "clusters_inferred": [
+    "grc_compliance",
+    "dev_tools"
+  ],
+  "cluster_primary_inferred": "grc_compliance",
+  "enrichment_level": "profile_classified",
+  "enrichment_note": "Cluster, buyer and workflow inferred by keyword rules from company-provided YC profile text (agent inference). Funding, revenue, customers and valuation NOT verified.",
+  "cluster": "grc_compliance",
+  "buyer_basis": "agent_inference",
+  "workflow_addressed": "The Enablement Layer for Physical AI",
+  "workflow_basis": "company_reported (YC profile one-liner)",
+  "missing_fields": [
+    "founded_year",
+    "founders",
+    "funding_rounds",
+    "pricing",
+    "revenue",
+    "customers",
+    "valuation"
+  ],
+  "founded_year": null
+}

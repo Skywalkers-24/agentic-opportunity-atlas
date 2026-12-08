@@ -1,0 +1,212 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-018",
+  "title": "TongueQA",
+  "name": "Multilingual call quality scoring for contact centres",
+  "rewrites": "IDEA-018",
+  "buyer": "Contact-centre operators in India and Southeast Asia",
+  "agent_does": "transcribes mixed-language calls, scores compliance and quality and flags coaching moments",
+  "human_gate": "a QA lead reviews samples",
+  "wedge_vs_analog": "Sarvam (USD 1.5B) shows investors fund Indian-language voice AI. QA for code-mixed speech is a smaller, buyable step.",
+  "price_usd_month": 299,
+  "biggest_risk": "Speech accuracy on code-mixed audio is unproven",
+  "category_market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median_size_usd_b": 2.6,
+    "min_usd_b": 2.41,
+    "max_usd_b": 4.2,
+    "median_cagr_pct": 20.8,
+    "spread_x": 1.7,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.13,
+  "analogs": [
+    {
+      "key": "sarvam",
+      "company": "Sarvam AI",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 234M at USD 1.5B, Jun 2026.",
+      "val_b": 1.5,
+      "as_of": "2026-06",
+      "does": "Indian foundation models and enterprise language AI.",
+      "how": "Models and voice stacks tuned for Indian languages.",
+      "unique": "India-focused models; HCLTech-led round.",
+      "why_funded": "Sovereign and Indic-language AI demand.",
+      "claim_id": "CLM-0288",
+      "source_ids": [
+        "SRC-0307"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+      ]
+    },
+    {
+      "key": "elevenlabs",
+      "company": "ElevenLabs",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 500M at USD 11B, Feb 2026; USD 300M tender at USD 22B, Sep 2026.",
+      "val_b": 11.0,
+      "as_of": "2026-02",
+      "does": "Voice AI: speech synthesis and conversational voice agents.",
+      "how": "Models plus an agent platform.",
+      "unique": "Quality voice models with a large developer base; over USD 500M ARR in early 2026.",
+      "why_funded": "Voice is the interface for support, sales and media.",
+      "claim_id": "CLM-0297",
+      "source_ids": [
+        "SRC-0320",
+        "SRC-0321"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/elevenlabs-raises-500m-from-sequioia-at-a-11-billion-valuation",
+        "https://www.unite.ai/elevenlabs-closes-300m-employee-tender-offer-at-22b-valuation/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 44,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 12,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 40,
+      "share_doubled": 49
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 46,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 8,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 2,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "MosaicVoice",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "We make it simple for call centers to automate quality assurance.",
+        "source": "YC"
+      },
+      {
+        "name": "SigmaMind AI",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Voice AI platform purpose-built for contact centers.",
+        "source": "YC"
+      },
+      {
+        "name": "Vocal Clarity",
+        "cohort": "Antler 2021",
+        "status": "unknown",
+        "one_liner": "Vocal Clarity combines parametric synthesis with artificial intelligence to recreate the human voice with all of its richness. The result is clean speech with superior objective and subjective quality.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 45.5,
+    "basis": "carried over from the earlier evaluation of IDEA-018; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 4,
+      "differentiation": 3,
+      "technical_feasibility": 4,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "Vocal Clarity",
+      "cohort": "Antler 2021",
+      "one_liner": "Vocal Clarity combines parametric synthesis with artificial intelligence to recreate the human voice with all of its richness. The result is clean speech with superior objective and subjective quality."
+    }
+  ],
+  "keywords": [
+    "call",
+    "contact center",
+    "quality",
+    "speech"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.769,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0288",
+    "CLM-0297"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0307",
+    "SRC-0320",
+    "SRC-0321"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 67
+}

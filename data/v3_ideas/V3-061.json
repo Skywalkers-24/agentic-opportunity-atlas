@@ -1,0 +1,446 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-061",
+  "title": "ReviewBot",
+  "name": "AI code review agent",
+  "upgrades": null,
+  "buyer": "Engineering teams",
+  "agent_does": "reviews every pull request for bugs, security and standards, explains issues and suggests fixes",
+  "human_gate": "a developer decides",
+  "revolution": "Every change gets a careful review, at machine speed.",
+  "biggest_risk": "Bundling by code platforms",
+  "price_usd_month": 500,
+  "themes": [
+    "software_engineering"
+  ],
+  "task_type": "software_coding",
+  "keywords": [
+    "code review",
+    "pull request",
+    "developer"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "GitHub and Cursor add review",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "aicode",
+    "name": "AI code generation and assistants",
+    "median": 7.88,
+    "min": 5.2,
+    "max": 8.5,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 27.0,
+    "conservative": false,
+    "size_used": 7.88,
+    "cagr_used": 27.0,
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 5.2,
+        "cagr_pct": 27.0,
+        "url": "https://www.emergenresearch.com/industry-report/ai-code-generation-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.88,
+        "cagr_pct": 27.57,
+        "url": "https://www.fortunebusinessinsights.com/ai-code-tools-market-111725",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 8.5,
+        "cagr_pct": 22.5,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-code-assistants-market-report",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "151252"
+  ],
+  "analogs": [
+    {
+      "key": "coderabbit",
+      "company": "CodeRabbit",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 143M Series C at USD 1.5B valuation, Aug 12, 2026, co-led by Atomico and Smash Capital with BMW i Ventures and Datadog. Prior: USD 60M Series B at USD 550M, Sep 2025, led by Scale Venture Partners.",
+      "val_b": 1.5,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "AI code review platform that checks code written by people and AI coding agents.",
+      "how": "Context-aware AI reviews pull requests; new Agentic Change Management layer governs and explains software changes before shipping.",
+      "unique": "Positions review as the bottleneck now that AI writes code; had 8,000+ customers at its Series B.",
+      "why_funded": "Broad adoption of AI coding agents created demand for quality gates on AI-generated code.",
+      "urls": [
+        "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management",
+        "https://finance.yahoo.com/technology/ai/articles/ai-code-review-platform-coderabbit-131444706.html",
+        "https://thenextweb.com/news/coderabbit-raised-143m-to-read-the-code-ai-wrote",
+        "https://www.scalevp.com/press/coderabbit-raises--60-million-series-b--valuation-hits--550-million"
+      ],
+      "claim_id": "CLM-0426",
+      "source_ids": [
+        "SRC-0727",
+        "SRC-0728",
+        "SRC-0729",
+        "SRC-0730"
+      ]
+    },
+    {
+      "key": "anysphere",
+      "company": "Anysphere (Cursor)",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "Acquired by SpaceX in an all-stock deal valued at about USD 60B; agreement disclosed Jun 2026, closed Aug 14, 2026. Prior: USD 2.3B Series D at USD 29.3B.",
+      "val_b": 60.0,
+      "exit": true,
+      "as_of": "2026-08",
+      "does": "Makes Cursor, an AI coding editor and coding agent used by developers and enterprises.",
+      "how": "AI-assisted code editor; was training its own model on open-source bases; now part of SpaceXAI with access to its GPU fleet.",
+      "unique": "Grew from about USD 1M annual revenue in 2024 to over USD 2B annualized by early 2026.",
+      "why_funded": "Investors told TechCrunch Cursor sold largely because it was severely compute-constrained; SpaceX offered large GPU capacity.",
+      "urls": [
+        "https://techcrunch.com/?p=3153306",
+        "https://finance.yahoo.com/technology/ai/articles/spacex-closes-60bn-acquisition-ai-085713131.html",
+        "https://aimagazine.com/news/cursor-the-ai-coding-agent-spacex-bought-in-a-us-60bn-deal",
+        "https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling-investors-believe-ai-coding-is-far-from-a-winner-take-all-market",
+        "https://www.ainvest.com/news/spacex-paid-60-billion-cursor-model-cost-60-cents-million-tokens-2611/"
+      ],
+      "claim_id": "CLM-0422",
+      "source_ids": [
+        "SRC-0711",
+        "SRC-0712",
+        "SRC-0713",
+        "SRC-0714",
+        "SRC-0715"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_02",
+    "c_03",
+    "c_04",
+    "c_10",
+    "c_21"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 6,
+    "yc_early": 3,
+    "yc_late": 3,
+    "antler": 0,
+    "recent": 3,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.27,
+    "active_share": 0.83,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "code review",
+      "pull request",
+      "developer"
+    ],
+    "ai_share": 0.67,
+    "peers": [
+      {
+        "name": "cubic",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "AI-powered code review platform",
+        "source": "YC"
+      },
+      {
+        "name": "Greptile",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI code review agent with complete context of your codebase",
+        "source": "YC"
+      },
+      {
+        "name": "Opslane",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "AI Code Review tool that runs your app",
+        "source": "YC"
+      },
+      {
+        "name": "Axolo",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Improving Developer Experience with Streamlined Code Reviews",
+        "source": "YC"
+      },
+      {
+        "name": "Codeball",
+        "cohort": "Winter 2021",
+        "status": "Inactive",
+        "one_liner": "AI-Powered Code Review",
+        "source": "YC"
+      },
+      {
+        "name": "hoop.dev",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Code review for DevOps tasks",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AI code generation and assistants: USD 7.88B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "CAGR 27.0% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "task software_coding: level A, counter-evidence (5 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "6 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0.73x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CodeRabbit (direct): USD 143M Series C at USD 1.5B valuation, Aug 12, 2026, co-led by Atomico and Smash Capital with BMW i Ventures and Datadog. Prior: USD 60M Series B at USD 550M, Sep 2025, led by Scale Venture Partners."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 90.9,
+    "min": 72,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 15,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.7,
+    "judgments_one_notch_worse": 83.9
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior DEV with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0265",
+    "CLM-0426",
+    "CLM-0422",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0509",
+    "CLM-0510",
+    "CLM-0511",
+    "CLM-0517",
+    "CLM-0528"
+  ],
+  "source_ids": [
+    "SRC-0263",
+    "SRC-0264",
+    "SRC-0265",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0711",
+    "SRC-0712",
+    "SRC-0713",
+    "SRC-0714",
+    "SRC-0715",
+    "SRC-0727",
+    "SRC-0728",
+    "SRC-0729",
+    "SRC-0730",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798",
+    "SRC-0809",
+    "SRC-0810",
+    "SRC-0811",
+    "SRC-0817",
+    "SRC-0828"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 22
+}

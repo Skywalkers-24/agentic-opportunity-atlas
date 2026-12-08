@@ -1,0 +1,453 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-104",
+  "title": "IdentityShield",
+  "name": "Identity threat detection and response agent",
+  "upgrades": null,
+  "buyer": "Identity and security teams",
+  "agent_does": "watches sign-ins, privilege changes and session tokens, investigates suspicious identity activity and revokes access after approval",
+  "human_gate": "security approves revocations",
+  "revolution": "Stolen credentials are caught and contained in minutes.",
+  "biggest_risk": "Identity platforms bundle detection",
+  "price_usd_month": 3000,
+  "themes": [
+    "security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "identity",
+    "threat detection",
+    "access",
+    "security"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "identity providers ship detection",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "iam",
+    "name": "Identity and access management",
+    "median": 25.96,
+    "min": 22.27,
+    "max": 26.8,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 11.3,
+    "conservative": false,
+    "size_used": 25.96,
+    "cagr_used": 11.3,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 25.96,
+        "cagr_pct": 10.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/identity-access-management-iam-market-1168.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 22.27,
+        "cagr_pct": 15.1,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/identity-and-access-management-market-100373",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 26.8,
+        "cagr_pct": 11.3,
+        "url": "https://www.grandviewresearch.com/industry-analysis/identity-and-access-management-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_security"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "exit": true,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ],
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ]
+    },
+    {
+      "key": "island",
+      "company": "Island",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 400M Series F at USD 6.4B valuation, Sep 24, 2026, led by Evolution Equity Partners with Sequoia, Coatue, J.P. Morgan Growth Equity, Insight and others. Prior: USD 250M Series E at USD 4.8B, Mar 2025, led by Coatue.",
+      "val_b": 6.4,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "Enterprise browser, now pitched as an agentic control plane governing how people and AI agents work.",
+      "how": "Secure Chromium-based enterprise browser that adds security and control at the browser layer, extended to AI agents.",
+      "unique": "Valuation more than doubled since 2024; total investment now well over USD 1B.",
+      "why_funded": "Investors cite AI-driven attacks fueling security spending and AI agents reshaping workplace risk.",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/island-announces-400-million-series-103000079.html",
+        "https://siliconangle.com/2026/09/24/enterprise-browser-developer-island-raises-400m-at-6-4b-valuation/",
+        "https://www.cnbc.com/2026/09/24/island-ai-cybersecurity-funding.html",
+        "https://www.timesofisrael.com/us-israeli-browser-startup-valued-at-6-4-billion-as-ai-agents-reshape-workplace-risk"
+      ],
+      "claim_id": "CLM-0420",
+      "source_ids": [
+        "SRC-0702",
+        "SRC-0703",
+        "SRC-0704",
+        "SRC-0705"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 9,
+    "yc_early": 6,
+    "yc_late": 3,
+    "antler": 0,
+    "recent": 3,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.75,
+    "late_per_batch": 0.27,
+    "active_share": 0.67,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "identity",
+      "threat detection",
+      "access",
+      "security"
+    ],
+    "ai_share": 0.33,
+    "peers": [
+      {
+        "name": "Agentic Fabriq",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "The control plane for AI agents.",
+        "source": "YC"
+      },
+      {
+        "name": "Alter",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Privileged Access Management for AI Agents",
+        "source": "YC"
+      },
+      {
+        "name": "Tesseral",
+        "cohort": "Winter 2024",
+        "status": "Inactive",
+        "one_liner": "The open source platform for managing identity in business software",
+        "source": "YC"
+      },
+      {
+        "name": "AccessOwl",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Managing your Employees' Access to SaaS",
+        "source": "YC"
+      },
+      {
+        "name": "JumpWire",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Dynamic access controls for all data and databases",
+        "source": "YC"
+      },
+      {
+        "name": "Munily",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Access control management app for Latam´s gated communities",
+        "source": "YC"
+      },
+      {
+        "name": "Prembly (formerly Identitypass)",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Identity Verification API for Emerging Markets",
+        "source": "YC"
+      },
+      {
+        "name": "Cloudanix",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Cloud and Container Security Platform",
+        "source": "YC"
+      },
+      {
+        "name": "SlashAuth",
+        "cohort": "Winter 2021",
+        "status": "Inactive",
+        "one_liner": "The solution for fine-grained access control in web3",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Identity and access management: USD 25.96B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "9 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.36x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Island (adjacent): USD 400M Series F at USD 6.4B valuation, Sep 24, 2026, led by Evolution Equity Partners with Sequoia, Coatue, J.P. Morgan Growth Equity, Insight and others. Prior: USD 250M Series E at USD 4.8B, Mar 2025, led by Coatue."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 90.5,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.5,
+    "judgments_one_notch_worse": 83.6
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "category prior SEC with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0243",
+    "CLM-0286",
+    "CLM-0420",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0199",
+    "SRC-0200",
+    "SRC-0201",
+    "SRC-0303",
+    "SRC-0304",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0702",
+    "SRC-0703",
+    "SRC-0704",
+    "SRC-0705",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 31
+}

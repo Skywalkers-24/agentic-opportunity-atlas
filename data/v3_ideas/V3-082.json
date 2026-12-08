@@ -1,0 +1,402 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-082",
+  "title": "OrderDesk",
+  "name": "Order entry agent for distributors",
+  "upgrades": "MI-013",
+  "buyer": "Distributors and wholesalers",
+  "agent_does": "reads orders from email, PDFs, WhatsApp and calls, matches SKUs and prices, and enters them in the ERP",
+  "human_gate": "sales staff approve exceptions",
+  "revolution": "Order desks stop retyping; orders enter in minutes.",
+  "biggest_risk": "Many small buyers",
+  "price_usd_month": 800,
+  "themes": [
+    "supply_chain_logistics",
+    "sales_marketing"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "order",
+    "distributor",
+    "wholesale",
+    "order entry"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "ERP add-ons",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "ai_supply_chain",
+    "name": "AI in supply chain",
+    "median": 9.95,
+    "min": 7.67,
+    "max": 13.93,
+    "n": 4,
+    "spread_x": 1.8,
+    "cagr_median": 35.7,
+    "conservative": false,
+    "size_used": 9.95,
+    "cagr_used": 35.7,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2025,
+        "size_usd_b": 13.93,
+        "cagr_pct": 20.2,
+        "forecast_period": "2025-2032",
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-in-supply-chain-market-114588383.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 9.96,
+        "cagr_pct": 39.53,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/artificial-intelligence-supply-chain-market-118270"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 7.67,
+        "cagr_pct": 34.12,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/artificial-intelligence-supply-chain-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 9.94,
+        "cagr_pct": 37.29,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/ai-in-supply-chain-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "idp"
+  ],
+  "labor": [],
+  "occupations": [
+    "434151"
+  ],
+  "analogs": [
+    {
+      "key": "happyrobot",
+      "company": "HappyRobot",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 150M Series C at USD 1.2B (2026).",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026",
+      "does": "AI agents for freight operations (calls and workflow).",
+      "how": "Voice and workflow agents handle brokerage and carrier tasks.",
+      "unique": "Reached unicorn level 20 months after its first institutional round.",
+      "why_funded": "Freight brokers run on phone calls and email.",
+      "urls": [
+        "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+      ],
+      "claim_id": "CLM-0295",
+      "source_ids": [
+        "SRC-0318"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_19",
+    "b1_20",
+    "b1_21",
+    "b1_22",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_29",
+    "b1_34",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 4,
+    "yc_early": 0,
+    "yc_late": 4,
+    "antler": 0,
+    "recent": 4,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.36,
+    "active_share": 0.75,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "order",
+      "distributor",
+      "wholesale",
+      "order entry"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Comena",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI agents for distributors and manufacturers to automate order entry.",
+        "source": "YC"
+      },
+      {
+        "name": "Kanava AI",
+        "cohort": "Spring 2025",
+        "status": "Inactive",
+        "one_liner": "Your First AI Sales Hire for Wholesale Distributors",
+        "source": "YC"
+      },
+      {
+        "name": "Mercura",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI quote & order processing for technical distributors & manufacturers",
+        "source": "YC"
+      },
+      {
+        "name": "Distro",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "The AI co-pilot for sales reps at industrial wholesale distributors.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "AI in supply chain: USD 9.95B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 35.7% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "4 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "4 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "HappyRobot (adjacent): USD 150M Series C at USD 1.2B (2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "4 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 90.3,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.9,
+    "judgments_one_notch_worse": 81.7
+  },
+  "founder_fit": {
+    "score": 45.5,
+    "basis": "carried over from MI-013 (carried over from the earlier evaluation of IDEA-013; scope is now broader, so treat as an upper bound)"
+  },
+  "claim_ids": [
+    "CLM-0338",
+    "CLM-0295",
+    "CLM-0453",
+    "CLM-0454",
+    "CLM-0455",
+    "CLM-0456",
+    "CLM-0487",
+    "CLM-0463",
+    "CLM-0468",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0318",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0422",
+    "SRC-0423",
+    "SRC-0424",
+    "SRC-0425",
+    "SRC-0767",
+    "SRC-0768",
+    "SRC-0769",
+    "SRC-0770",
+    "SRC-0777",
+    "SRC-0781",
+    "SRC-0783",
+    "SRC-0798",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 34
+}

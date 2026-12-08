@@ -1,0 +1,418 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-070",
+  "title": "QA Sentinel",
+  "name": "Quality and compliance auditing of every AI and human conversation",
+  "upgrades": "MI-005",
+  "buyer": "Contact-centre QA and compliance leads",
+  "agent_does": "scores every conversation for accuracy, policy and compliance, finds failure patterns and drafts fixes for agents and bots",
+  "human_gate": "QA leads approve fixes",
+  "revolution": "With agents handling most contacts, someone must audit them all.",
+  "biggest_risk": "Agent vendors bundle QA",
+  "price_usd_month": 3000,
+  "themes": [
+    "customer_service",
+    "compliance_risk"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "quality",
+    "contact center",
+    "conversation",
+    "compliance",
+    "qa"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "CCaaS and agent vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median": 2.6,
+    "min": 2.41,
+    "max": 4.2,
+    "n": 3,
+    "spread_x": 1.7,
+    "cagr_median": 20.8,
+    "conservative": false,
+    "size_used": 2.6,
+    "cagr_used": 20.8,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "conversational_ai"
+  ],
+  "labor": [
+    {
+      "soc": "434051",
+      "title": "Customer service representatives",
+      "employment": 2900000,
+      "median_pay": 45760,
+      "wage_bill_usd_b": 132.7
+    }
+  ],
+  "occupations": [
+    "434051"
+  ],
+  "analogs": [
+    {
+      "key": "decagon",
+      "company": "Decagon",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    },
+    {
+      "key": "parloa",
+      "company": "Parloa",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 350M Series D at USD 3B valuation, 15 Jan 2026, led by General Catalyst; USD 1B eight months earlier.",
+      "val_b": 3.0,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI agents for enterprise customer service, voice first.",
+      "how": "An agent management platform that builds, tests and runs conversational agents across phone and chat.",
+      "unique": "Tripled its valuation in eight months; partnerships with SAP, Microsoft, OpenAI, Five9 and Epic.",
+      "why_funded": "Enterprises want conversational agents that handle service calls end to end; led by General Catalyst.",
+      "urls": [
+        "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/",
+        "https://siliconangle.com/2026/01/15/parloa-raises-350m-make-enterprise-customer-experience-fully-conversational"
+      ],
+      "claim_id": "CLM-0431",
+      "source_ids": [
+        "SRC-0742",
+        "SRC-0743"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b1_25",
+    "b1_26",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 2,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.0,
+    "active_share": 0.5,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "quality",
+      "contact center",
+      "conversation",
+      "compliance",
+      "qa"
+    ],
+    "ai_share": 0.5,
+    "peers": [
+      {
+        "name": "SigmaMind AI",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Voice AI platform purpose-built for contact centers.",
+        "source": "YC"
+      },
+      {
+        "name": "Factored Quality",
+        "cohort": "Winter 2020",
+        "status": "Acquired",
+        "one_liner": "Helping 100+ brands bring all quality and compliance operations…",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "Contact-centre AI: USD 2.6B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "US wage bill USD 132.7B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 20.8% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "7 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Decagon (adjacent): Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 91.2,
+    "min": 70,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.9,
+    "judgments_one_notch_worse": 83.5
+  },
+  "founder_fit": {
+    "score": 53.0,
+    "basis": "carried over from MI-005 (carried over from the earlier evaluation of IDEA-005; scope is now broader, so treat as an upper bound)"
+  },
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0279",
+    "CLM-0431",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530",
+    "CLM-0539"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0292",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0742",
+    "SRC-0743",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830",
+    "SRC-0840",
+    "SRC-0841"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 16
+}

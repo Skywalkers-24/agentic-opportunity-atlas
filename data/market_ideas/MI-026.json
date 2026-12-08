@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-026",
+  "title": "TechNotes",
+  "name": "Technician voice notes into service reports",
+  "rewrites": "IDEA-026",
+  "buyer": "Field-service contractors",
+  "agent_does": "turns voice notes and photos into job reports and invoices",
+  "human_gate": "the technician approves",
+  "wedge_vs_analog": "Trunk Tools shows field teams adopt AI that removes admin. TechNotes applies that to service trades.",
+  "price_usd_month": 79,
+  "biggest_risk": "Field-service suites add voice notes",
+  "category_market": {
+    "key": "fsm",
+    "name": "Field service management software",
+    "median_size_usd_b": 5.1,
+    "min_usd_b": 5.08,
+    "max_usd_b": 5.49,
+    "median_cagr_pct": 12.5,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 5.1,
+        "cagr_pct": 12.5,
+        "url": "https://marketsandmarkets.com/Market-Reports/field-service-management-market-209977425.html"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 5.49,
+        "cagr_pct": 16.0,
+        "url": "https://www.gminsights.com/industry-analysis/field-service-management-market"
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 5.08,
+        "cagr_pct": 12.2,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/field-service-management-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.255,
+  "analogs": [
+    {
+      "key": "trunk",
+      "company": "Trunk Tools",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "as_of": "2026",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ],
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 34,
+    "size": 11,
+    "growth": 9,
+    "analog_proof": 4,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 29,
+      "share_doubled": 39
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 56,
+    "by_part": {
+      "size": 14,
+      "growth": 6,
+      "analog_proof": 16,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": null,
+    "basis": "carried over from the earlier evaluation of IDEA-026; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": null,
+      "budget_payment": null,
+      "solo_feasibility": 5,
+      "distribution": null,
+      "unit_economics": 5,
+      "differentiation": 3,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "field service",
+    "technician",
+    "maintenance",
+    "report"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 105486,
+  "share_of_serviceable_for_100m_arr": 0.392,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0268",
+    "CLM-0305"
+  ],
+  "source_ids": [
+    "SRC-0272",
+    "SRC-0273",
+    "SRC-0274",
+    "SRC-0331",
+    "SRC-0332"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 91
+}

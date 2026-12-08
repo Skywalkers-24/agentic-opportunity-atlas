@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-085",
+  "name": "Insurance claim document chaser for brokers",
+  "proposition": "For Indian insurance brokers, when a claim is filed, an agent requests missing documents from the client on WhatsApp, checks completeness and submits the pack to the insurer, using WhatsApp, email, with broker approves submission, replacing manual follow-up.",
+  "cluster": "PRB-23",
+  "status": "hypothesis",
+  "decision": "watch",
+  "buyer": "Indian insurance brokers",
+  "price_hypothesis": "$149/month (hypothesis)",
+  "recurring_founder_hours_week": 5,
+  "operating_cost_month_inr": 6000,
+  "biggest_risk": "Brokers are relationship-driven buyers",
+  "dimension_scores": {
+    "pain_urgency": 7,
+    "budget_payment": 5,
+    "solo_feasibility": 5,
+    "distribution": 5,
+    "unit_economics": 6,
+    "differentiation": 2,
+    "technical_feasibility": 5,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 52.0,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      52.0,
+      52.0
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "unknown",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "unknown",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "fail"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": "workflow_advantage",
+  "claim_ids": [
+    "CLM-0155"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For Indian insurance brokers, when a claim is filed, an agent requests missing documents from the client on WhatsApp, checks completeness and submits the pack to the insurer, using WhatsApp, email, with broker approves submission, replacing manual follow-up.",
+      "buyer": "Indian insurance brokers",
+      "daily_user": "operator in the buyer team",
+      "budget_owner": "budget owner of the buyer team",
+      "sector_cluster": "PRB-23",
+      "geography": "Global",
+      "buying_trigger": "a claim is filed"
+    },
+    "02_problem_evidence": [
+      "CLM-0155 [observed/medium] Insurance claim document chaser for brokers: 6 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Lucite (YC Winter 2024); Basepilot (YC Winter 2024); Adaptional (YC Summer 2025); Elithia (YC Fall 2026); Harper (Antler 2024); WeatherMind (Antler 2023)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: a claim is filed. Dependencies that could invalidate: Brokers are relationship-driven buyers",
+    "04_wedge": {
+      "initial_wedge": "One integration, one workflow: requests missing documents from the client on WhatsApp",
+      "first_sellable_outcome": "One integration, one workflow: requests missing documents from the client on WhatsApp",
+      "mvp_exclusions": "No autonomous writes without approval; one integration only in the MVP",
+      "prototype_scope": "~160 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Indian insurtechs",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "broker CRMs",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Lucite",
+          "note": "look-alike in YC Winter 2024: Supercharging Insurance Brokers & Advisors"
+        },
+        {
+          "name": "Basepilot",
+          "note": "look-alike in YC Winter 2024: AI agents for insurance claims"
+        },
+        {
+          "name": "Adaptional",
+          "note": "look-alike in YC Summer 2025: AI-powered insurance claims review"
+        },
+        {
+          "name": "Elithia",
+          "note": "look-alike in YC Fall 2026: Agents for the medical review behind every claim"
+        },
+        {
+          "name": "Harper",
+          "note": "look-alike in Antler 2024: AI-native commercial insurance brokerage with automated end-to-end workflow."
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 2/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Agent plans and calls tools (WhatsApp, email); the model drafts and classifies, code enforces limits; human approval: broker approves submission.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 160,
+      "recurring_founder_hours_week": 5,
+      "operating_cost_month_inr": 6000,
+      "weeks_at_12h": 13.3,
+      "weeks_at_5h": 32.0,
+      "weeks_at_20h": 8.0
+    },
+    "08_economics": {
+      "price_hypothesis": "$149/month (hypothesis)",
+      "price_usd_month_planning": 149,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 7,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 70,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "12 to 18 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $149/month that is ~55928 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Speculative: platform vendors in this workflow. Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Brokers are relationship-driven buyers",
+      "falsification_experiment_2_4_weeks": "Find 10 target buyers in public communities, confirm 'a claim is filed' happens at least monthly for them, and get 2 to agree to a paid pilot at $149/month within 4 weeks."
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Find 10 target buyers in public communities, confirm 'a claim is filed' happens at least monthly for them, and get 2 to agree to a paid pilot at $149/month within 4 weeks.",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 7,
+        "budget_payment": 5,
+        "solo_feasibility": 5,
+        "distribution": 5,
+        "unit_economics": 6,
+        "differentiation": 2,
+        "technical_feasibility": 5,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-085",
+        "name": "Insurance claim document chaser for brokers",
+        "score": 52.0,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          52.0,
+          52.0
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [
+          "workflow_advantage"
+        ],
+        "gates_unknown": [
+          "data_api_access",
+          "part_time_operable"
+        ],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "agentic_100",
+        "lookalikes": 6,
+        "rank": 80
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "unknown",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "unknown",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "fail"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 4,
+      "new": 2,
+      "claim_ref": "k_crowd_IDEA-085",
+      "rationale": "6 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:21Z"
+    }
+  ],
+  "origin": "agentic_100",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Lucite",
+      "cohort": "YC Winter 2024",
+      "status": "Acquired",
+      "one_liner": "Supercharging Insurance Brokers & Advisors"
+    },
+    {
+      "name": "Basepilot",
+      "cohort": "YC Winter 2024",
+      "status": "Active",
+      "one_liner": "AI agents for insurance claims"
+    },
+    {
+      "name": "Adaptional",
+      "cohort": "YC Summer 2025",
+      "status": "Active",
+      "one_liner": "AI-powered insurance claims review"
+    },
+    {
+      "name": "Elithia",
+      "cohort": "YC Fall 2026",
+      "status": "Active",
+      "one_liner": "Agents for the medical review behind every claim"
+    },
+    {
+      "name": "Harper",
+      "cohort": "Antler 2024",
+      "status": "unknown",
+      "one_liner": "AI-native commercial insurance brokerage with automated end-to-end workflow."
+    },
+    {
+      "name": "WeatherMind",
+      "cohort": "Antler 2023",
+      "status": "unknown",
+      "one_liner": "WeatherMind is an AI-native platform that automates property insurance claims from first notice to settlement-ready decision, replacing weeks of manual handling with minutes."
+    }
+  ],
+  "lookalike_count": 6,
+  "keywords": [
+    "insurance",
+    "claim",
+    "broker"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

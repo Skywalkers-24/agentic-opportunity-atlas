@@ -1,0 +1,362 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-090",
+  "title": "PermitPilot",
+  "name": "Permit application agent for construction and energy projects",
+  "upgrades": null,
+  "buyer": "Developers, contractors and installers",
+  "agent_does": "assembles permit packages, checks code requirements, files with jurisdictions and answers comments",
+  "human_gate": "a licensed professional signs",
+  "revolution": "Permits that took months are filed right the first time.",
+  "biggest_risk": "Thousands of jurisdictions",
+  "price_usd_month": 1500,
+  "themes": [
+    "construction_real_estate",
+    "government_public"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "permit",
+    "construction",
+    "building code",
+    "solar"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "permit expediters",
+    "regulation": "building codes; licensed sign-off"
+  },
+  "market": {
+    "key": "constr_sw",
+    "name": "Construction software",
+    "median": 14.125,
+    "min": 10.4,
+    "max": 17.85,
+    "n": 2,
+    "spread_x": 1.7,
+    "cagr_median": 11.45,
+    "conservative": false,
+    "size_used": 14.125,
+    "cagr_used": 11.45,
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 17.85,
+        "cagr_pct": 13.5,
+        "url": "https://www.emergenresearch.com/industry-report/construction-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 10.4,
+        "cagr_pct": 9.4,
+        "url": "https://straitsresearch.com/report/construction-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_government"
+  ],
+  "labor": [],
+  "occupations": [
+    "131051"
+  ],
+  "analogs": [
+    {
+      "key": "trunk",
+      "company": "Trunk Tools",
+      "relevance": "adjacent",
+      "points": 66,
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "exit": false,
+      "as_of": "2026",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ],
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_11",
+    "b1_30"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 2,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "permit",
+      "construction",
+      "building code",
+      "solar"
+    ],
+    "ai_share": 0.33,
+    "peers": [
+      {
+        "name": "Permitify",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI co-pilot for building plan review and building code compliance",
+        "source": "YC"
+      },
+      {
+        "name": "Remi",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Simplifying roofing for homeowners, roofers and enterprises.",
+        "source": "YC"
+      },
+      {
+        "name": "Charge Robotics",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "Robots that build solar farms",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Construction software: USD 14.125B used (median of 2); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.45% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "3 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.36x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "Trunk Tools (adjacent): USD 70M raised; reported valuation USD 325M."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 87.8,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.4,
+    "judgments_one_notch_worse": 80.9
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior IND with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0264",
+    "CLM-0305",
+    "CLM-0446",
+    "CLM-0464",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0261",
+    "SRC-0262",
+    "SRC-0331",
+    "SRC-0332",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0760",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 95
+}

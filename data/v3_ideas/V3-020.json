@@ -1,0 +1,474 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-020",
+  "title": "CaseClose AML",
+  "name": "AML alert investigation agent",
+  "upgrades": "MI-040",
+  "buyer": "Financial crime teams at banks and fintechs",
+  "agent_does": "gathers customer and transaction context, investigates the alert, writes the case narrative and recommends close or escalate",
+  "human_gate": "an analyst decides; SAR filing stays human",
+  "revolution": "Alert backlogs that needed armies of analysts are cleared with documented reasoning.",
+  "biggest_risk": "Regulator acceptance",
+  "price_usd_month": 8000,
+  "themes": [
+    "compliance_risk",
+    "banking_payments"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "aml",
+    "transaction monitoring",
+    "compliance",
+    "alert",
+    "financial crime"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "AML suites such as NICE Actimize",
+    "regulation": "BSA and AML rules; regulators expect human decisions"
+  },
+  "market": {
+    "key": "aml",
+    "name": "Anti-money-laundering software",
+    "median": 3.355,
+    "min": 2.0,
+    "max": 4.4,
+    "n": 4,
+    "spread_x": 2.2,
+    "cagr_median": 17.2,
+    "conservative": false,
+    "size_used": 3.355,
+    "cagr_used": 17.2,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.58,
+        "cagr_pct": 11.1,
+        "url": "https://www.fortunebusinessinsights.com/anti-money-laundering-software-market-107106",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 2.0,
+        "cagr_pct": 16.6,
+        "url": "https://www.grandviewresearch.com/industry-analysis/anti-money-laundering-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 4.4,
+        "cagr_pct": 18.7,
+        "url": "https://www.gminsights.com/industry-analysis/anti-money-laundering-aml-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 4.13,
+        "cagr_pct": 17.8,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/anti-money-laundering-solutions-market-95490454.html",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "regtech"
+  ],
+  "labor": [],
+  "occupations": [
+    "131041"
+  ],
+  "analogs": [
+    {
+      "key": "greenlite",
+      "company": "Greenlite AI (renamed Bretton AI)",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 75M Series B (round size), Feb 2026, led by Sapphire Ventures with Greylock, Thomson Reuters Ventures, Canvas, Y Combinator and new investor TIAA Ventures; total about USD 95M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "Agentic AI platform for financial crime compliance at banks and fintechs; renamed Bretton AI in Feb 2026.",
+      "how": "AI agents handle transaction analysis, KYC and KYB reviews, AML and sanctions investigations and ongoing monitoring, focusing on risk remediation.",
+      "unique": "Targets the investigation layer rather than detection; customers include Mercury, Ramp, Robinhood and Lead Bank.",
+      "why_funded": "Sapphire said selling into banks' trust infrastructure feels more protected from AI commoditization; Greylock cited cross-industry data advantages at scale.",
+      "urls": [
+        "https://finance.yahoo.com/news/bretton-ai-raises-75-million-113455724.html",
+        "https://www.fintechfutures.com/venture-capital-funding/greenlite-ai-rebrands-as-bretton-ai-secures-75m-series-b",
+        "https://www.bankinfosecurity.com/bretton-raises-75m-to-use-ai-for-financial-crime-compliance-a-30747"
+      ],
+      "claim_id": "CLM-0386",
+      "source_ids": [
+        "SRC-0589",
+        "SRC-0590",
+        "SRC-0591"
+      ]
+    },
+    {
+      "key": "unit21",
+      "company": "Unit21",
+      "relevance": "direct",
+      "points": 56,
+      "funding": "USD 45M Series C (round size), raised 2022 and announced Jun 2023, led by Tiger Global and South Park Commons; total USD 92M; valuation not disclosed; no 2024 to 2026 round found",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2023-06",
+      "does": "AI risk infrastructure for fraud prevention and AML monitoring at banks and fintechs.",
+      "how": "AI agents ingest alerts, pull transaction history, check sanctions and adverse media, draft regulator-ready narratives and log steps for audit.",
+      "unique": "Agents run full investigations through SAR filing, configured to each institution's procedures; 100+ customers use them in production.",
+      "why_funded": "No investor rationale in sources seen; company cites earlier product-market fit with Intuit, Chime and Green Dot.",
+      "urls": [
+        "https://businesswire.com/news/home/20230628828981/en/Unit21-the-Risk-and-Compliance-Infrastructure-Company-Helping-Clients-Prevent-Financial-Crime-Announces-$45M-Series-C",
+        "https://finance.yahoo.com/news/unit21-relaunches-leader-ai-risk-120000868.html"
+      ],
+      "claim_id": "CLM-0385",
+      "source_ids": [
+        "SRC-0587",
+        "SRC-0588"
+      ]
+    },
+    {
+      "key": "hummingbird",
+      "company": "Hummingbird",
+      "relevance": "direct",
+      "points": 56,
+      "funding": "USD 30M Series B (round size), Dec 2021, led by Battery Ventures; total USD 41.8M; valuation not disclosed; no 2024 to 2026 round found",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2021-12",
+      "does": "Risk and compliance case management platform for AML, anti-fraud, due diligence and regulatory reporting at financial institutions.",
+      "how": "Brings scattered data and risk signals into one investigation workspace; now orchestrates cases between analysts and AI agents.",
+      "unique": "Battery said it was the only cloud vendor aiming to own the end-to-end compliance workflow layer.",
+      "why_funded": "Battery cited its aim to tie disparate fraud, KYC and AML systems together; clients included Stripe, Coinbase and Etsy.",
+      "urls": [
+        "https://techcrunch.com/2021/12/07/hummingbird-just-landed-30-million-to-bring-design-thinking-to-anti-money-laundering-investigations/",
+        "https://www.businesswire.com/news/home/20211207005092/en/",
+        "https://hummingbird.co/"
+      ],
+      "claim_id": "CLM-0388",
+      "source_ids": [
+        "SRC-0595",
+        "SRC-0596",
+        "SRC-0597"
+      ]
+    },
+    {
+      "key": "norm_ai",
+      "company": "Norm Ai",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 120M Series C (round size) at USD 1.2B valuation, Jul 2026, led by Khosla Ventures with Blackstone, Bain Capital Ventures, Coatue, Vanguard and others; total over USD 260M",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026-07",
+      "does": "AI agents that embed law for legal and compliance work in regulated firms, plus an affiliated AI-native law firm.",
+      "how": "Engineers and attorneys encode law into agents; Norm Law uses them as outside counsel, supervised by senior attorneys, priced on outcomes.",
+      "unique": "Outcome-based pricing instead of hours or tokens; its agents also supervise other AI agents in regulated settings.",
+      "why_funded": "Khosla cited trust from demanding legal buyers; clients manage over USD 30T in assets; Blackstone and BCV already use Norm.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/norm-ai-raises-120-million-at-a-1-2-billion-valuation-led-by-khosla-ventures-to-deliver-the-full-stack-model-for-legal-ai-302819152.html",
+        "https://www.norm.ai/resources/norm-ai-raises-20-million-at-a-1-2-billion-valuation",
+        "https://thenextweb.com/news/norm-ai-120m-series-c-1-2bn-agentic-law"
+      ],
+      "claim_id": "CLM-0387",
+      "source_ids": [
+        "SRC-0592",
+        "SRC-0593",
+        "SRC-0594"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_25",
+    "b1_26",
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 2,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.36,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "aml",
+      "transaction monitoring",
+      "compliance",
+      "alert",
+      "financial crime"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "MouseCat",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI to fight financial crime",
+        "source": "YC"
+      },
+      {
+        "name": "Finic",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Frontier AI to stop fraud, abuse, and financial crimes.",
+        "source": "YC"
+      },
+      {
+        "name": "Flagright",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "AI-native AML compliance platform for fintechs & banks",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "Anti-money-laundering software: USD 3.355B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 17.2% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "3 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.36x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Norm Ai (adjacent): USD 120M Series C (round size) at USD 1.2B valuation, Jul 2026, led by Khosla Ventures with Blackstone, Bain Capital Ventures, Coatue, Vanguard and others; total over USD 260M"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.8,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.8,
+    "judgments_one_notch_worse": 82.1
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from MI-040 (category prior 'FIN' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0233",
+    "CLM-0386",
+    "CLM-0385",
+    "CLM-0388",
+    "CLM-0387",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0167",
+    "SRC-0168",
+    "SRC-0169",
+    "SRC-0170",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0587",
+    "SRC-0588",
+    "SRC-0589",
+    "SRC-0590",
+    "SRC-0591",
+    "SRC-0592",
+    "SRC-0593",
+    "SRC-0594",
+    "SRC-0595",
+    "SRC-0596",
+    "SRC-0597",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 48
+}

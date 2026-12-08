@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-046",
+  "title": "EnrollMD",
+  "name": "Provider credentialing and payer enrollment agent",
+  "rewrites": null,
+  "buyer": "Medical groups",
+  "agent_does": "gathers credentialing documents, fills payer applications and chases status",
+  "human_gate": "staff approve",
+  "wedge_vs_analog": "A paperwork-heavy admin task that delays revenue for new providers.",
+  "price_usd_month": 299,
+  "biggest_risk": "Small niche",
+  "category_market": {
+    "key": "rcm",
+    "name": "Revenue cycle management (healthcare)",
+    "median_size_usd_b": 85.2,
+    "min_usd_b": 65.49,
+    "max_usd_b": 163.72,
+    "median_cagr_pct": 12.4,
+    "spread_x": 2.5,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 163.72,
+        "cagr_pct": 12.75,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/revenue-cycle-management-market-100275"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 65.49,
+        "cagr_pct": 12.4,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/revenue-cycle-management-market-153900104.html"
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 85.2,
+        "cagr_pct": 11.53,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/revenue-cycle-management-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 4.26,
+  "analogs": [
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ],
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 54,
+    "size": 25,
+    "growth": 9,
+    "analog_proof": 10,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 54,
+      "share_doubled": 54
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 36,
+    "by_part": {
+      "size": 0,
+      "growth": 6,
+      "analog_proof": 10,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior 'HC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 6,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "credentialing",
+    "enrollment",
+    "provider",
+    "payer"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": true
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.023,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0230",
+    "CLM-0290"
+  ],
+  "source_ids": [
+    "SRC-0160",
+    "SRC-0161",
+    "SRC-0162",
+    "SRC-0309",
+    "SRC-0310"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "HC",
+  "market_rank": 27
+}

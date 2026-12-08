@@ -1,0 +1,396 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-007",
+  "title": "ScribeSpecialty",
+  "name": "Ambient documentation for specialties",
+  "upgrades": null,
+  "buyer": "Specialty practices (cardiology, orthopaedics, behavioural health)",
+  "agent_does": "listens to the visit, drafts the specialty note, orders and codes, and fills registry forms",
+  "human_gate": "the clinician signs the note",
+  "revolution": "Documentation stops being after-hours work; specialty templates and registries are filled as a side effect.",
+  "biggest_risk": "Category leaders are far ahead",
+  "price_usd_month": 400,
+  "themes": [
+    "clinical",
+    "healthcare_admin"
+  ],
+  "task_type": "medical_documentation",
+  "keywords": [
+    "scribe",
+    "ambient",
+    "clinical documentation",
+    "note"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "Abridge, Microsoft and EHR-native scribes",
+    "regulation": "HIPAA; clinician signs"
+  },
+  "market": {
+    "key": "ambient_scribe",
+    "name": "AI medical scribe or ambient clinical documentation",
+    "median": 1.245,
+    "min": 0.98,
+    "max": 2.1,
+    "n": 4,
+    "spread_x": 2.1,
+    "cagr_median": 20.97,
+    "conservative": false,
+    "size_used": 1.245,
+    "cagr_used": 20.97,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 0.98,
+        "cagr_pct": 21.46,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-in-clinical-documentation-market"
+      },
+      {
+        "publisher": "Towards Healthcare",
+        "base_year": 2025,
+        "size_usd_b": 1.39,
+        "cagr_pct": 20.48,
+        "forecast_period": "2026-2035",
+        "url": "https://www.towardshealthcare.com/insights/ai-in-medical-scribing-market-sizing"
+      },
+      {
+        "publisher": "Credence Research",
+        "base_year": 2025,
+        "size_usd_b": 1.1,
+        "cagr_pct": 18.0,
+        "forecast_period": "2026-2035",
+        "url": "https://www.credenceresearch.com/report/ambient-ai-medical-scribe-market"
+      },
+      {
+        "publisher": "Market.us",
+        "base_year": 2025,
+        "size_usd_b": 2.1,
+        "cagr_pct": 31.5,
+        "forecast_period": "2026-2035",
+        "url": "https://media.market.us/ai-in-medical-scribing-market-news/"
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_healthcare"
+  ],
+  "labor": [],
+  "occupations": [
+    "319094"
+  ],
+  "analogs": [
+    {
+      "key": "abridge",
+      "company": "Abridge",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "USD 300M Series E at USD 5.3B (Jun 2025, a16z); USD 316M extension in Apr 2026.",
+      "val_b": 5.3,
+      "exit": false,
+      "as_of": "2026-04",
+      "does": "Turns clinical conversations into structured medical records.",
+      "how": "Ambient capture of doctor-patient conversation, then structured notes.",
+      "unique": "Multi-billion-dollar business in clinical documentation.",
+      "why_funded": "Clinician documentation burden is a measurable pain.",
+      "urls": [
+        "https://sacra.com/c/abridge/",
+        "https://thenextweb.com/news/vertical-ai-agriculture-next-10-billion-winner-after-harvey"
+      ],
+      "claim_id": "CLM-0291",
+      "source_ids": [
+        "SRC-0311",
+        "SRC-0312"
+      ]
+    },
+    {
+      "key": "ambience",
+      "company": "Ambience Healthcare",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 243M Series C (round size) at USD 1.25B valuation, Jul 2025, co-led by Oak HC/FT and Andreessen Horowitz; valuation per Fierce Healthcare and Becker's, not in the press release text seen",
+      "val_b": 1.25,
+      "exit": false,
+      "as_of": "2025-07",
+      "does": "Ambient AI platform for clinical documentation, coding and documentation integrity (CDI) at health systems.",
+      "how": "Integrates into the EHR and uses proprietary reasoning models to produce structured, compliant notes across 100+ specialties, EDs and inpatient settings.",
+      "unique": "Covers documentation, coding and CDI in one platform across ambulatory, emergency and inpatient care.",
+      "why_funded": "Oak HC/FT cited strong customer love, cross-specialty EHR integration and meeting strict compliance standards; KLAS satisfaction score 97.7.",
+      "urls": [
+        "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+        "https://www.fiercehealthcare.com/health-tech/ambience-banks-243m-series-c-investors-continue-bet-big-ambient-ai",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/ambience-lands-243m-to-scale-radical-change-in-documentation/"
+      ],
+      "claim_id": "CLM-0362",
+      "source_ids": [
+        "SRC-0518",
+        "SRC-0519",
+        "SRC-0520"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_14",
+    "c_15",
+    "c_16"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "scribe",
+      "ambient",
+      "clinical documentation",
+      "note"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "AI medical scribe or ambient clinical documentation: USD 1.245B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 20.97% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task medical_documentation: level B, counter-evidence (3 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Abridge (direct): USD 300M Series E at USD 5.3B (Jun 2025, a16z); USD 316M extension in Apr 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.8,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.0,
+    "judgments_one_notch_worse": 80.7
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior HC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0320",
+    "CLM-0291",
+    "CLM-0362",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0521",
+    "CLM-0522",
+    "CLM-0523"
+  ],
+  "source_ids": [
+    "SRC-0311",
+    "SRC-0312",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0351",
+    "SRC-0352",
+    "SRC-0353",
+    "SRC-0354",
+    "SRC-0518",
+    "SRC-0519",
+    "SRC-0520",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0821",
+    "SRC-0822",
+    "SRC-0823"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 111
+}

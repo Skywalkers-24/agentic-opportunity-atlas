@@ -1,0 +1,357 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-108",
+  "title": "OT Guard",
+  "name": "Security and change control for AI in industrial systems",
+  "upgrades": null,
+  "buyer": "OT security teams at utilities and manufacturers",
+  "agent_does": "inventories AI and automation in control systems, checks configurations and changes against safety rules, and blocks unsafe ones",
+  "human_gate": "engineers approve changes",
+  "revolution": "Gartner warns misconfigured AI could shut down critical infrastructure in a G20 country by 2028.",
+  "biggest_risk": "No verified analog; long sales cycles",
+  "price_usd_month": 8000,
+  "themes": [
+    "security",
+    "energy_utilities",
+    "manufacturing_industrial"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "ot security",
+    "industrial",
+    "control systems",
+    "critical infrastructure"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "OT security vendors",
+    "regulation": "critical infrastructure rules"
+  },
+  "market": {
+    "key": "ai_security",
+    "name": "AI in cybersecurity",
+    "median": 31.42,
+    "min": 30.92,
+    "max": 31.5,
+    "n": 3,
+    "spread_x": 1.0,
+    "cagr_median": 24.1,
+    "conservative": false,
+    "size_used": 31.42,
+    "cagr_used": 24.1,
+    "estimates": [
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 31.42,
+        "cagr_pct": 24.1,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/ai-in-cybersecurity-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 31.5,
+        "cagr_pct": 24.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-cybersecurity-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 30.92,
+        "cagr_pct": 22.8,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_energy"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212",
+    "172071"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15",
+    "b1_22",
+    "b2_19"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "ot security",
+      "industrial",
+      "control systems",
+      "critical infrastructure"
+    ],
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "AmbixOS",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "AI operating system that turns sensor data into automated actions for critical infrastructure",
+        "source": "Antler"
+      },
+      {
+        "name": "Alterno",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Alternō is a USPTO-patented deeptech company delivering capital-efficient, sand-based thermal and electrical energy storage to decarbonize industrial heat and power critical infrastructure.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "AI in cybersecurity: USD 31.42B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 24.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "0 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.0,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.0,
+    "judgments_one_notch_worse": 80.2
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "category prior SEC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0229",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0456",
+    "CLM-0491",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0157",
+    "SRC-0158",
+    "SRC-0159",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0766",
+    "SRC-0770",
+    "SRC-0783",
+    "SRC-0802",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 91
+}

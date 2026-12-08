@@ -1,0 +1,404 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-028",
+  "title": "RegChange",
+  "name": "Regulatory change agent for banks and NBFCs",
+  "upgrades": "MI-062",
+  "buyer": "Compliance teams at banks and NBFCs",
+  "agent_does": "reads new circulars, maps them to policies and controls, drafts gap lists and tracks remediation",
+  "human_gate": "compliance approves",
+  "revolution": "Regulatory change stops being a spreadsheet chase.",
+  "biggest_risk": "Long bank sales cycles",
+  "price_usd_month": 4000,
+  "themes": [
+    "compliance_risk",
+    "banking_payments"
+  ],
+  "task_type": "legal_review_drafting",
+  "keywords": [
+    "regulatory change",
+    "compliance",
+    "circular",
+    "policy"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "monthly",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "GRC suites",
+    "regulation": "new rules arrive monthly (regulator circulars)"
+  },
+  "market": {
+    "key": "regtech",
+    "name": "RegTech",
+    "median": 20.19,
+    "min": 17.12,
+    "max": 24.3,
+    "n": 4,
+    "spread_x": 1.4,
+    "cagr_median": 21.3,
+    "conservative": false,
+    "size_used": 20.19,
+    "cagr_used": 21.3,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 24.3,
+        "cagr_pct": 21.1,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/regulatory-technology-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 20.67,
+        "cagr_pct": 16.37,
+        "forecast_period": "to 2030",
+        "url": "https://www.mordorintelligence.com/industry-reports/global-regtech-industry"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 19.71,
+        "cagr_pct": 22.6,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/regtech-in-finance-market"
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "base_year": 2025,
+        "size_usd_b": 17.12,
+        "cagr_pct": 21.5,
+        "forecast_period": "2026-2034",
+        "url": "https://www.polarismarketresearch.com/industry-analysis/regtech-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "grc"
+  ],
+  "labor": [],
+  "occupations": [
+    "131041"
+  ],
+  "analogs": [
+    {
+      "key": "norm_ai",
+      "company": "Norm Ai",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 120M Series C (round size) at USD 1.2B valuation, Jul 2026, led by Khosla Ventures with Blackstone, Bain Capital Ventures, Coatue, Vanguard and others; total over USD 260M",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026-07",
+      "does": "AI agents that embed law for legal and compliance work in regulated firms, plus an affiliated AI-native law firm.",
+      "how": "Engineers and attorneys encode law into agents; Norm Law uses them as outside counsel, supervised by senior attorneys, priced on outcomes.",
+      "unique": "Outcome-based pricing instead of hours or tokens; its agents also supervise other AI agents in regulated settings.",
+      "why_funded": "Khosla cited trust from demanding legal buyers; clients manage over USD 30T in assets; Blackstone and BCV already use Norm.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/norm-ai-raises-120-million-at-a-1-2-billion-valuation-led-by-khosla-ventures-to-deliver-the-full-stack-model-for-legal-ai-302819152.html",
+        "https://www.norm.ai/resources/norm-ai-raises-20-million-at-a-1-2-billion-valuation",
+        "https://thenextweb.com/news/norm-ai-120m-series-c-1-2bn-agentic-law"
+      ],
+      "claim_id": "CLM-0387",
+      "source_ids": [
+        "SRC-0592",
+        "SRC-0593",
+        "SRC-0594"
+      ]
+    },
+    {
+      "key": "vanta",
+      "company": "Vanta",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 150M Series D at USD 4.15B, Jul 2025.",
+      "val_b": 4.15,
+      "exit": false,
+      "as_of": "2025-07",
+      "does": "Compliance automation (SOC 2, ISO 27001 and 35+ frameworks).",
+      "how": "Integrates with 300+ systems, collects evidence continuously and maps controls.",
+      "unique": "Turned a compliance chore into a recurring subscription; added AI features and government/enterprise sales.",
+      "why_funded": "Compliance is a purchase trigger for every B2B software seller; USD 300M ARR (Sacra estimate, Apr 2026).",
+      "urls": [
+        "https://www.cnbc.com/2026/05/19/vanta-cnbc-disruptor-50-ranking.html",
+        "https://sacra.com/c/vanta/"
+      ],
+      "claim_id": "CLM-0292",
+      "source_ids": [
+        "SRC-0313",
+        "SRC-0314"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_25",
+    "b1_26",
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_11",
+    "c_12"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 0.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "regulatory change",
+      "compliance",
+      "circular",
+      "policy"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Slauth.io",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "The IAM Policy Copilot",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "RegTech: USD 20.19B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 21.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task legal_review_drafting: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Vanta (adjacent): USD 150M Series D at USD 4.15B, Jul 2025."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 90.4,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.9,
+    "judgments_one_notch_worse": 82.6
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "carried over from MI-062 (category prior 'SEC' (agent judgment) with the crowding rule applied (4 look-alikes, penalty 1))"
+  },
+  "claim_ids": [
+    "CLM-0330",
+    "CLM-0387",
+    "CLM-0292",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0518",
+    "CLM-0519"
+  ],
+  "source_ids": [
+    "SRC-0313",
+    "SRC-0314",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0391",
+    "SRC-0392",
+    "SRC-0393",
+    "SRC-0394",
+    "SRC-0592",
+    "SRC-0593",
+    "SRC-0594",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0818",
+    "SRC-0819"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 32
+}

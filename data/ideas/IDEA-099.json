@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-099",
+  "name": "Quote-to-order agent for industrial distributors",
+  "proposition": "For Industrial and electrical distributors, when an RFQ email with a part list, an agent matches SKUs and alternates, checks stock and price in the ERP, drafts the quote and converts the PO to a sales order, using email, ERP, with sales approval, replacing inside-sales typing.",
+  "cluster": "PRB-10",
+  "status": "hypothesis",
+  "decision": "test",
+  "buyer": "Industrial and electrical distributors",
+  "price_hypothesis": "$199/month (hypothesis)",
+  "recurring_founder_hours_week": 5,
+  "operating_cost_month_inr": 6000,
+  "biggest_risk": "ERP integrations vary per customer",
+  "dimension_scores": {
+    "pain_urgency": 7,
+    "budget_payment": 6,
+    "solo_feasibility": 5,
+    "distribution": 4,
+    "unit_economics": 6,
+    "differentiation": 3,
+    "technical_feasibility": 5,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 53.0,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      53.0,
+      53.0
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "unknown",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "unknown",
+    "part_time_operable": "unknown",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "unknown"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0169"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For Industrial and electrical distributors, when an RFQ email with a part list, an agent matches SKUs and alternates, checks stock and price in the ERP, drafts the quote and converts the PO to a sales order, using email, ERP, with sales approval, replacing inside-sales typing.",
+      "buyer": "Industrial and electrical distributors",
+      "daily_user": "operator in the buyer team",
+      "budget_owner": "budget owner of the buyer team",
+      "sector_cluster": "PRB-10",
+      "geography": "Global",
+      "buying_trigger": "an RFQ email with a part list"
+    },
+    "02_problem_evidence": [
+      "CLM-0169 [observed/medium] Quote-to-order agent for industrial distributors: 4 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Distro (YC Summer 2024); Mercura (YC Winter 2025); Kanava AI (YC Spring 2025); Comena (YC Summer 2025)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: an RFQ email with a part list. Dependencies that could invalidate: ERP integrations vary per customer",
+    "04_wedge": {
+      "initial_wedge": "One integration, one workflow: matches SKUs and alternates",
+      "first_sellable_outcome": "One integration, one workflow: matches SKUs and alternates",
+      "mvp_exclusions": "No autonomous writes without approval; one integration only in the MVP",
+      "prototype_scope": "~170 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "security questionnaire, DPA, SOC 2/ISO roadmap (enterprise only)"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Endeavor AI",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Conexiom",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "ManualOut",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Distro",
+          "note": "look-alike in YC Summer 2024: The AI co-pilot for sales reps at industrial wholesale distributors."
+        },
+        {
+          "name": "Mercura",
+          "note": "look-alike in YC Winter 2025: AI quote & order processing for technical distributors & manufacturers"
+        },
+        {
+          "name": "Kanava AI",
+          "note": "look-alike in YC Spring 2025: Your First AI Sales Hire for Wholesale Distributors"
+        },
+        {
+          "name": "Comena",
+          "note": "look-alike in YC Summer 2025: AI agents for distributors and manufacturers to automate order entry."
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 3/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Agent plans and calls tools (email, ERP); the model drafts and classifies, code enforces limits; human approval: sales approval.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 170,
+      "recurring_founder_hours_week": 5,
+      "operating_cost_month_inr": 6000,
+      "weeks_at_12h": 14.2,
+      "weeks_at_5h": 34.0,
+      "weeks_at_20h": 8.5
+    },
+    "08_economics": {
+      "price_hypothesis": "$199/month (hypothesis)",
+      "price_usd_month_planning": 199,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 6,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 60,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "10 to 15 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $199/month that is ~41876 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Speculative: platform vendors in this workflow. Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "ERP integrations vary per customer",
+      "falsification_experiment_2_4_weeks": "Find 10 target buyers in public communities, confirm 'an RFQ email with a part list' happens at least monthly for them, and get 2 to agree to a paid pilot at $199/month within 4 weeks."
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Find 10 target buyers in public communities, confirm 'an RFQ email with a part list' happens at least monthly for them, and get 2 to agree to a paid pilot at $199/month within 4 weeks.",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 7,
+        "budget_payment": 6,
+        "solo_feasibility": 5,
+        "distribution": 4,
+        "unit_economics": 6,
+        "differentiation": 3,
+        "technical_feasibility": 5,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-099",
+        "name": "Quote-to-order agent for industrial distributors",
+        "score": 53.0,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          53.0,
+          53.0
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [],
+        "gates_unknown": [
+          "data_api_access",
+          "reachable_channel",
+          "part_time_operable",
+          "workflow_advantage"
+        ],
+        "founder_ready": false,
+        "decision": "test",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "agentic_100",
+        "lookalikes": 4,
+        "rank": 68
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "unknown",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "unknown",
+        "part_time_operable": "unknown",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "unknown"
+      },
+      "decision": "test"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 4,
+      "new": 3,
+      "claim_ref": "k_crowd_IDEA-099",
+      "rationale": "4 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:21Z"
+    }
+  ],
+  "origin": "agentic_100",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Distro",
+      "cohort": "YC Summer 2024",
+      "status": "Active",
+      "one_liner": "The AI co-pilot for sales reps at industrial wholesale distributors."
+    },
+    {
+      "name": "Mercura",
+      "cohort": "YC Winter 2025",
+      "status": "Active",
+      "one_liner": "AI quote & order processing for technical distributors & manufacturers"
+    },
+    {
+      "name": "Kanava AI",
+      "cohort": "YC Spring 2025",
+      "status": "Inactive",
+      "one_liner": "Your First AI Sales Hire for Wholesale Distributors"
+    },
+    {
+      "name": "Comena",
+      "cohort": "YC Summer 2025",
+      "status": "Active",
+      "one_liner": "AI agents for distributors and manufacturers to automate order entry."
+    }
+  ],
+  "lookalike_count": 4,
+  "keywords": [
+    "quote",
+    "distributor",
+    "order",
+    "wholesale"
+  ],
+  "flags": {
+    "enterprise_sales": true,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

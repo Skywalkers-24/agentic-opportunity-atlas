@@ -1,0 +1,320 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-064",
+  "title": "FinServe Support",
+  "name": "Support agent specialised for fintech and NBFC",
+  "rewrites": null,
+  "buyer": "Support heads at lenders and payment companies",
+  "agent_does": "resolves loan, payment and KYC queries with policy checks and escalates disputes",
+  "human_gate": "limits are set by compliance",
+  "wedge_vs_analog": "Sierra and Decagon sell horizontally. A vertical agent with regulatory scripts can win a segment.",
+  "price_usd_month": 499,
+  "biggest_risk": "Horizontal vendors add vertical packs",
+  "category_market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median_size_usd_b": 2.6,
+    "min_usd_b": 2.41,
+    "max_usd_b": 4.2,
+    "median_cagr_pct": 20.8,
+    "spread_x": 1.7,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.13,
+  "analogs": [
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "direct",
+      "points": 20,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ]
+    },
+    {
+      "key": "decagon",
+      "company": "Decagon",
+      "relevance": "direct",
+      "points": 17,
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "as_of": "2026-01",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 58,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 20,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 54,
+      "share_doubled": 63
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 32,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 0,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 9,
+    "yc_early": 5,
+    "yc_late": 4,
+    "antler": 5,
+    "recent": 9,
+    "rate_multiple": 0.58,
+    "early_per_batch": 0.62,
+    "late_per_batch": 0.36,
+    "active_share": 0.78,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Calltree",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Enterprise-grade AI support reps for call centers",
+        "source": "YC"
+      },
+      {
+        "name": "Keeper",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Building a personal loan product suite using paid leaves as the underlying digital asset for salaried employees",
+        "source": "Antler"
+      },
+      {
+        "name": "Dhahaby",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Collateralized loans backed by physical or digital gold, gemstones, jewelry, and watches.",
+        "source": "Antler"
+      },
+      {
+        "name": "Open",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Enterprise AI customer support",
+        "source": "YC"
+      },
+      {
+        "name": "Parahelp",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Build an AI support agent that securely uses all your tools",
+        "source": "YC"
+      },
+      {
+        "name": "Rulebase",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "AI customer operations for regulated industries.",
+        "source": "YC"
+      },
+      {
+        "name": "Ariglad",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Knowledge base maintenance on auto-pilot",
+        "source": "YC"
+      },
+      {
+        "name": "Letterbook",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-native customer support platform",
+        "source": "YC"
+      },
+      {
+        "name": "Theseus",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Leveraging conversation data to support capital markets players in their client insights.",
+        "source": "Antler"
+      },
+      {
+        "name": "Atlas",
+        "cohort": "Winter 2022",
+        "status": "Inactive",
+        "one_liner": "Modern customer support platform replacement for Intercom and Zendesk",
+        "source": "YC"
+      },
+      {
+        "name": "IndiaP2P",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "IndiaP2P is an RBI-certified peer-to-peer lending platform offering retail investors up to 18% annual returns through diversified loans to women entrepreneurs.",
+        "source": "Antler"
+      },
+      {
+        "name": "Nara",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Answer 70% of your support and sales questions. Instantly",
+        "source": "YC"
+      },
+      {
+        "name": "Chatwoot",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "The modern, open source, self-hosted AI customer support platform",
+        "source": "YC"
+      },
+      {
+        "name": "Vero Technologies",
+        "cohort": "Antler 2021",
+        "status": "unknown",
+        "one_liner": "Vero gives banks, captives, and specialty lenders the technology and operational support to scale floor plan portfolios, cut risk, and deliver a modern dealer experience.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 50.0,
+    "basis": "category prior 'CX' (agent judgment) with the crowding rule applied (9 look-alikes, penalty 2)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 1,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 9,
+  "lookalikes": [
+    {
+      "name": "Open",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Enterprise AI customer support"
+    },
+    {
+      "name": "Parahelp",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Build an AI support agent that securely uses all your tools"
+    },
+    {
+      "name": "Rulebase",
+      "cohort": "YC Fall 2024",
+      "one_liner": "AI customer operations for regulated industries."
+    },
+    {
+      "name": "Calltree",
+      "cohort": "YC Winter 2025",
+      "one_liner": "Enterprise-grade AI support reps for call centers"
+    },
+    {
+      "name": "Dhahaby",
+      "cohort": "Antler 2024",
+      "one_liner": "Collateralized loans backed by physical or digital gold, gemstones, jewelry, and watches."
+    },
+    {
+      "name": "IndiaP2P",
+      "cohort": "Antler 2022",
+      "one_liner": "IndiaP2P is an RBI-certified peer-to-peer lending platform offering retail investors up to 18% annual returns through diversified loans to women entrepreneurs."
+    },
+    {
+      "name": "Keeper",
+      "cohort": "Antler 2025",
+      "one_liner": "Building a personal loan product suite using paid leaves as the underlying digital asset for salaried employees"
+    },
+    {
+      "name": "Theseus",
+      "cohort": "Antler 2023",
+      "one_liner": "Leveraging conversation data to support capital markets players in their client insights."
+    }
+  ],
+  "keywords": [
+    "support",
+    "fintech",
+    "loan",
+    "customer service"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 16701,
+  "share_of_serviceable_for_100m_arr": 0.769,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0278",
+    "CLM-0279"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0292"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "CX",
+  "market_rank": 18
+}

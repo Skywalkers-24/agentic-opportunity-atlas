@@ -1,0 +1,516 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-118",
+  "title": "OpsBuilder",
+  "name": "Internal tools builder for operations teams",
+  "upgrades": null,
+  "buyer": "Operations teams at mid-size companies",
+  "agent_does": "builds internal apps and workflows from plain-language requests, connected to company data with permissions",
+  "human_gate": "IT approves data access",
+  "revolution": "Ops teams build the tools they need without waiting for engineers.",
+  "biggest_risk": "Crowded",
+  "price_usd_month": 1500,
+  "themes": [
+    "software_engineering",
+    "data_analytics"
+  ],
+  "task_type": "software_coding",
+  "keywords": [
+    "internal tools",
+    "app builder",
+    "no-code",
+    "operations"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "app builders and SaaS suites",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "gen_ai",
+    "name": "generative AI (overall)",
+    "median": 53.7,
+    "min": 21.1,
+    "max": 103.58,
+    "n": 5,
+    "spread_x": 4.9,
+    "cagr_median": 34.82,
+    "conservative": false,
+    "size_used": 53.7,
+    "cagr_used": 34.82,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 103.58,
+        "cagr_pct": 29.3,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/generative-ai-market-107837"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2025,
+        "size_usd_b": 71.36,
+        "cagr_pct": 43.4,
+        "forecast_period": "2025-2032",
+        "url": "https://finance.yahoo.com/news/generative-ai-market-surges-890-143000612.html"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "base_year": 2025,
+        "size_usd_b": 53.7,
+        "cagr_pct": 31.6,
+        "forecast_period": "2026-2035",
+        "url": "https://www.gminsights.com/industry-analysis/generative-ai-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 22.2,
+        "cagr_pct": 40.8,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/generative-AI-market-report"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 21.1,
+        "cagr_pct": 34.82,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/generative-ai-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "hyperautomation"
+  ],
+  "labor": [],
+  "occupations": [
+    "151252"
+  ],
+  "analogs": [
+    {
+      "key": "lovable",
+      "company": "Lovable",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 400M Series C at USD 13.3B valuation, Aug 12, 2026, led by Menlo Ventures, co-led by EQT-managed Scaleup Europe Fund. Prior: USD 330M Series B at USD 6.6B, Dec 2025, led by CapitalG and Menlo.",
+      "val_b": 13.3,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "Vibe coding platform that lets non-coders build apps and websites from plain-language prompts.",
+      "how": "AI builds full apps with payments, SEO tools, security scanning and integrations such as Google Workspace, Salesforce and Stripe.",
+      "unique": "Over 60M projects since Nov 2024 launch; used by employees at nearly two-thirds of the Fortune 500.",
+      "why_funded": "Company says capital moves it toward being where people create and run businesses; valuation doubled since Dec 2025.",
+      "urls": [
+        "https://lovable.dev/blog/series-c",
+        "https://finance.yahoo.com/technology/articles/vibe-coding-startup-lovable-raises-135717116.html",
+        "https://www.eu-startups.com/2026/08/lovable-raise-e343-million-series-c-to-expand-its-platform-infrastructure-and-global-team/",
+        "https://finance.yahoo.com/news/vibe-coding-startup-lovable-raises-142636163.html"
+      ],
+      "claim_id": "CLM-0425",
+      "source_ids": [
+        "SRC-0723",
+        "SRC-0724",
+        "SRC-0725",
+        "SRC-0726"
+      ]
+    },
+    {
+      "key": "replit",
+      "company": "Replit",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 400M Series D at USD 9B valuation, Mar 11, 2026, led by Georgian with a16z, Coatue, G Squared, Prysm, QIA and others. Prior: USD 250M at USD 3B, Sep 2025, led by Prysm.",
+      "val_b": 9.0,
+      "exit": false,
+      "as_of": "2026-03",
+      "does": "AI software creation platform where users build apps by describing them in plain English.",
+      "how": "Browser-based coding tool with an AI agent (now Agent 4) that writes and runs apps from natural-language prompts.",
+      "unique": "Decade-old coding tool revived by its 2024 AI agent; projects USD 1B revenue by end of 2026 per Business Insider.",
+      "why_funded": "Company says the 3x valuation jump in six months reflects business strength; strategic backers include Accenture, Databricks, Okta.",
+      "urls": [
+        "https://blog.replit.com/replit-raises-400-million-dollars",
+        "https://finance.yahoo.com/news/replit-snags-9b-valuation-6-185252480.html",
+        "https://techfundingnews.com/replit-raises-400m-9b-valuation-ai-app-building/",
+        "https://forgeglobal.com/insights/how-to-invest-in-replit-stock-pre-ipo/"
+      ],
+      "claim_id": "CLM-0424",
+      "source_ids": [
+        "SRC-0719",
+        "SRC-0720",
+        "SRC-0721",
+        "SRC-0722"
+      ]
+    },
+    {
+      "key": "emergent",
+      "company": "Emergent",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 130M Series C at USD 1.5B (2026).",
+      "val_b": 1.5,
+      "exit": false,
+      "as_of": "2026",
+      "does": "AI software-creation platform from India.",
+      "how": "Generates working software from prompts.",
+      "unique": "Indian AI app builder that reached unicorn status.",
+      "why_funded": "Demand for faster software creation.",
+      "urls": [
+        "https://indianstartupnews.com/funding/ai-software-creation-startup-emergent-becomes-indias-newest-unicorn-after-raising-130-million-12167445"
+      ],
+      "claim_id": "CLM-0289",
+      "source_ids": [
+        "SRC-0308"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_04",
+    "b1_05",
+    "b1_28",
+    "b2_06",
+    "b2_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_02",
+    "c_03",
+    "c_04",
+    "c_10",
+    "c_21"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 8,
+    "yc_early": 7,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": 0.1,
+    "early_per_batch": 0.88,
+    "late_per_batch": 0.09,
+    "active_share": 0.88,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "internal tools",
+      "app builder",
+      "no-code",
+      "operations"
+    ],
+    "ai_share": 0.88,
+    "peers": [
+      {
+        "name": "Deep Interactions",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Multiplayer AI app builder",
+        "source": "YC"
+      },
+      {
+        "name": "LaunchFlow",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Collaborative workspace for internal tools and agents",
+        "source": "YC"
+      },
+      {
+        "name": "Blitz",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Lovable for non-tech users: Build no-code internal and customer apps",
+        "source": "YC"
+      },
+      {
+        "name": "Workflow86",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Agentic workflows for complex, long running business operations",
+        "source": "YC"
+      },
+      {
+        "name": "Axiom.ai",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "No-code Browser RPA",
+        "source": "YC"
+      },
+      {
+        "name": "weweb.io",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "WeWeb is the AI app builder your IT team will approve.",
+        "source": "YC"
+      },
+      {
+        "name": "Dropbase",
+        "cohort": "Winter 2020",
+        "status": "Inactive",
+        "one_liner": "AI app builder for internal tools. Build back-office software faster…",
+        "source": "YC"
+      },
+      {
+        "name": "Jet Admin",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "No-code business app builder",
+        "source": "YC"
+      },
+      {
+        "name": "Lemonado",
+        "cohort": "Antler 2019",
+        "status": "unknown",
+        "one_liner": "No code app to build internal tools and automate processes",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "generative AI (overall): USD 53.7B used (median of 5); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 34.82% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "task software_coding: level A, counter-evidence (5 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "8 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.1x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Lovable (adjacent): USD 400M Series C at USD 13.3B valuation, Aug 12, 2026, led by Menlo Ventures, co-led by EQT-managed Scaleup Europe Fund. Prior: USD 330M Series B at USD 6.6B, Dec 2025, led by CapitalG and Menlo."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 91.2,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 14,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.9,
+    "judgments_one_notch_worse": 82.9
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior DEV with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0360",
+    "CLM-0425",
+    "CLM-0424",
+    "CLM-0289",
+    "CLM-0439",
+    "CLM-0440",
+    "CLM-0462",
+    "CLM-0478",
+    "CLM-0487",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0509",
+    "CLM-0510",
+    "CLM-0511",
+    "CLM-0517",
+    "CLM-0528"
+  ],
+  "source_ids": [
+    "SRC-0308",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0509",
+    "SRC-0510",
+    "SRC-0511",
+    "SRC-0512",
+    "SRC-0513",
+    "SRC-0719",
+    "SRC-0720",
+    "SRC-0721",
+    "SRC-0722",
+    "SRC-0723",
+    "SRC-0724",
+    "SRC-0725",
+    "SRC-0726",
+    "SRC-0753",
+    "SRC-0754",
+    "SRC-0776",
+    "SRC-0783",
+    "SRC-0789",
+    "SRC-0798",
+    "SRC-0809",
+    "SRC-0810",
+    "SRC-0811",
+    "SRC-0817",
+    "SRC-0828"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 18
+}

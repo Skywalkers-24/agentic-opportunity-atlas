@@ -1,0 +1,526 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-087",
+  "title": "GridQueue",
+  "name": "Grid interconnection study agent",
+  "upgrades": null,
+  "buyer": "Utilities, grid operators and project developers",
+  "agent_does": "runs interconnection and hosting-capacity studies, drafts study reports and answers developer questions",
+  "human_gate": "utility engineers approve results",
+  "revolution": "Years-long interconnection queues, a bottleneck for AI data centres, shrink to months.",
+  "biggest_risk": "Utility sales cycles",
+  "price_usd_month": 20000,
+  "themes": [
+    "energy_utilities"
+  ],
+  "task_type": "knowledge_research",
+  "keywords": [
+    "grid",
+    "interconnection",
+    "utility",
+    "energy",
+    "power"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "monthly",
+    "incumbent": "low",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "grid planning software vendors",
+    "regulation": "FERC Order 2023 interconnection reform (not re-sourced)"
+  },
+  "market": {
+    "key": "ai_energy",
+    "name": "AI in energy or utilities",
+    "median": 17.86,
+    "min": 5.1,
+    "max": 33.48,
+    "n": 4,
+    "spread_x": 6.6,
+    "cagr_median": 20.29,
+    "conservative": false,
+    "size_used": 17.86,
+    "cagr_used": 20.29,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 33.48,
+        "cagr_pct": 20.17,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/ai-in-energy-market-117280"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 5.1,
+        "cagr_pct": 20.4,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-energy-market-report"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 18.1,
+        "cagr_pct": 17.2,
+        "forecast_period": "2025-2034",
+        "url": "https://www.precedenceresearch.com/ai-in-energy-market"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2026,
+        "size_usd_b": 17.62,
+        "cagr_pct": 32.9,
+        "forecast_period": "2026-2032",
+        "url": "https://finance.yahoo.com/energy/articles/artificial-intelligence-energy-market-worth-150100923.html"
+      }
+    ]
+  },
+  "other_markets": [
+    "digital_twin"
+  ],
+  "labor": [],
+  "occupations": [
+    "172071"
+  ],
+  "analogs": [
+    {
+      "key": "gridcare",
+      "company": "GridCARE",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 64M Series A, about USD 77.5M raised in total (2026).",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "Finds and unlocks grid capacity for new large loads such as data centres.",
+      "how": "Analyses grid data to identify where capacity can be added quickly.",
+      "unique": "Emerged from stealth in mid 2025 and raised a large Series A within a year.",
+      "why_funded": "Connecting new load to the grid is a bottleneck for AI buildout.",
+      "urls": [
+        "https://superbcrew.com/gridcare-raises-64-million-in-series-a-funding-round/"
+      ],
+      "claim_id": "CLM-0435",
+      "source_ids": [
+        "SRC-0749"
+      ]
+    },
+    {
+      "key": "thinklabs",
+      "company": "ThinkLabs AI",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 28M raised, including from Nvidia (Apr 2026).",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-04",
+      "does": "Deep learning to automate electric grid planning and operations (a GE Vernova spin-off).",
+      "how": "Trains models of the grid to speed up studies and operations.",
+      "unique": "Nvidia-backed spin-off from GE Vernova.",
+      "why_funded": "Grid planning studies are slow and manual.",
+      "urls": [
+        "https://www.forbes.com/sites/eshachhabra/2026/04/15/nvidia-backed-energy-startup-raises-28m-to-improve-the-grid/"
+      ],
+      "claim_id": "CLM-0436",
+      "source_ids": [
+        "SRC-0750"
+      ]
+    },
+    {
+      "key": "neara",
+      "company": "Neara",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 90M Series D valuing it at more than USD 1B (2026).",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "AI-powered digital twin modelling of energy grids and network assets.",
+      "how": "Builds a 3D model of the network to plan, inspect and harden grid assets.",
+      "unique": "Ten-year-old Australian platform that reached unicorn status.",
+      "why_funded": "Utilities need to model and harden networks for load growth and climate risk.",
+      "urls": [
+        "https://www.startupdaily.net/topic/funding/energy-grid-digital-twin-platform-neara-turns-unicorn-with-90-million-series-d/"
+      ],
+      "claim_id": "CLM-0434",
+      "source_ids": [
+        "SRC-0748"
+      ]
+    },
+    {
+      "key": "emerald_ai",
+      "company": "Emerald AI",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 150M Series A at USD 1.05B valuation, 25 Aug 2026.",
+      "val_b": 1.05,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "Software that makes AI data centres flexible loads for the power grid.",
+      "how": "Slows or shifts AI workloads when the grid is stressed; the company says this could free over 100 GW on the US grid.",
+      "unique": "Backed by Nvidia, Siemens, RWE, GE Vernova and In-Q-Tel.",
+      "why_funded": "AI data-centre power demand is colliding with grid capacity; oversubscribed round co-led by Energize Capital and DCVC.",
+      "urls": [
+        "https://thenextweb.com/news/emerald-ai-150m-funding-data-centre-grid-flexibility",
+        "https://siliconangle.com/2026/08/25/data-center-power-startup-emerald-ai-raises-150m-at-1-05b-valuat"
+      ],
+      "claim_id": "CLM-0433",
+      "source_ids": [
+        "SRC-0746",
+        "SRC-0747"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b2_19"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [],
+  "research_level": "none",
+  "yc_signal": {
+    "yc_total": 30,
+    "yc_early": 9,
+    "yc_late": 21,
+    "antler": 16,
+    "recent": 37,
+    "rate_multiple": 1.7,
+    "early_per_batch": 1.12,
+    "late_per_batch": 1.91,
+    "active_share": 0.93,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "grid",
+      "interconnection",
+      "utility",
+      "energy",
+      "power"
+    ],
+    "ai_share": 0.67,
+    "peers": [
+      {
+        "name": "Aikido Technologies",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Offshore datacenters, powered by the wind",
+        "source": "YC"
+      },
+      {
+        "name": "American Terawatt",
+        "cohort": "Antler 2026",
+        "status": "unknown",
+        "one_liner": "America’s next-gen energy grid for data centers and industrials",
+        "source": "Antler"
+      },
+      {
+        "name": "Atomarine",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "Floating nuclear powered data centers at sea.",
+        "source": "YC"
+      },
+      {
+        "name": "Central Blue",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "The power grid for space: we build power-beaming satellites.",
+        "source": "YC"
+      },
+      {
+        "name": "Ethos Space Resources",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "We make silicon on the Moon, to power everything in space.",
+        "source": "YC"
+      },
+      {
+        "name": "Evardi",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Agents that engineer the grid edge",
+        "source": "YC"
+      },
+      {
+        "name": "HillStar",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI that helps utilities buy power.",
+        "source": "YC"
+      },
+      {
+        "name": "Invertix",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI agents that operate energy plants and datacenters",
+        "source": "YC"
+      },
+      {
+        "name": "Liquid Energy",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Self contained solar-powered AI inference modules: the NanoDC",
+        "source": "YC"
+      },
+      {
+        "name": "Micora",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Micro-grids in a box deploying industrial power autonomously in weeks",
+        "source": "YC"
+      },
+      {
+        "name": "Ryhla",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Faster power grid connection for your projects",
+        "source": "YC"
+      },
+      {
+        "name": "Squid",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI agents for power grid planning  🦑 ",
+        "source": "YC"
+      },
+      {
+        "name": "Super Powers Mobility (SPM)",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Defense compliant modular battery packs power systems and vehicles",
+        "source": "YC"
+      },
+      {
+        "name": "Talos",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Predictive maintenance for power infrastructure.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "AI in energy or utilities: USD 17.86B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 20.29% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "task knowledge_research: level none (0 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "30 YC + 16 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "1.7x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Neara (adjacent): USD 90M Series D valuing it at more than USD 1B (2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "37 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 82,
+      "abstained": false,
+      "evidence": "crowded_15_plus_recent -8; research_level_C_D_or_none -6; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 89.7,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.2,
+    "judgments_one_notch_worse": 83.8
+  },
+  "founder_fit": {
+    "score": 43.0,
+    "basis": "category prior IND with crowding penalty 2 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0341",
+    "CLM-0435",
+    "CLM-0436",
+    "CLM-0434",
+    "CLM-0433",
+    "CLM-0491",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0433",
+    "SRC-0434",
+    "SRC-0435",
+    "SRC-0436",
+    "SRC-0746",
+    "SRC-0747",
+    "SRC-0748",
+    "SRC-0749",
+    "SRC-0750",
+    "SRC-0766",
+    "SRC-0783",
+    "SRC-0802"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 51
+}

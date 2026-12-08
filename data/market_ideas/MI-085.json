@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-085",
+  "title": "POChaser",
+  "name": "PO acknowledgement and delay chaser",
+  "rewrites": null,
+  "buyer": "Purchasing teams at manufacturers and distributors",
+  "agent_does": "chases suppliers for acknowledgements and delays and updates the ERP",
+  "human_gate": "a buyer approves",
+  "wedge_vs_analog": "Logistics assistants show buyers pay to remove email chasing.",
+  "price_usd_month": 149,
+  "biggest_risk": "ERP add-ons",
+  "category_market": {
+    "key": "scm",
+    "name": "Supply chain management software",
+    "median_size_usd_b": 33.39,
+    "min_usd_b": 29.34,
+    "max_usd_b": 38.51,
+    "median_cagr_pct": 9.01,
+    "spread_x": 1.3,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 33.39,
+        "cagr_pct": 9.01,
+        "url": "https://www.mordorintelligence.com/market-analysis/supply-chain-management-software"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 38.51,
+        "cagr_pct": 8.7,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/supply-chain-management-market-190997554.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 29.34,
+        "cagr_pct": 10.4,
+        "url": "https://www.fortunebusinessinsights.com/supply-chain-management-market-102977"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.669,
+  "analogs": [
+    {
+      "key": "augment",
+      "company": "Augment (logistics)",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 85M Series A, USD 110M total.",
+      "val_b": null,
+      "as_of": "2025-09",
+      "does": "AI trained on logistics workflows.",
+      "how": "Assistant for logistics teams.",
+      "unique": "Launched in 2024 with large seed funding.",
+      "why_funded": "Logistics paperwork and communication volume.",
+      "claim_id": "CLM-0296",
+      "source_ids": [
+        "SRC-0319"
+      ],
+      "urls": [
+        "https://techfundingnews.com/with-85m-funding-augment-develops-chatgpt-like-ai-trained-on-logistics-workflows/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 40,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 4,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 35,
+      "share_doubled": 44
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 50,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 16,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "category prior 'SC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 4,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "purchase order",
+    "supplier",
+    "delay",
+    "chase"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": false,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.06,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0248",
+    "CLM-0296"
+  ],
+  "source_ids": [
+    "SRC-0214",
+    "SRC-0215",
+    "SRC-0216",
+    "SRC-0319"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SC",
+  "market_rank": 81
+}

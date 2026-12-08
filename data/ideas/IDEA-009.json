@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-009",
+  "name": "GSTR-2B mismatch vendor-chasing agent for SMB finance teams",
+  "proposition": "For Indian SMB finance teams and CA firms, when GSTR-2B shows missing or mismatched vendor invoices before filing, this agent drafts and sends vendor follow-ups with invoice-level detail and tracks resolution, replacing phone calls and Excel trackers.",
+  "cluster": "PRB-08",
+  "status": "hypothesis",
+  "decision": "test",
+  "buyer": "SMB finance teams / CA firms in India",
+  "price_hypothesis": "₹1,500 to 5,000/month per entity",
+  "recurring_founder_hours_week": 5,
+  "operating_cost_month_inr": 4000,
+  "biggest_risk": "Price anchor ₹7k/yr; GSTN data access via GSP licensing unclear",
+  "dimension_scores": {
+    "pain_urgency": 6,
+    "budget_payment": 3,
+    "solo_feasibility": 6,
+    "distribution": 6,
+    "unit_economics": 5,
+    "differentiation": 3,
+    "technical_feasibility": 6,
+    "expansion": 4
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 50.5,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      50.5,
+      50.5
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "unknown",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "unknown"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0049",
+    "CLM-0079"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0020",
+    "SRC-0068",
+    "SRC-0069",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For Indian SMB finance teams and CA firms, when GSTR-2B shows missing or mismatched vendor invoices before filing, this agent drafts and sends vendor follow-ups with invoice-level detail and tracks resolution, replacing phone calls and Excel trackers.",
+      "buyer": "SMB finance teams / CA firms in India",
+      "daily_user": "Accountant",
+      "budget_owner": "CFO / CA partner",
+      "sector_cluster": "PRB-08",
+      "geography": "India",
+      "buying_trigger": "Monthly GST filing cycle"
+    },
+    "02_problem_evidence": [
+      "CLM-0049 [company_reported/medium] Indian CA-firm automation: unlimited data-entry + GST recon at ₹7,000/yr; 10,000+ firms claimed",
+      "CLM-0079 [observed/medium] GSTR-2B mismatch vendor-chasing agent for SMB finance teams: 0 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Monthly GST filing cycle. Dependencies that could invalidate: Price anchor ₹7k/yr; GSTN data access via GSP licensing unclear",
+    "04_wedge": {
+      "initial_wedge": "Upload 2B + purchase register; mismatch list; email/WhatsApp drafts; tracker",
+      "first_sellable_outcome": "Upload 2B + purchase register",
+      "mvp_exclusions": "No GSTN API filing; no Tally write-back in MVP",
+      "prototype_scope": "~120 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Vyapar TaxOne (Suvit)",
+          "note": "₹7,000/yr unlimited recon"
+        },
+        {
+          "name": "ClearTax / Zoho Books",
+          "note": "recon features"
+        },
+        {
+          "name": "Automation Cafe",
+          "note": "desktop CA automation"
+        },
+        {
+          "name": "Excel + phone",
+          "note": "default substitute"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 3/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "LLM drafts vendor messages; matching deterministic.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 120,
+      "recurring_founder_hours_week": 5,
+      "operating_cost_month_inr": 4000,
+      "weeks_at_12h": 10.0,
+      "weeks_at_5h": 24.0,
+      "weeks_at_20h": 6.0
+    },
+    "08_economics": {
+      "price_hypothesis": "₹1,500 to 5,000/month per entity",
+      "price_usd_month_planning": 30,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 34,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 340,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "57 to 85 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $30/month that is ~277778 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Tally, Zoho, ClearTax (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Price anchor ₹7k/yr; GSTN data access via GSP licensing unclear",
+      "falsification_experiment_2_4_weeks": "Run 5 CA-firm interviews; pass if 2 pay ₹2,000 for one filing cycle of vendor chasing"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Run 5 CA-firm interviews; pass if 2 pay ₹2,000 for one filing cycle of vendor chasing",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 6,
+        "budget_payment": 3,
+        "solo_feasibility": 6,
+        "distribution": 6,
+        "unit_economics": 5,
+        "differentiation": 3,
+        "technical_feasibility": 6,
+        "expansion": 4
+      },
+      "weighted": {
+        "idea_id": "IDEA-009",
+        "name": "GSTR-2B mismatch vendor-chasing agent for SMB finance teams",
+        "score": 50.5,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          50.5,
+          50.5
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [],
+        "gates_unknown": [
+          "paying_b2b_buyer",
+          "workflow_advantage"
+        ],
+        "founder_ready": false,
+        "decision": "test",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 0,
+        "rank": 94
+      },
+      "gates": {
+        "paying_b2b_buyer": "unknown",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "unknown"
+      },
+      "decision": "test"
+    }
+  },
+  "score_history": [],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [],
+  "lookalike_count": 0,
+  "keywords": [
+    "gst",
+    "tax",
+    "reconciliation",
+    "invoice"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

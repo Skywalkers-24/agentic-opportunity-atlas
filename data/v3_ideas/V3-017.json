@@ -1,0 +1,377 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-017",
+  "title": "SIU Triage",
+  "name": "Insurance fraud investigation agent",
+  "upgrades": null,
+  "buyer": "Special investigation units at insurers",
+  "agent_does": "scores claims for fraud signals, assembles the evidence file and drafts the referral",
+  "human_gate": "an investigator decides",
+  "revolution": "Investigators start from a ready case file instead of a score.",
+  "biggest_risk": "Shift Technology leads",
+  "price_usd_month": 5000,
+  "themes": [
+    "insurance"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "insurance fraud",
+    "claims",
+    "investigation"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "fraud analytics vendors",
+    "regulation": "fair claims rules"
+  },
+  "market": {
+    "key": "insurance_fraud",
+    "name": "insurance fraud detection",
+    "median": 6.68,
+    "min": 4.64,
+    "max": 7.17,
+    "n": 4,
+    "spread_x": 1.5,
+    "cagr_median": 24.9,
+    "conservative": false,
+    "size_used": 6.68,
+    "cagr_used": 24.9,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 6.46,
+        "cagr_pct": 24.9,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/insurance-fraud-detection-market-114508"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 6.9,
+        "cagr_pct": 25.2,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/insurance-fraud-detection-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 7.17,
+        "cagr_pct": 18.87,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/insurance-fraud-detection-market"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 4.64,
+        "cagr_pct": 24.9,
+        "forecast_period": "to 2033",
+        "url": "https://www.verifiedmarketresearch.com/product/insurance-fraud-detection-market/"
+      }
+    ]
+  },
+  "other_markets": [
+    "fraud"
+  ],
+  "labor": [
+    {
+      "soc": "131031",
+      "title": "Claims adjusters, examiners and investigators",
+      "employment": 365300,
+      "median_pay": 76790,
+      "wage_bill_usd_b": 28.05
+    }
+  ],
+  "occupations": [
+    "131031"
+  ],
+  "analogs": [
+    {
+      "key": "shift_tech",
+      "company": "Shift Technology",
+      "relevance": "direct",
+      "points": 86,
+      "funding": "USD 220M Series D (round size), May 2021, led by Advent International; valuation over USD 1B; total USD 320M; no 2024 to 2026 round found",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2021-05",
+      "does": "AI decision automation for insurers, covering claims fraud detection, claims automation, underwriting, subrogation and compliance.",
+      "how": "SaaS suite applies AI and data science across the policy lifecycle; its agents help investigators detect fraudulent claims and policy risks.",
+      "unique": "Had analyzed nearly two billion claims for 100+ customers in 25 countries as of 2021.",
+      "why_funded": "Advent cited SaaS products that make manual claims processes safer and more automated; funds target US, Europe and Asia expansion.",
+      "urls": [
+        "https://iireporter.com/shift-technology-reaches-unicorn-status-with-220-series-d-funding-round/",
+        "https://www.gide.com/en/news-insights/gide-counsel-to-previous-investors-for-the-investment-round-of-usd-220-million-of-french-unicorn-shift-technology/",
+        "https://www.prnewswire.com/news-releases/covea-chooses-shift-technology-as-strategic-partner-for-fraud-and-risk-management-302729021.html"
+      ],
+      "claim_id": "CLM-0376",
+      "source_ids": [
+        "SRC-0560",
+        "SRC-0561",
+        "SRC-0562"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "insurance fraud",
+      "claims",
+      "investigation"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Hesper AI",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "AI Claims Investigator for Insurance",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "insurance fraud detection: USD 6.68B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 95,
+      "abstained": false,
+      "evidence": "US wage bill USD 28.05B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 24.9% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "Shift Technology (direct): USD 220M Series D (round size), May 2021, led by Advent International; valuation over USD 1B; total USD 320M; no 2024 to 2026 round found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.2,
+    "min": 70,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.7,
+    "judgments_one_notch_worse": 82.7
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0328",
+    "CLM-0376",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536",
+    "CLM-0538"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0383",
+    "SRC-0384",
+    "SRC-0385",
+    "SRC-0386",
+    "SRC-0560",
+    "SRC-0561",
+    "SRC-0562",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836",
+    "SRC-0838",
+    "SRC-0839"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 66
+}

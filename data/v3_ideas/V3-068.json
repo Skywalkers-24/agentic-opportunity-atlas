@@ -1,0 +1,363 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-068",
+  "title": "CostPilot AI",
+  "name": "Inference cost optimization for agent workflows",
+  "upgrades": null,
+  "buyer": "AI platform and FinOps teams",
+  "agent_does": "measures cost per agent task, routes to cheaper models, caches and trims context, and tracks savings",
+  "human_gate": "the platform lead approves routing rules",
+  "revolution": "As agent inference cost per task rises, routing and caching decide margins.",
+  "biggest_risk": "Gateways bundle it",
+  "price_usd_month": 2000,
+  "themes": [
+    "ai_infrastructure"
+  ],
+  "task_type": "software_coding",
+  "keywords": [
+    "llm cost",
+    "inference",
+    "finops",
+    "model routing"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "model gateways and clouds",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "mlops",
+    "name": "MLOps",
+    "median": 3.185,
+    "min": 0.9025,
+    "max": 4.15,
+    "n": 4,
+    "spread_x": 4.6,
+    "cagr_median": 37.37,
+    "conservative": false,
+    "size_used": 3.185,
+    "cagr_used": 37.37,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 4.15,
+        "cagr_pct": 40.56,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/machine-learning-operations-mlops-market"
+      },
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 4.0,
+        "cagr_pct": 32.04,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/mlops-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 2.37,
+        "cagr_pct": 37.53,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/mlops-market"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 0.9025,
+        "cagr_pct": 37.2,
+        "forecast_period": "2025-2033",
+        "url": "https://www.verifiedmarketresearch.com/product/mlops-market/"
+      }
+    ]
+  },
+  "other_markets": [
+    "finops"
+  ],
+  "labor": [],
+  "occupations": [
+    "151252"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_16",
+    "b2_01",
+    "b2_02",
+    "b2_19"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "b2_07",
+    "b2_08",
+    "b2_10",
+    "b2_14",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_02",
+    "c_03",
+    "c_04",
+    "c_10",
+    "c_21"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "llm cost",
+      "inference",
+      "finops",
+      "model routing"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "MLOps: USD 3.185B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 37.37% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 8 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "task software_coding: level A, counter-evidence (5 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.7,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.5,
+    "judgments_one_notch_worse": 80.8
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior DEV with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0353",
+    "CLM-0451",
+    "CLM-0473",
+    "CLM-0474",
+    "CLM-0491",
+    "CLM-0470",
+    "CLM-0479",
+    "CLM-0480",
+    "CLM-0482",
+    "CLM-0486",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0509",
+    "CLM-0510",
+    "CLM-0511",
+    "CLM-0517",
+    "CLM-0528"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0481",
+    "SRC-0482",
+    "SRC-0483",
+    "SRC-0484",
+    "SRC-0765",
+    "SRC-0783",
+    "SRC-0786",
+    "SRC-0787",
+    "SRC-0790",
+    "SRC-0791",
+    "SRC-0793",
+    "SRC-0797",
+    "SRC-0802",
+    "SRC-0809",
+    "SRC-0810",
+    "SRC-0811",
+    "SRC-0817",
+    "SRC-0828"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 115
+}

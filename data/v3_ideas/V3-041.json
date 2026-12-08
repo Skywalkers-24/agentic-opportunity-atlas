@@ -1,0 +1,481 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-041",
+  "title": "VendorGuard",
+  "name": "Vendor bank-detail and payment fraud agent",
+  "upgrades": "MI-035",
+  "buyer": "AP and treasury teams",
+  "agent_does": "verifies bank-detail changes and payment requests through independent call-backs and records, and holds risky payments",
+  "human_gate": "AP approves releases",
+  "revolution": "Business email compromise losses stop at the payment step.",
+  "biggest_risk": "Banks add payee verification",
+  "price_usd_month": 800,
+  "themes": [
+    "finance_accounting",
+    "banking_payments"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "vendor",
+    "bank",
+    "fraud",
+    "payment"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "low",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "bank confirmation-of-payee services",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "fraud",
+    "name": "Fraud detection and prevention",
+    "median": 54.61,
+    "min": 35.3,
+    "max": 55.98,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 18.1,
+    "conservative": false,
+    "size_used": 54.61,
+    "cagr_used": 18.1,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 35.3,
+        "cagr_pct": 18.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/fraud-detection-prevention-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 54.61,
+        "cagr_pct": 17.5,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/fraud-detection-and-prevention-market-100231",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 55.98,
+        "cagr_pct": 19.61,
+        "url": "https://www.mordorintelligence.com/industry-reports/global-fraud-detection-and-prevention-fdp-market-industry",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ap"
+  ],
+  "labor": [],
+  "occupations": [],
+  "analogs": [
+    {
+      "key": "ramp",
+      "company": "Ramp",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'.",
+      "val_b": 44.0,
+      "exit": false,
+      "as_of": "2026-06",
+      "does": "Corporate cards and spend management with automated controls.",
+      "how": "Software layer over card spend that auto-categorises, enforces policy and closes books faster.",
+      "unique": "Finance automation sold on savings; expanded from cards into procurement and bill pay.",
+      "why_funded": "Large, recurring finance-ops spend with measurable savings.",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/ramp-raises-series-f-44-120000632.html"
+      ],
+      "claim_id": "CLM-0276",
+      "source_ids": [
+        "SRC-0289"
+      ]
+    },
+    {
+      "key": "socure",
+      "company": "Socure",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 156M strategic growth investment (primary plus employee tender; a Series E extension per Reuters) at USD 5.2B valuation, Aug 2026, led by Summit Partners with Goldman Sachs Alternatives, Wells Fargo and Docusign; acquired Fravity",
+      "val_b": 5.2,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "Identity verification and fraud prevention platform, RiskOS, providing identity and risk intelligence to businesses.",
+      "how": "Adding Fravity's first-party agent-building tools natively into its RiskOS platform to automate fraud, risk and compliance operations.",
+      "unique": "Pairs identity and risk intelligence with agentic fraud operations through the Fravity acquisition.",
+      "why_funded": "Funding supports global expansion and Fravity integration; company reported USD 42.7M Q3 2026 new bookings and a doubled customer count.",
+      "urls": [
+        "https://www.socure.com/news-and-press/strategic-growth-investment-fravity-acquisition",
+        "https://telecom.economictimes.indiatimes.com/news/internet/socure-valued-at-5-2-billion-in-latest-funding-buys-fravity/133581376",
+        "https://finance.yahoo.com/technology/ai/articles/socure-q3-2026-results-platform-130000339.html"
+      ],
+      "claim_id": "CLM-0389",
+      "source_ids": [
+        "SRC-0598",
+        "SRC-0599",
+        "SRC-0600"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08",
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 21,
+    "yc_early": 19,
+    "yc_late": 2,
+    "antler": 2,
+    "recent": 4,
+    "rate_multiple": 0.08,
+    "early_per_batch": 2.38,
+    "late_per_batch": 0.18,
+    "active_share": 0.71,
+    "yc_acquired": 2,
+    "keywords_used": [
+      "vendor",
+      "bank",
+      "fraud",
+      "payment"
+    ],
+    "ai_share": 0.24,
+    "peers": [
+      {
+        "name": "Infinity",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Business banking for cross-border SMBs & Startups",
+        "source": "YC"
+      },
+      {
+        "name": "Miden",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Card issuer processor and banking stack for businesses in Sub-…",
+        "source": "YC"
+      },
+      {
+        "name": "Soap Payments",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Seamless payments, instant verification, zero fraud — for real-money gaming.",
+        "source": "Antler"
+      },
+      {
+        "name": "Bretton AI",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-native operations for the banks",
+        "source": "YC"
+      },
+      {
+        "name": "Corgi Labs",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "AI to increase payment acceptance and reduce fraud for businesses",
+        "source": "YC"
+      },
+      {
+        "name": "VaultPay",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Digital banking platform for the 30 million smartphone users in DRC.",
+        "source": "YC"
+      },
+      {
+        "name": "Alma",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Gamified mobile banking app where people can win $1M every Wednesday",
+        "source": "YC"
+      },
+      {
+        "name": "Anchor",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Embedded finance platform for African businesses",
+        "source": "YC"
+      },
+      {
+        "name": "Bridgecard",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Card issuer for Africa",
+        "source": "YC"
+      },
+      {
+        "name": "Coris",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "AI risk and ops platform for Payment Processors, Banks, SaaS…",
+        "source": "YC"
+      },
+      {
+        "name": "Cypher",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Crypto Neo-Bank (WhatsApp moment for bank accounts)",
+        "source": "YC"
+      },
+      {
+        "name": "Magic",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Pay by Bank Platform",
+        "source": "YC"
+      },
+      {
+        "name": "Ping",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The global neo-bank for contractors and freelancers",
+        "source": "YC"
+      },
+      {
+        "name": "Pivo Technology Inc",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Digital Bank for Freight Carriers in Africa.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Fraud detection and prevention: USD 54.61B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 18.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "21 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.08x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Ramp (adjacent): USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "4 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 93.2,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 17,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 93.2,
+    "judgments_one_notch_worse": 87.3
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from MI-035 (category prior 'FIN' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0249",
+    "CLM-0276",
+    "CLM-0389",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0472",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0217",
+    "SRC-0218",
+    "SRC-0219",
+    "SRC-0289",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0598",
+    "SRC-0599",
+    "SRC-0600",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 3
+}

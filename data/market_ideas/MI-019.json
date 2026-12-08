@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-019",
+  "title": "RunbookRunner",
+  "name": "Runbook automation with read-only diagnostics",
+  "rewrites": "IDEA-019",
+  "buyer": "SRE teams",
+  "agent_does": "runs the approved read-only diagnostic steps when an alert fires and posts findings in the thread",
+  "human_gate": "write actions are blocked",
+  "wedge_vs_analog": "Both AI-SRE unicorns do open-ended investigation. RunbookRunner limits itself to written runbooks, which are easier to trust and sell first.",
+  "price_usd_month": 199,
+  "biggest_risk": "AI SRE vendors move down-market",
+  "category_market": {
+    "key": "aiops",
+    "name": "AIOps and AI-driven IT operations",
+    "median_size_usd_b": 15.48,
+    "min_usd_b": 2.23,
+    "max_usd_b": 17.8,
+    "median_cagr_pct": 16.05,
+    "spread_x": 8.0,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.23,
+        "cagr_pct": 20.4,
+        "url": "https://www.fortunebusinessinsights.com/aiops-market-109984"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 17.8,
+        "cagr_pct": 11.4,
+        "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.48,
+        "cagr_pct": 16.05,
+        "url": "https://www.gminsights.com/industry-analysis/aiops-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.774,
+  "analogs": [
+    {
+      "key": "resolve",
+      "company": "Resolve AI",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 125M Series A at USD 1B (Feb 2026, Lightspeed); extended at USD 1.5B in Apr 2026; over USD 190M raised.",
+      "val_b": 1.5,
+      "as_of": "2026-04",
+      "does": "AI that operates software in production (AI SRE), founded by ex-Splunk founders.",
+      "how": "Investigates alerts across logs, metrics and code and proposes or runs fixes.",
+      "unique": "Aimed at the on-call investigation step, not at dashboards.",
+      "why_funded": "On-call toil is costly and incident cost is high; a series A at unicorn level signals investor conviction.",
+      "claim_id": "CLM-0281",
+      "source_ids": [
+        "SRC-0295",
+        "SRC-0296"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/02/04/ai-sre-resolve-ai-confirms-125m-raise-unicorn-valuation",
+        "https://www.forbes.com/sites/sofiachierchio/2026/04/16/this-15-billion-ai-startup-steps-in-when-software-breaks/"
+      ]
+    },
+    {
+      "key": "traversal",
+      "company": "Traversal",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 120M Series B at USD 1B, Nov 2026.",
+      "val_b": 1.0,
+      "as_of": "2026-11",
+      "does": "AI SRE that diagnoses and resolves production outages.",
+      "how": "Autonomous investigation of incidents.",
+      "unique": "Second AI-SRE unicorn within nine months of the first.",
+      "why_funded": "Same on-call cost thesis; co-led by Kleiner Perkins, Redpoint and Khosla.",
+      "claim_id": "CLM-0282",
+      "source_ids": [
+        "SRC-0297",
+        "SRC-0298"
+      ],
+      "urls": [
+        "https://techstartups.com/2026/11/03/traversal-raises-120m-at-1b-valuation-to-build-ai-engineers-that-tackle-software-outages/",
+        "https://theaiinsider.tech/2026/11/12/traversal-hits-1b-valuation-with-120m-series-b-to-build-self-driving-production/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 49,
+    "size": 16,
+    "growth": 9,
+    "analog_proof": 14,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 44,
+      "share_doubled": 54
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 41,
+    "by_part": {
+      "size": 9,
+      "growth": 6,
+      "analog_proof": 6,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 48.0,
+    "basis": "carried over from the earlier evaluation of IDEA-019; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 4,
+      "solo_feasibility": 6,
+      "distribution": 4,
+      "unit_economics": 7,
+      "differentiation": 2,
+      "technical_feasibility": 6,
+      "expansion": 4
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "runbook",
+    "alert",
+    "sre",
+    "diagnos"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 0.129,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0232",
+    "CLM-0281",
+    "CLM-0282"
+  ],
+  "source_ids": [
+    "SRC-0164",
+    "SRC-0165",
+    "SRC-0166",
+    "SRC-0295",
+    "SRC-0296",
+    "SRC-0297",
+    "SRC-0298"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 50
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-092",
+  "title": "TakeoffAI",
+  "name": "Construction takeoff and estimating agent",
+  "upgrades": "MI-089",
+  "buyer": "Estimators at contractors",
+  "agent_does": "reads drawings, produces quantities and a priced estimate with stated assumptions",
+  "human_gate": "an estimator approves",
+  "revolution": "Contractors bid more jobs with the same estimators.",
+  "biggest_risk": "Accuracy on complex drawings",
+  "price_usd_month": 1500,
+  "themes": [
+    "construction_real_estate"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "estimating",
+    "takeoff",
+    "construction",
+    "bid"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "estimating software vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "constr_est",
+    "name": "Construction estimating software",
+    "median": 2.145,
+    "min": 1.56,
+    "max": 2.73,
+    "n": 2,
+    "spread_x": 1.8,
+    "cagr_median": 10.98,
+    "conservative": false,
+    "size_used": 2.145,
+    "cagr_used": 10.98,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 2.73,
+        "cagr_pct": 12.66,
+        "url": "https://mordorintelligence.com/industry-reports/construction-estimating-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "The Business Research Company",
+        "size_usd_b": 1.56,
+        "cagr_pct": 9.3,
+        "url": "https://thebusinessresearchcompany.com/report/construction-estimating-software-global-market-report",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "constr_sw"
+  ],
+  "labor": [],
+  "occupations": [
+    "131051"
+  ],
+  "analogs": [
+    {
+      "key": "trunk",
+      "company": "Trunk Tools",
+      "relevance": "adjacent",
+      "points": 66,
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "exit": false,
+      "as_of": "2026",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ],
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ]
+    }
+  ],
+  "predictions_support": [],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 0,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.18,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "estimating",
+      "takeoff",
+      "construction",
+      "bid"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Rudus",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "AI Takeoffs for Concrete",
+        "source": "YC"
+      },
+      {
+        "name": "Bild AI",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI estimating & detailing for Division 8 doors, frames & hardware",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "Construction estimating software: USD 2.145B used (median of 2); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.98% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "Trunk Tools (adjacent): USD 70M raised; reported valuation USD 325M."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 85.9,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 9,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.1,
+    "judgments_one_notch_worse": 77.7
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "carried over from MI-089 (category prior 'IND' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0263",
+    "CLM-0305",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0259",
+    "SRC-0260",
+    "SRC-0331",
+    "SRC-0332",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 122
+}

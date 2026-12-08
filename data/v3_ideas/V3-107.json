@@ -1,0 +1,410 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-107",
+  "title": "GenAI DLP",
+  "name": "Data loss prevention for generative AI use",
+  "upgrades": null,
+  "buyer": "Security and compliance teams",
+  "agent_does": "classifies what staff send to AI tools, blocks or redacts sensitive data and records policy evidence",
+  "human_gate": "security sets policies",
+  "revolution": "Companies can say yes to AI tools because data leaks are stopped at the prompt.",
+  "biggest_risk": "Platform vendors bundle",
+  "price_usd_month": 2000,
+  "themes": [
+    "security",
+    "ai_governance_security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "data loss prevention",
+    "dlp",
+    "sensitive data",
+    "ai"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "tailwind",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "browser and DLP vendors",
+    "regulation": "privacy laws such as DPDP and GDPR"
+  },
+  "market": {
+    "key": "data_security",
+    "name": "data security or data security posture management",
+    "median": 2.015,
+    "min": 1.67,
+    "max": 8.5,
+    "n": 4,
+    "spread_x": 5.1,
+    "cagr_median": 12.45,
+    "conservative": false,
+    "size_used": 2.015,
+    "cagr_used": 12.45,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2025,
+        "size_usd_b": 2.2,
+        "cagr_pct": 13.9,
+        "forecast_period": "2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/data-security-posture-management-market-report"
+      },
+      {
+        "publisher": "SNS Insider",
+        "base_year": 2025,
+        "size_usd_b": 1.67,
+        "cagr_pct": 10.99,
+        "forecast_period": "2026-2035",
+        "url": "https://www.snsinsider.com/reports/data-security-posture-management-market-10633"
+      },
+      {
+        "publisher": "Global Info Research",
+        "base_year": 2025,
+        "size_usd_b": 1.83,
+        "cagr_pct": 10.4,
+        "forecast_period": "2025-2032",
+        "url": "https://pdf.marketpublishers.com/globalinfo/global-data-security-posture-management-dspm-market-gir.pdf"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 8.5,
+        "cagr_pct": 14.5,
+        "forecast_period": "2025-2033",
+        "url": "https://www.verifiedmarketresearch.com/product/data-security-platform-market/"
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_security"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "cyera",
+      "company": "Cyera",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 600M at USD 12B, Jun 2026; over USD 2B raised in total.",
+      "val_b": 12.0,
+      "exit": false,
+      "as_of": "2026-06",
+      "does": "Data security: discovers and classifies sensitive data across cloud, SaaS and AI systems.",
+      "how": "Scans data stores and applies AI classification to show where sensitive data sits and who can reach it.",
+      "unique": "Data-centric security posture; also buying agent-identity vendor Oasis.",
+      "why_funded": "AI adoption made 'where is our sensitive data' urgent; priced at about 80x ARR per TechCrunch, a bubble risk.",
+      "urls": [
+        "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+        "https://techcrunch.com/2026/06/02/cyera-eyes-12b-valuation-at-80x-arr-multiple-despite-operating-losses"
+      ],
+      "claim_id": "CLM-0284",
+      "source_ids": [
+        "SRC-0300",
+        "SRC-0301"
+      ]
+    },
+    {
+      "key": "island",
+      "company": "Island",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 400M Series F at USD 6.4B valuation, Sep 24, 2026, led by Evolution Equity Partners with Sequoia, Coatue, J.P. Morgan Growth Equity, Insight and others. Prior: USD 250M Series E at USD 4.8B, Mar 2025, led by Coatue.",
+      "val_b": 6.4,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "Enterprise browser, now pitched as an agentic control plane governing how people and AI agents work.",
+      "how": "Secure Chromium-based enterprise browser that adds security and control at the browser layer, extended to AI agents.",
+      "unique": "Valuation more than doubled since 2024; total investment now well over USD 1B.",
+      "why_funded": "Investors cite AI-driven attacks fueling security spending and AI agents reshaping workplace risk.",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/island-announces-400-million-series-103000079.html",
+        "https://siliconangle.com/2026/09/24/enterprise-browser-developer-island-raises-400m-at-6-4b-valuation/",
+        "https://www.cnbc.com/2026/09/24/island-ai-cybersecurity-funding.html",
+        "https://www.timesofisrael.com/us-israeli-browser-startup-valued-at-6-4-billion-as-ai-agents-reshape-workplace-risk"
+      ],
+      "claim_id": "CLM-0420",
+      "source_ids": [
+        "SRC-0702",
+        "SRC-0703",
+        "SRC-0704",
+        "SRC-0705"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15",
+    "b1_16",
+    "b1_25"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "data loss prevention",
+      "dlp",
+      "sensitive data"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "data security or data security posture management: USD 2.015B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 12.45% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Cyera (adjacent): USD 600M at USD 12B, Jun 2026; over USD 2B raised in total."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent_high -8; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 88.5,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.8,
+    "judgments_one_notch_worse": 82.0
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "category prior SEC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0357",
+    "CLM-0284",
+    "CLM-0420",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0451",
+    "CLM-0459",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0300",
+    "SRC-0301",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0497",
+    "SRC-0498",
+    "SRC-0499",
+    "SRC-0500",
+    "SRC-0702",
+    "SRC-0703",
+    "SRC-0704",
+    "SRC-0705",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0765",
+    "SRC-0766",
+    "SRC-0773",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 85
+}

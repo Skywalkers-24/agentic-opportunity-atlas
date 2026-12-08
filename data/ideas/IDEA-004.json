@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-004",
+  "name": "LLM-request PII masking proxy for Indian regulated SMBs",
+  "proposition": "For Indian fintech/insurtech teams sending customer text to LLM APIs, when compliance asks how personal data leaves India, this proxy masks Indian identifiers before the call and restores them after, with logs, replacing per-team regex.",
+  "cluster": "PRB-04",
+  "status": "hypothesis",
+  "decision": "test",
+  "buyer": "Engineering at Indian fintech/insurtech/NBFC-tech (20 to 500 staff)",
+  "price_hypothesis": "₹10,000 to 30,000/month",
+  "recurring_founder_hours_week": 3,
+  "operating_cost_month_inr": 3000,
+  "biggest_risk": "Gateways bundle the same feature; regulated buyers' procurement slow",
+  "dimension_scores": {
+    "pain_urgency": 5,
+    "budget_payment": 5,
+    "solo_feasibility": 7,
+    "distribution": 4,
+    "unit_economics": 8,
+    "differentiation": 3,
+    "technical_feasibility": 7,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 54.5,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      54.5,
+      54.5
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "unknown",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "unknown",
+    "workflow_advantage": "unknown"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0025",
+    "CLM-0074"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0021",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For Indian fintech/insurtech teams sending customer text to LLM APIs, when compliance asks how personal data leaves India, this proxy masks Indian identifiers before the call and restores them after, with logs, replacing per-team regex.",
+      "buyer": "Engineering at Indian fintech/insurtech/NBFC-tech (20 to 500 staff)",
+      "daily_user": "Backend engineer",
+      "budget_owner": "CTO / compliance head",
+      "sector_cluster": "PRB-04",
+      "geography": "India",
+      "buying_trigger": "Compliance review of LLM feature; DPDP; sector regulator queries"
+    },
+    "02_problem_evidence": [
+      "CLM-0025 [third_party_reported/medium] India DPDP Rules 2025: 2027-05-13 (rules notified 2025-11-13)",
+      "CLM-0074 [observed/medium] LLM-request PII masking proxy for Indian regulated SMBs: 0 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Compliance review of LLM feature; DPDP; sector regulator queries. Dependencies that could invalidate: Gateways bundle the same feature; regulated buyers' procurement slow",
+    "04_wedge": {
+      "initial_wedge": "Drop-in OpenAI-compatible proxy with reversible tokenization for Indian IDs",
+      "first_sellable_outcome": "Drop-in OpenAI-compatible proxy with reversible tokenization for Indian IDs",
+      "mvp_exclusions": "No model hosting; no full DLP suite",
+      "prototype_scope": "~110 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "security questionnaire, DPA, SOC 2/ISO roadmap (enterprise only)"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Portkey / LiteLLM / Bifrost gateways",
+          "note": "guardrail plugins; Indian IDs feature_unknown"
+        },
+        {
+          "name": "Presidio (OSS)",
+          "note": "DIY"
+        },
+        {
+          "name": "Private AI",
+          "note": "commercial redaction API"
+        },
+        {
+          "name": "Cloud DLP (GCP/AWS)",
+          "note": "general DLP"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 3/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Deterministic; optional NER. AI not necessary for core.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Not applicable to deterministic core",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 110,
+      "recurring_founder_hours_week": 3,
+      "operating_cost_month_inr": 3000,
+      "weeks_at_12h": 9.2,
+      "weeks_at_5h": 22.0,
+      "weeks_at_20h": 5.5
+    },
+    "08_economics": {
+      "price_hypothesis": "₹10,000 to 30,000/month",
+      "price_usd_month_planning": 150,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Infra + model cost per tenant estimated <10% of price at MVP scale (assumption; no measured usage)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "80%",
+        "pessimistic": "65%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 7,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 70,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "12 to 18 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $150/month that is ~55556 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: LLM gateway vendors (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Gateways bundle the same feature; regulated buyers' procurement slow",
+      "falsification_experiment_2_4_weeks": "Ask 5 Indian fintech CTOs whether LLM data egress is an open compliance item; pass if 2 request a pilot"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Ask 5 Indian fintech CTOs whether LLM data egress is an open compliance item; pass if 2 request a pilot",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 5,
+        "budget_payment": 5,
+        "solo_feasibility": 7,
+        "distribution": 4,
+        "unit_economics": 8,
+        "differentiation": 3,
+        "technical_feasibility": 7,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-004",
+        "name": "LLM-request PII masking proxy for Indian regulated SMBs",
+        "score": 54.5,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          54.5,
+          54.5
+        ],
+        "official": true,
+        "band": "C",
+        "gates_failed": [],
+        "gates_unknown": [
+          "reachable_channel",
+          "manageable_legal_security",
+          "workflow_advantage"
+        ],
+        "founder_ready": false,
+        "decision": "test",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 0,
+        "rank": 43
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "unknown",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "unknown",
+        "workflow_advantage": "unknown"
+      },
+      "decision": "test"
+    }
+  },
+  "score_history": [],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [],
+  "lookalike_count": 0,
+  "keywords": [
+    "pii",
+    "llm",
+    "gateway",
+    "privacy",
+    "masking"
+  ],
+  "flags": {
+    "enterprise_sales": true,
+    "ai_heavy": false,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

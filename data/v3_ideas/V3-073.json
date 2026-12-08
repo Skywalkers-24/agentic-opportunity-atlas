@@ -1,0 +1,364 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-073",
+  "title": "FieldFix",
+  "name": "Remote troubleshooting agent for equipment makers",
+  "upgrades": null,
+  "buyer": "Service teams at equipment and device makers",
+  "agent_does": "diagnoses faults from manuals, telemetry and photos with the customer, and books a technician with the parts list",
+  "human_gate": "technicians handle escalations",
+  "revolution": "Truck rolls that were not needed stop happening.",
+  "biggest_risk": "Long sales cycles",
+  "price_usd_month": 4000,
+  "themes": [
+    "customer_service",
+    "manufacturing_industrial"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "troubleshooting",
+    "field service",
+    "equipment",
+    "technician"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "field-service suites",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "fsm",
+    "name": "Field service management software",
+    "median": 5.1,
+    "min": 5.08,
+    "max": 5.49,
+    "n": 3,
+    "spread_x": 1.1,
+    "cagr_median": 12.5,
+    "conservative": false,
+    "size_used": 5.1,
+    "cagr_used": 12.5,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 5.1,
+        "cagr_pct": 12.5,
+        "url": "https://marketsandmarkets.com/Market-Reports/field-service-management-market-209977425.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 5.49,
+        "cagr_pct": 16.0,
+        "url": "https://www.gminsights.com/industry-analysis/field-service-management-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 5.08,
+        "cagr_pct": 12.2,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/field-service-management-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "customer_service_sw"
+  ],
+  "labor": [],
+  "occupations": [
+    "499071"
+  ],
+  "analogs": [
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b1_22",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "troubleshooting",
+      "field service",
+      "equipment",
+      "technician"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Field service management software: USD 5.1B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "CAGR 12.5% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Sierra (adjacent): USD 950M at USD 15.8B, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 88.8,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.8,
+    "judgments_one_notch_worse": 81.9
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior CX with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0268",
+    "CLM-0278",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0456",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530"
+  ],
+  "source_ids": [
+    "SRC-0272",
+    "SRC-0273",
+    "SRC-0274",
+    "SRC-0292",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0766",
+    "SRC-0770",
+    "SRC-0783",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 77
+}

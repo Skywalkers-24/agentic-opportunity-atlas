@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-10",
+  "name": "B2B order intake in Indian distribution",
+  "who_experiences": "Distributor order desk staff",
+  "budget_owner": "Distributor owner",
+  "buying_trigger": "Daily orders via WhatsApp text/voice/photos",
+  "current_workflow": "Manual re-typing into Tally/Busy/ERP",
+  "why_unsolved": "Several startups already; offline, support-heavy buyers.",
+  "model_progress_persistence": "Model progress helps all entrants equally.",
+  "claim_ids": [
+    "CLM-0047"
+  ],
+  "source_ids": [
+    "SRC-0064",
+    "SRC-0065",
+    "SRC-0066"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-052",
+  "title": "RegWatch",
+  "name": "Regulatory change tracking and obligation mapping",
+  "rewrites": null,
+  "buyer": "Compliance teams",
+  "agent_does": "monitors new rules, maps them to internal policies and drafts update tasks",
+  "human_gate": "compliance approves",
+  "wedge_vs_analog": "GRC is a USD 21 to 72B category; change tracking is the least automated part.",
+  "price_usd_month": 399,
+  "biggest_risk": "GRC suites add it",
+  "category_market": {
+    "key": "grc",
+    "name": "Governance, risk and compliance software",
+    "median_size_usd_b": 49.85,
+    "min_usd_b": 21.04,
+    "max_usd_b": 72.4,
+    "median_cagr_pct": 10.84,
+    "spread_x": 3.4,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.04,
+        "cagr_pct": 10.84,
+        "url": "https://www.mordorintelligence.com/industry-reports/governance-risk-and-compliance-software-market"
+      },
+      {
+        "publisher": "Fortune Business Insights (eGRC)",
+        "size_usd_b": 49.85,
+        "cagr_pct": 10.8,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/enterprise-governance-risk-and-compliance-egrc-market-101415"
+      },
+      {
+        "publisher": "Grand View Research (eGRC)",
+        "size_usd_b": 72.4,
+        "cagr_pct": 13.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/enterprise-governance-risk-compliance-egrc-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 2.493,
+  "analogs": [
+    {
+      "key": "vanta",
+      "company": "Vanta",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "USD 150M Series D at USD 4.15B, Jul 2025.",
+      "val_b": 4.15,
+      "as_of": "2025-07",
+      "does": "Compliance automation (SOC 2, ISO 27001 and 35+ frameworks).",
+      "how": "Integrates with 300+ systems, collects evidence continuously and maps controls.",
+      "unique": "Turned a compliance chore into a recurring subscription; added AI features and government/enterprise sales.",
+      "why_funded": "Compliance is a purchase trigger for every B2B software seller; USD 300M ARR (Sacra estimate, Apr 2026).",
+      "claim_id": "CLM-0292",
+      "source_ids": [
+        "SRC-0313",
+        "SRC-0314"
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/05/19/vanta-cnbc-disruptor-50-ranking.html",
+        "https://sacra.com/c/vanta/"
+      ]
+    },
+    {
+      "key": "harvey",
+      "company": "Harvey",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 550M at USD 15.6B, Sep 2026; USD 200M at USD 11B in Mar 2026.",
+      "val_b": 15.6,
+      "as_of": "2026-09",
+      "does": "AI platform for law firms and legal departments.",
+      "how": "Assistants and agents for drafting, research and review, sold enterprise-wide to firms.",
+      "unique": "Vertical AI with domain workflows; four raises in 14 months.",
+      "why_funded": "Legal work is high-value, text-heavy and billed by the hour, so time saved converts to money.",
+      "claim_id": "CLM-0277",
+      "source_ids": [
+        "SRC-0290",
+        "SRC-0291"
+      ],
+      "urls": [
+        "https://allthingsai.org/ai-industry/companies/harvey",
+        "https://greyjournal.net/hustle/work-tech/vertical-ai-startups-rebuilding-industries-2026/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 56,
+    "size": 25,
+    "growth": 5,
+    "analog_proof": 12,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 52,
+      "share_doubled": 56
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 34,
+    "by_part": {
+      "size": 0,
+      "growth": 10,
+      "analog_proof": 8,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 1,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.09,
+    "active_share": 0.5,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "OTONOCO AI",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Autonomous Regulatory Compliance AI",
+        "source": "Antler"
+      },
+      {
+        "name": "Scoop",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "Automating regulatory submissions for life sciences",
+        "source": "YC"
+      },
+      {
+        "name": "Slauth.io",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "The IAM Policy Copilot",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 54.5,
+    "basis": "category prior 'LEG' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Scoop",
+      "cohort": "YC Fall 2025",
+      "one_liner": "Automating regulatory submissions for life sciences"
+    },
+    {
+      "name": "OTONOCO AI",
+      "cohort": "Antler 2025",
+      "one_liner": "Autonomous Regulatory Compliance AI"
+    }
+  ],
+  "keywords": [
+    "regulatory",
+    "compliance",
+    "policy",
+    "change"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": true
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 0.04,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0237",
+    "CLM-0292",
+    "CLM-0277"
+  ],
+  "source_ids": [
+    "SRC-0182",
+    "SRC-0183",
+    "SRC-0184",
+    "SRC-0290",
+    "SRC-0291",
+    "SRC-0313",
+    "SRC-0314"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "LEG",
+  "market_rank": 22
+}

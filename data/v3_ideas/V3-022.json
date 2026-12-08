@@ -1,0 +1,399 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-022",
+  "title": "DisputeDesk",
+  "name": "Chargeback and dispute agent for merchants",
+  "upgrades": null,
+  "buyer": "Payments and finance teams at online merchants",
+  "agent_does": "assembles evidence per dispute reason code, writes the response, submits it and learns which evidence wins",
+  "human_gate": "finance sets limits; high-value disputes reviewed",
+  "revolution": "Merchants win back revenue they used to write off.",
+  "biggest_risk": "Payment processors bundle it",
+  "price_usd_month": 1500,
+  "themes": [
+    "banking_payments"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "chargeback",
+    "dispute",
+    "fraud",
+    "payment"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "Stripe and PSP-native tools",
+    "regulation": "card network rules"
+  },
+  "market": {
+    "key": "fraud",
+    "name": "Fraud detection and prevention",
+    "median": 54.61,
+    "min": 35.3,
+    "max": 55.98,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 18.1,
+    "conservative": false,
+    "size_used": 54.61,
+    "cagr_used": 18.1,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 35.3,
+        "cagr_pct": 18.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/fraud-detection-prevention-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 54.61,
+        "cagr_pct": 17.5,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/fraud-detection-and-prevention-market-100231",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 55.98,
+        "cagr_pct": 19.61,
+        "url": "https://www.mordorintelligence.com/industry-reports/global-fraud-detection-and-prevention-fdp-market-industry",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [],
+  "analogs": [
+    {
+      "key": "chargeflow",
+      "company": "Chargeflow",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 35M Series A (round size, includes a USD 10M debt facility), Nov 2025, led by Viola Growth with OpenView; total USD 49M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "AI chargeback automation platform that prevents and fights friendly-fraud disputes for e-commerce merchants.",
+      "how": "Integrates with 100+ platforms like Shopify and Stripe, auto-collects transaction data, builds and submits evidence, and tracks outcomes.",
+      "unique": "Learns from millions of resolved cases across 15,000+ merchants; claims up to 80% success against friendly fraud.",
+      "why_funded": "Viola Growth cited growth-stage revenue from an efficiently built AI-first product; revenue tripled year over year.",
+      "urls": [
+        "https://www.prnewswire.com/il/news-releases/chargeflow-raises-35m-series-a-to-scale-ai-powered-chargeback-automation-platform-for-global-enterprise-merchants-302618744.html",
+        "https://aijourn.com/chargeflow-raises-35m-series-a-to-scale-ai-powered-chargeback-automation-platform-for-global-enterprise-merchants/"
+      ],
+      "claim_id": "CLM-0391",
+      "source_ids": [
+        "SRC-0605",
+        "SRC-0606"
+      ]
+    },
+    {
+      "key": "justt",
+      "company": "Justt",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 30M Series C (round size), Dec 2024, led by Zeev Ventures with Oak HC/FT and F2 Venture Capital; total USD 100M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2024-12",
+      "does": "AI chargeback management that builds and submits tailored dispute responses for online merchants.",
+      "how": "Analyzes 500+ data points per case to write tailored arguments; a machine learning engine runs continuous A/B tests to raise win rates.",
+      "unique": "Case-specific arguments rather than templates; self-improving through background A/B testing.",
+      "why_funded": "Zeev cited execution and measurable merchant value; revenue tripled in 2023 and more than doubled in 2024.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/justt-secures-30m-series-c-funding-to-accelerate-global-expansion-advance-ai-technology-and-achieve-profitability-302336294.html",
+        "https://www.finextra.com/newsarticle/45242/chargeback-platform-justt-raises-30-million"
+      ],
+      "claim_id": "CLM-0392",
+      "source_ids": [
+        "SRC-0607",
+        "SRC-0608"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 3,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "chargeback",
+      "dispute",
+      "fraud",
+      "payment"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Soap Payments",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Seamless payments, instant verification, zero fraud — for real-money gaming.",
+        "source": "Antler"
+      },
+      {
+        "name": "Corgi Labs",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "AI to increase payment acceptance and reduce fraud for businesses",
+        "source": "YC"
+      },
+      {
+        "name": "DisputeNinja",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Automate your chargebacks with AI agents",
+        "source": "YC"
+      },
+      {
+        "name": "Slope",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "The B2B Payments Platform ",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Fraud detection and prevention: USD 54.61B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 18.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "3 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.0x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "Chargeflow (direct): USD 35M Series A (round size, includes a USD 10M debt facility), Nov 2025, led by Viola Growth with OpenView; total USD 49M; valuation not disclosed"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 90.2,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 90.2,
+    "judgments_one_notch_worse": 84.1
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0249",
+    "CLM-0391",
+    "CLM-0392",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0217",
+    "SRC-0218",
+    "SRC-0219",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0605",
+    "SRC-0606",
+    "SRC-0607",
+    "SRC-0608",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 36
+}

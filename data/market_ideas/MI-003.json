@@ -1,0 +1,176 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-003",
+  "title": "DataSentry",
+  "name": "Sensitive-data finder and redactor for regulated APAC data",
+  "rewrites": "IDEA-003",
+  "buyer": "Security and data teams at regulated companies in India and Southeast Asia",
+  "agent_does": "scans logs, warehouses and SaaS for local identifiers, classifies them, proposes redaction and tracks fixes",
+  "human_gate": "data owner approves redaction",
+  "wedge_vs_analog": "Cyera was valued at USD 12B on a data-first posture. DataSentry adds local identifiers (Aadhaar, PAN and similar) that global classifiers miss.",
+  "price_usd_month": 499,
+  "biggest_risk": "Cyera and similar vendors can add local classifiers; enterprise security review is slow",
+  "category_market": {
+    "key": "privacy",
+    "name": "Privacy management software",
+    "median_size_usd_b": 5.37,
+    "min_usd_b": 5.07,
+    "max_usd_b": 7.0,
+    "median_cagr_pct": 23.08,
+    "spread_x": 1.4,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights (data privacy)",
+        "size_usd_b": 5.37,
+        "cagr_pct": 29.7,
+        "url": "https://www.fortunebusinessinsights.com/data-privacy-software-market-105420"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 7.0,
+        "cagr_pct": 16.7,
+        "url": "https://www.gminsights.com/industry-analysis/privacy-management-software-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 5.07,
+        "cagr_pct": 23.08,
+        "url": "https://www.mordorintelligence.com/industry-reports/privacy-management-software-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.269,
+  "analogs": [
+    {
+      "key": "cyera",
+      "company": "Cyera",
+      "relevance": "adjacent",
+      "points": 12,
+      "funding": "USD 600M at USD 12B, Jun 2026; over USD 2B raised in total.",
+      "val_b": 12.0,
+      "as_of": "2026-06",
+      "does": "Data security: discovers and classifies sensitive data across cloud, SaaS and AI systems.",
+      "how": "Scans data stores and applies AI classification to show where sensitive data sits and who can reach it.",
+      "unique": "Data-centric security posture; also buying agent-identity vendor Oasis.",
+      "why_funded": "AI adoption made 'where is our sensitive data' urgent; priced at about 80x ARR per TechCrunch, a bubble risk.",
+      "claim_id": "CLM-0284",
+      "source_ids": [
+        "SRC-0300",
+        "SRC-0301"
+      ],
+      "urls": [
+        "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+        "https://techcrunch.com/2026/06/02/cyera-eyes-12b-valuation-at-80x-arr-multiple-despite-operating-losses"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 45,
+    "size": 11,
+    "growth": 12,
+    "analog_proof": 12,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 40,
+      "share_doubled": 50
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 45,
+    "by_part": {
+      "size": 14,
+      "growth": 3,
+      "analog_proof": 8,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Redacto",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "Redacto is a provider of software privacy solutions. The company will enable customers to be compliant with GDPR, DPDP, and similar regulations.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 57.5,
+    "basis": "carried over from the earlier evaluation of IDEA-003; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 4,
+      "solo_feasibility": 8,
+      "distribution": 5,
+      "unit_economics": 8,
+      "differentiation": 3,
+      "technical_feasibility": 8,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "Redacto",
+      "cohort": "Antler 2025",
+      "one_liner": "Redacto is a provider of software privacy solutions. The company will enable customers to be compliant with GDPR, DPDP, and similar regulations."
+    }
+  ],
+  "keywords": [
+    "privacy",
+    "pii",
+    "data protection",
+    "redact"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 16701,
+  "share_of_serviceable_for_100m_arr": 0.372,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0255",
+    "CLM-0284"
+  ],
+  "source_ids": [
+    "SRC-0235",
+    "SRC-0236",
+    "SRC-0237",
+    "SRC-0300",
+    "SRC-0301"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 60
+}

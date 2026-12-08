@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-01",
+  "name": "AI agent quality & evaluation",
+  "who_experiences": "AI engineering lead at 10 to 500 person company shipping agents",
+  "budget_owner": "Eng manager/CTO",
+  "buying_trigger": "Release of a prompt/model change; customer complaint about wrong agent answer",
+  "current_workflow": "Traces in Langfuse/LangSmith; ad-hoc spreadsheets of test prompts; manual spot checks",
+  "why_unsolved": "Observability is common, offline evals lag; tools exist and are cheap; platform vendors (OpenAI via Promptfoo) bundle eval/security.",
+  "model_progress_persistence": "Persists if models improve? Partially: model changes keep creating regressions; but labs and platforms bundle evals.",
+  "claim_ids": [
+    "CLM-0022",
+    "CLM-0023",
+    "CLM-0029"
+  ],
+  "source_ids": [
+    "SRC-0019",
+    "SRC-0031"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

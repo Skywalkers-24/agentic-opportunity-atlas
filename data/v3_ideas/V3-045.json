@@ -1,0 +1,413 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-045",
+  "title": "VisaDraft",
+  "name": "Immigration petition drafting agent",
+  "upgrades": null,
+  "buyer": "Immigration law firms and corporate mobility teams",
+  "agent_does": "collects evidence, drafts petitions and support letters and tracks requests for evidence",
+  "human_gate": "the attorney signs",
+  "revolution": "Petitions that took days are drafted in an hour.",
+  "biggest_risk": "Policy changes affect volumes",
+  "price_usd_month": 1000,
+  "themes": [
+    "legal"
+  ],
+  "task_type": "legal_review_drafting",
+  "keywords": [
+    "immigration",
+    "visa",
+    "petition",
+    "law firm"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "weekly",
+    "incumbent": "low",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "case management tools",
+    "regulation": "attorney signs"
+  },
+  "market": {
+    "key": "legal_tech",
+    "name": "legal technology",
+    "median": 32.875,
+    "min": 29.81,
+    "max": 34.15,
+    "n": 4,
+    "spread_x": 1.1,
+    "cagr_median": 10.6,
+    "conservative": false,
+    "size_used": 32.875,
+    "cagr_used": 10.6,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 33.97,
+        "cagr_pct": 9.9,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/legal-technology-market-109527"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 34.15,
+        "cagr_pct": 13.22,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/de/industry-reports/global-legal-tech-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 31.78,
+        "cagr_pct": 11.3,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/legal-technology-market"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 29.81,
+        "cagr_pct": 9.42,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/legal-technology-market"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "232011"
+  ],
+  "analogs": [
+    {
+      "key": "eve_legal",
+      "company": "Eve",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 103M Series B (round size) at over USD 1B valuation, Sep 2025, led by Spark Capital with a16z, Lightspeed and Menlo; no later round found",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2025-09",
+      "does": "Legal AI platform for plaintiff law firms handling case work from intake to resolution.",
+      "how": "Agents summarize records and draft documents; Auditor reviews every document for risk; Analyst finds patterns across the docket, with human checkpoints.",
+      "unique": "Pairs a fast-updating AI architecture with a client transformation team that tailors workflows to each firm.",
+      "why_funded": "Spark cited traction with hundreds of plaintiff firms in under two years; Eve added 350+ firms in eight months.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/eve-raises-103-million-at-1-billion-valuation-to-help-plaintiff-firms-deliver-justice-through-ai-transformation-302570807.html",
+        "https://legaltechnology.com/plaintiff-legal-ai-startup-eve-raises-103m-series-b-at-a-1bn-valuation/",
+        "https://www.eve.legal/tort-report/eve-named-to-the-agentic-list-2026",
+        "https://finance.yahoo.com/technology/ai/articles/more-350-000-plaintiff-cases-130100811.html"
+      ],
+      "claim_id": "CLM-0402",
+      "source_ids": [
+        "SRC-0638",
+        "SRC-0639",
+        "SRC-0640",
+        "SRC-0641"
+      ]
+    },
+    {
+      "key": "clio",
+      "company": "Clio",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 500M Series G (round size) at USD 5B valuation, Nov 2025, led by NEA with TCV, Goldman Sachs AM, Sixth Street Growth and JMI; plus USD 350M debt facility; closed alongside USD 1B vLex acquisition",
+      "val_b": 5.0,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "Cloud legal practice management and legal AI software for solo firms through large law and in-house teams.",
+      "how": "Combines practice management (Clio Manage, Grow) with vLex's 1B+ document legal database and AI research and drafting tools.",
+      "unique": "One platform spanning the business and practice of law after the USD 1B vLex deal; passed USD 500M ARR.",
+      "why_funded": "Round closed with the vLex acquisition to build a unified platform for the business and practice of law; ARR later passed USD 500M.",
+      "urls": [
+        "https://www.clio.com/about/press/clio-completes-landmark-1b-vlex-acquisition-series-g-5b-valuation/",
+        "https://www.lawnext.com/2025/11/clio-completes-historic-1-billion-vlex-acquisition-announces-500-million-series-g-at-5-billion-valuation-plus-exclusive-interview-with-ceo-and-cfo.html",
+        "https://www.clio.com/blog/clio-500-million-arr/"
+      ],
+      "claim_id": "CLM-0403",
+      "source_ids": [
+        "SRC-0642",
+        "SRC-0643",
+        "SRC-0644"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_23",
+    "b1_24",
+    "b1_25",
+    "b1_26",
+    "b1_27"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_11",
+    "c_12"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "immigration",
+      "visa",
+      "petition",
+      "law firm"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "LegalOS",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "The AI-Native Immigration Law Firm",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "legal technology: USD 32.875B used (median of 4); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 10.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task legal_review_drafting: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Clio (adjacent): USD 500M Series G (round size) at USD 5B valuation, Nov 2025, led by NEA with TCV, Goldman Sachs AM, Sixth Street Growth and JMI; plus USD 350M debt facility; closed alongside USD 1B vLex acquisition"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6; point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.9,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.5,
+    "judgments_one_notch_worse": 84.2
+  },
+  "founder_fit": {
+    "score": 54.5,
+    "basis": "category prior LEG with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0333",
+    "CLM-0402",
+    "CLM-0403",
+    "CLM-0457",
+    "CLM-0458",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0461",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0518",
+    "CLM-0519"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0403",
+    "SRC-0404",
+    "SRC-0405",
+    "SRC-0406",
+    "SRC-0638",
+    "SRC-0639",
+    "SRC-0640",
+    "SRC-0641",
+    "SRC-0642",
+    "SRC-0643",
+    "SRC-0644",
+    "SRC-0771",
+    "SRC-0772",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0775",
+    "SRC-0783",
+    "SRC-0818",
+    "SRC-0819"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 42
+}

@@ -1,0 +1,338 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-065",
+  "title": "ObsTrim",
+  "name": "Observability cost reduction agent",
+  "upgrades": "MI-077",
+  "buyer": "Platform teams with large observability bills",
+  "agent_does": "finds unused metrics, logs and traces, proposes sampling and retention changes and tracks savings",
+  "human_gate": "the platform lead approves",
+  "revolution": "Telemetry spend tracks value instead of growing by default.",
+  "biggest_risk": "Vendors cut prices",
+  "price_usd_month": 2000,
+  "themes": [
+    "it_operations"
+  ],
+  "task_type": "it_incident_response",
+  "keywords": [
+    "observability",
+    "logs",
+    "cost",
+    "telemetry"
+  ],
+  "fields": {
+    "scope": "point",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "monthly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "observability vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "dataobs",
+    "name": "Data observability",
+    "median": 2.9,
+    "min": 1.927,
+    "max": 3.15,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 11.6,
+    "conservative": false,
+    "size_used": 2.9,
+    "cagr_used": 11.6,
+    "estimates": [
+      {
+        "publisher": "SNS Insider",
+        "size_usd_b": 2.9,
+        "cagr_pct": 11.6,
+        "url": "https://www.snsinsider.com/reports/data-observability-market-6375",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 3.15,
+        "cagr_pct": 11.42,
+        "url": "https://www.mordorintelligence.com/industry-reports/data-observability-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Spherical Insights",
+        "size_usd_b": 1.927,
+        "cagr_pct": 15.44,
+        "url": "https://www.sphericalinsights.com/reports/data-observability-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "finops"
+  ],
+  "labor": [],
+  "occupations": [
+    "151244"
+  ],
+  "analogs": [
+    {
+      "key": "dash0",
+      "company": "Dash0 and Observe (observability)",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "Dash0 USD 110M at USD 1B (Mar 2026); Snowflake agreed to pay about USD 1B for Observe (Jan 2026).",
+      "val_b": 1.0,
+      "exit": true,
+      "as_of": "2026-03",
+      "does": "Observability platforms (Dash0 OpenTelemetry-native; Observe data-lake based).",
+      "how": "Telemetry storage and analysis at lower cost.",
+      "unique": "Cheaper, newer architectures than the incumbents.",
+      "why_funded": "Observability bills are large; Snowflake agreed to pay about USD 1B for Observe.",
+      "urls": [
+        "https://bronto.io/resources/articles/ai-sre-landscape-2026-66-tools-evaluated"
+      ],
+      "claim_id": "CLM-0283",
+      "source_ids": [
+        "SRC-0299"
+      ]
+    }
+  ],
+  "predictions_support": [],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_19"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "observability",
+      "logs",
+      "cost",
+      "telemetry"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "Data observability: USD 2.9B used (median of 3); scope point"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.6% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task it_incident_response: level A (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Dash0 and Observe (observability) (adjacent): Dash0 USD 110M at USD 1B (Mar 2026); Snowflake agreed to pay about USD 1B for Observe (Jan 2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "point_scope -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.0,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 9,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.5,
+    "judgments_one_notch_worse": 79.2
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "carried over from MI-077 (category prior 'DEV' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0259",
+    "CLM-0283",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0526"
+  ],
+  "source_ids": [
+    "SRC-0247",
+    "SRC-0248",
+    "SRC-0249",
+    "SRC-0299",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0783",
+    "SRC-0826"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 121
+}

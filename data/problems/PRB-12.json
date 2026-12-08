@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-12",
+  "name": "Freight/customs document handling",
+  "who_experiences": "Forwarder/CHA ops staff",
+  "budget_owner": "Forwarder owner",
+  "buying_trigger": "Every shipment's document pack",
+  "current_workflow": "Re-typing, CargoWise/Magaya, in-house AI",
+  "why_unsolved": "Many operators build in-house; crowded tools.",
+  "model_progress_persistence": "Commoditizes.",
+  "claim_ids": [
+    "CLM-0040",
+    "CLM-0041"
+  ],
+  "source_ids": [
+    "SRC-0049",
+    "SRC-0050",
+    "SRC-0051"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-030",
+  "title": "SupportAudit Pro",
+  "name": "Fixed-fee quality audit of support agents",
+  "rewrites": "IDEA-030",
+  "buyer": "Support leaders",
+  "agent_does": "reviews AI and human conversations each month and delivers fixes",
+  "human_gate": "a lead approves",
+  "wedge_vs_analog": "Service-assisted version of SupportLens, sold as a fixed fee before software exists.",
+  "price_usd_month": 299,
+  "biggest_risk": "Services do not scale",
+  "category_market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median_size_usd_b": 2.6,
+    "min_usd_b": 2.41,
+    "max_usd_b": 4.2,
+    "median_cagr_pct": 20.8,
+    "spread_x": 1.7,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.13,
+  "analogs": [
+    {
+      "key": "decagon",
+      "company": "Decagon",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "as_of": "2026-01",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ],
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 42,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 10,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 38,
+      "share_doubled": 47
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 48,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 10,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Intryc",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Intryc is the unified quality assurance, governance, and training…",
+        "source": "YC"
+      },
+      {
+        "name": "Magpie",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "Magpie is an AI-driven platform that automates quality assessments and coaching for customer support teams, unlocking insights and enhancing performance across all support channels.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from the earlier evaluation of IDEA-030; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 6,
+      "solo_feasibility": 6,
+      "distribution": 5,
+      "unit_economics": 5,
+      "differentiation": 1,
+      "technical_feasibility": 7,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Intryc",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Intryc is the unified quality assurance, governance, and training…"
+    },
+    {
+      "name": "Magpie",
+      "cohort": "Antler 2024",
+      "one_liner": "Magpie is an AI-driven platform that automates quality assessments and coaching for customer support teams, unlocking insights and enhancing performance across all support channels."
+    }
+  ],
+  "keywords": [
+    "support",
+    "quality",
+    "audit"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.769,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0279"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0292"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 72
+}

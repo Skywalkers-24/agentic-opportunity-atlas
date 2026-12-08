@@ -1,0 +1,413 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-021",
+  "title": "KYB Agent",
+  "name": "Business onboarding and KYB agent",
+  "upgrades": "MI-041",
+  "buyer": "Onboarding teams at banks, fintechs and marketplaces",
+  "agent_does": "collects and verifies business documents, checks registries and owners, and flags risks",
+  "human_gate": "compliance approves high-risk cases",
+  "revolution": "Business onboarding drops from days to minutes with a full audit trail.",
+  "biggest_risk": "Identity vendors cover it",
+  "price_usd_month": 2000,
+  "themes": [
+    "compliance_risk",
+    "banking_payments"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "kyb",
+    "onboarding",
+    "verification",
+    "kyc"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "identity vendors (Persona, Alloy)",
+    "regulation": "KYC rules"
+  },
+  "market": {
+    "key": "idv",
+    "name": "Identity verification and KYC",
+    "median": 13.44,
+    "min": 12.85,
+    "max": 15.12,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 15.4,
+    "conservative": false,
+    "size_used": 13.44,
+    "cagr_used": 15.4,
+    "estimates": [
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 12.85,
+        "cagr_pct": 15.4,
+        "url": "https://www.emergenresearch.com/industry-report/identity-verification-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Market Research Future",
+        "size_usd_b": 15.12,
+        "cagr_pct": 12.18,
+        "url": "https://www.marketresearchfuture.com/reports/identity-verification-market/companies",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Maximize Market Research",
+        "size_usd_b": 13.44,
+        "cagr_pct": 15.4,
+        "url": "https://www.maximizemarketresearch.com/market-report/global-identity-verification-market/91493/",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "regtech"
+  ],
+  "labor": [],
+  "occupations": [
+    "131041"
+  ],
+  "analogs": [
+    {
+      "key": "persona",
+      "company": "Persona",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 200M Series D (round size) at USD 2B valuation, Apr 2025, co-led by Founders Fund and Ribbit Capital",
+      "val_b": 2.0,
+      "exit": false,
+      "as_of": "2025-04",
+      "does": "Verified identity platform that lets businesses collect, verify, manage and decide on individual and business identities.",
+      "how": "Configurable, privacy-first platform with KYC, KYB, age assurance, liveness detection and orchestration tools across 200+ countries.",
+      "unique": "Ranked first across all use cases in 2024 Gartner Critical Capabilities; detected 75M+ AI face spoof attempts.",
+      "why_funded": "Ribbit cited diverse industries and rapid adoption by OpenAI, LinkedIn and Block; customer base doubled; AI agents raise identity stakes.",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/persona-raises-200m-at-2b-valuation-to-build-the-verified-identity-layer-for-an-agentic-ai-world-302442649.html",
+        "https://siliconangle.com/2025/04/30/identity-verification-startup-persona-raises-200m-2b-valuation/",
+        "https://www.forbes.com/companies/persona"
+      ],
+      "claim_id": "CLM-0382",
+      "source_ids": [
+        "SRC-0578",
+        "SRC-0579",
+        "SRC-0580"
+      ]
+    },
+    {
+      "key": "alloy",
+      "company": "Alloy",
+      "relevance": "direct",
+      "points": 86,
+      "funding": "USD 52M Series C extension (round size) at USD 1.55B valuation, Sep 2022, led by Lightspeed and Avenir; PitchBook lists an undisclosed later-stage round dated Sep 2025, unconfirmed",
+      "val_b": 1.55,
+      "exit": false,
+      "as_of": "2022-09",
+      "does": "AI-powered identity and fraud prevention platform for banks and fintechs covering onboarding, fraud and compliance.",
+      "how": "Orchestrates 270+ data solutions with machine learning and an agentic AI Assistant that automates watchlist and compliance investigations.",
+      "unique": "Monitors risk across the full customer lifecycle, not only onboarding; used by 900+ financial institutions and fintechs.",
+      "why_funded": "Lightspeed and Avenir deepened investment after rapid global expansion; funds address global demand for fraud prevention tools.",
+      "urls": [
+        "https://www.alloy.com/about/press/alloy-raises-52-million-in-additional-funding-to-accelerate-growth-and-global-expansion",
+        "https://www.alloy.com/about/press/alloy-h1-momentum",
+        "https://pitchbook.com/profiles/company/122771-08"
+      ],
+      "claim_id": "CLM-0383",
+      "source_ids": [
+        "SRC-0581",
+        "SRC-0582",
+        "SRC-0583"
+      ]
+    },
+    {
+      "key": "socure",
+      "company": "Socure",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 156M strategic growth investment (primary plus employee tender; a Series E extension per Reuters) at USD 5.2B valuation, Aug 2026, led by Summit Partners with Goldman Sachs Alternatives, Wells Fargo and Docusign; acquired Fravity",
+      "val_b": 5.2,
+      "exit": false,
+      "as_of": "2026-08",
+      "does": "Identity verification and fraud prevention platform, RiskOS, providing identity and risk intelligence to businesses.",
+      "how": "Adding Fravity's first-party agent-building tools natively into its RiskOS platform to automate fraud, risk and compliance operations.",
+      "unique": "Pairs identity and risk intelligence with agentic fraud operations through the Fravity acquisition.",
+      "why_funded": "Funding supports global expansion and Fravity integration; company reported USD 42.7M Q3 2026 new bookings and a doubled customer count.",
+      "urls": [
+        "https://www.socure.com/news-and-press/strategic-growth-investment-fravity-acquisition",
+        "https://telecom.economictimes.indiatimes.com/news/internet/socure-valued-at-5-2-billion-in-latest-funding-buys-fravity/133581376",
+        "https://finance.yahoo.com/technology/ai/articles/socure-q3-2026-results-platform-130000339.html"
+      ],
+      "claim_id": "CLM-0389",
+      "source_ids": [
+        "SRC-0598",
+        "SRC-0599",
+        "SRC-0600"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_25",
+    "b1_26",
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "kyb",
+      "onboarding",
+      "verification",
+      "kyc"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Identity verification and KYC: USD 13.44B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 15.4% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Persona (direct): USD 200M Series D (round size) at USD 2B valuation, Apr 2025, co-led by Founders Fund and Ribbit Capital"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.1,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.8,
+    "judgments_one_notch_worse": 81.5
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "carried over from MI-041 (category prior 'FIN' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0254",
+    "CLM-0382",
+    "CLM-0383",
+    "CLM-0389",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0232",
+    "SRC-0233",
+    "SRC-0234",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0578",
+    "SRC-0579",
+    "SRC-0580",
+    "SRC-0581",
+    "SRC-0582",
+    "SRC-0583",
+    "SRC-0598",
+    "SRC-0599",
+    "SRC-0600",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 88
+}

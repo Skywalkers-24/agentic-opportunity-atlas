@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-024",
+  "title": "FeedFixer",
+  "name": "Repair for partner file feeds",
+  "rewrites": "IDEA-024",
+  "buyer": "Integration teams at B2B software companies",
+  "agent_does": "detects schema drift in partner CSV or SFTP files, proposes a mapping and emails the partner a fix list",
+  "human_gate": "customer success approves",
+  "wedge_vs_analog": "Reducto raised USD 108M for document parsing. Recurring partner feeds are the structured cousin.",
+  "price_usd_month": 249,
+  "biggest_risk": "Importer vendors cover onboarding",
+  "category_market": {
+    "key": "idp",
+    "name": "Intelligent document processing",
+    "median_size_usd_b": 2.88,
+    "min_usd_b": 2.66,
+    "max_usd_b": 3.0,
+    "median_cagr_pct": 23.94,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 3.0,
+        "cagr_pct": 33.8,
+        "url": "https://www.grandviewresearch.com/industry-analysis/intelligent-document-processing-market-report"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.88,
+        "cagr_pct": 23.94,
+        "url": "https://www.gminsights.com/industry-analysis/intelligent-document-processing-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 2.66,
+        "cagr_pct": 17.75,
+        "url": "https://straitsresearch.com/report/intelligent-document-processing-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.144,
+  "analogs": [
+    {
+      "key": "reducto",
+      "company": "Reducto",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 75M Series B (a16z), USD 108M total, Oct 2025.",
+      "val_b": null,
+      "as_of": "2025-10",
+      "does": "AI document parsing and extraction.",
+      "how": "Turns messy documents into structured data for AI systems.",
+      "unique": "Accuracy-focused parsing used by AI startups and enterprises.",
+      "why_funded": "Every AI workflow starts with a document.",
+      "claim_id": "CLM-0299",
+      "source_ids": [
+        "SRC-0323"
+      ],
+      "urls": [
+        "https://reducto.ai/blog/reducto-series-b-funding"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 32,
+    "size": 6,
+    "growth": 12,
+    "analog_proof": 4,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 28,
+      "share_doubled": 37
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 58,
+    "by_part": {
+      "size": 19,
+      "growth": 3,
+      "analog_proof": 16,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": null,
+    "basis": "carried over from the earlier evaluation of IDEA-024; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": null,
+      "budget_payment": null,
+      "solo_feasibility": 7,
+      "distribution": null,
+      "unit_economics": 7,
+      "differentiation": 4,
+      "technical_feasibility": 8,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "import",
+    "csv",
+    "file",
+    "data mapping"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 33468,
+  "share_of_serviceable_for_100m_arr": 0.694,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0239",
+    "CLM-0299"
+  ],
+  "source_ids": [
+    "SRC-0188",
+    "SRC-0189",
+    "SRC-0190",
+    "SRC-0323"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 94
+}

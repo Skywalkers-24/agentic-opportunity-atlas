@@ -1,0 +1,167 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-038",
+  "title": "SpendCop",
+  "name": "Expense and card-policy audit agent",
+  "rewrites": null,
+  "buyer": "Finance teams",
+  "agent_does": "checks receipts against policy, flags misuse and drafts follow-ups",
+  "human_gate": "finance approves actions",
+  "wedge_vs_analog": "Ramp (USD 44B) proves spend-control demand; SpendCop targets policy review on top of existing cards.",
+  "price_usd_month": 149,
+  "biggest_risk": "Card issuers do this natively",
+  "category_market": {
+    "key": "ap",
+    "name": "Accounts payable automation",
+    "median_size_usd_b": 5.7,
+    "min_usd_b": 5.42,
+    "max_usd_b": 6.17,
+    "median_cagr_pct": 14.0,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 6.17,
+        "cagr_pct": 12.44,
+        "url": "https://www.mordorintelligence.com/industry-reports/ap-automation-market"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "size_usd_b": 5.42,
+        "cagr_pct": 21.6,
+        "url": "https://www.thebusinessresearchcompany.com/report/accounts-payable-automation-global-market-report"
+      },
+      {
+        "publisher": "Custom Market Insights",
+        "size_usd_b": 5.7,
+        "cagr_pct": 14.0,
+        "url": "https://www.custommarketinsights.com/press-releases/accounts-payable-automation-apa-market-size/"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.285,
+  "analogs": [
+    {
+      "key": "ramp",
+      "company": "Ramp",
+      "relevance": "direct",
+      "points": 20,
+      "funding": "USD 750M at USD 44B valuation, Jun 2026, led by Iconiq, GIC and Ontario Teachers'.",
+      "val_b": 44.0,
+      "as_of": "2026-06",
+      "does": "Corporate cards and spend management with automated controls.",
+      "how": "Software layer over card spend that auto-categorises, enforces policy and closes books faster.",
+      "unique": "Finance automation sold on savings; expanded from cards into procurement and bill pay.",
+      "why_funded": "Large, recurring finance-ops spend with measurable savings.",
+      "claim_id": "CLM-0276",
+      "source_ids": [
+        "SRC-0289"
+      ],
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/ramp-raises-series-f-44-120000632.html"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 54,
+    "size": 11,
+    "growth": 9,
+    "analog_proof": 20,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 49,
+      "share_doubled": 59
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 36,
+    "by_part": {
+      "size": 14,
+      "growth": 6,
+      "analog_proof": 0,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "ai_share": 0.0,
+    "peers": [
+      {
+        "name": "Versa",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Smart receipts for your business spend",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior 'FIN' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 6,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "expense",
+    "receipt",
+    "policy",
+    "spend"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 55929,
+  "share_of_serviceable_for_100m_arr": 0.351,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0234",
+    "CLM-0276"
+  ],
+  "source_ids": [
+    "SRC-0171",
+    "SRC-0172",
+    "SRC-0173",
+    "SRC-0289"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "FIN",
+  "market_rank": 26
+}

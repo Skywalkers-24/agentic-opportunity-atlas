@@ -1,0 +1,445 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-100",
+  "title": "RCM Delivery AI",
+  "name": "AI-native revenue cycle services run from India",
+  "upgrades": null,
+  "buyer": "US hospitals and physician groups that outsource billing",
+  "agent_does": "delivers coding, billing, denials and AR follow-up as an outcome-priced service where agents do the work and Indian specialists review",
+  "human_gate": "specialists review every exception",
+  "revolution": "Services-as-software: the outsourcing budget, not the software budget, pays for agents.",
+  "biggest_risk": "Incumbent outsourcers add AI",
+  "price_usd_month": 25000,
+  "themes": [
+    "healthcare_admin",
+    "services_as_software",
+    "india"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "revenue cycle",
+    "billing",
+    "outsourcing",
+    "medical billing"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "R1, large RCM outsourcers",
+    "regulation": "HIPAA; offshore data rules"
+  },
+  "market": {
+    "key": "healthcare_bpo",
+    "name": "healthcare BPO or healthcare outsourcing",
+    "median": 402.225,
+    "min": 34.9,
+    "max": 421.24,
+    "n": 4,
+    "spread_x": 12.1,
+    "cagr_median": 8.65,
+    "conservative": false,
+    "size_used": 402.225,
+    "cagr_used": 8.65,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 396.8,
+        "cagr_pct": 7.5,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/healthcare-bpo-market-114306"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2025,
+        "size_usd_b": 421.24,
+        "cagr_pct": 9.8,
+        "forecast_period": "2026-2031",
+        "url": "https://www.marketsandmarkets.com/Market-Reports/healthcare-outsourcing-bpo-market-472.html"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 407.65,
+        "cagr_pct": 10.12,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/de/industry-reports/global-healthcare-bpo-market-industry"
+      },
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 34.9,
+        "cagr_pct": 6.84,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/healthcare-bpo-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "rcm"
+  ],
+  "labor": [],
+  "occupations": [
+    "433021",
+    "292072"
+  ],
+  "analogs": [
+    {
+      "key": "r1_rcm",
+      "company": "R1 RCM",
+      "relevance": "direct",
+      "points": 96,
+      "funding": "Take-private by TowerBrook and CD&R at USD 14.30 per share, enterprise value about USD 8.9B; agreed Aug 1, 2024, completed Nov 19, 2024",
+      "val_b": 8.9,
+      "exit": true,
+      "as_of": "2024-11",
+      "does": "Technology-driven revenue cycle solutions that improve patient experience and financial performance for healthcare providers.",
+      "how": "Provides revenue cycle and billing services to hospitals, using intelligent automation and generative AI in revenue management.",
+      "unique": "CEO cited unmatched scale and technology; aims to be the automation platform of choice for providers.",
+      "why_funded": "TowerBrook plans to keep investing in core operations and build R1 into a leader in intelligent automation and generative AI.",
+      "urls": [
+        "https://www.towerbrook.com/r1-rcm-to-be-acquired-by-towerbrook-and-cdr-for-8-9-billion/",
+        "https://ir.r1rcm.com/news/news-details/2024/R1-RCM-to-be-Acquired-by-TowerBrook-and-CDR-for-8.9-Billion/default.aspx",
+        "https://www.beckershospitalreview.com/finance/r1-rcm-goes-private/"
+      ],
+      "claim_id": "CLM-0373",
+      "source_ids": [
+        "SRC-0552",
+        "SRC-0553",
+        "SRC-0554"
+      ]
+    },
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "b2_20",
+    "b2_22",
+    "b2_23",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_33",
+    "b1_37",
+    "b2_21",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 1,
+    "yc_late": 4,
+    "antler": 0,
+    "recent": 4,
+    "rate_multiple": 2.91,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.36,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "revenue cycle",
+      "billing",
+      "outsourcing",
+      "medical billing"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Altair Health",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Stripe for medical billing",
+        "source": "YC"
+      },
+      {
+        "name": "Overdrive Health",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI-Native Medical Billing Services",
+        "source": "YC"
+      },
+      {
+        "name": "Taiga",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Autonomous medical billing",
+        "source": "YC"
+      },
+      {
+        "name": "Substrate",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Artificial Intelligence for your medical billing team",
+        "source": "YC"
+      },
+      {
+        "name": "Quill Bills",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-Powered Medical Billing",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "healthcare BPO or healthcare outsourcing: USD 402.225B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 8.65% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 6 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "5 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 95,
+      "abstained": false,
+      "evidence": "2.91x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "R1 RCM (direct): Take-private by TowerBrook and CD&R at USD 14.30 per share, enterprise value about USD 8.9B; agreed Aug 1, 2024, completed Nov 19, 2024"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "4 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 92.6,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 92.0,
+    "judgments_one_notch_worse": 86.1
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior HC with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0322",
+    "CLM-0373",
+    "CLM-0290",
+    "CLM-0469",
+    "CLM-0492",
+    "CLM-0494",
+    "CLM-0495",
+    "CLM-0507",
+    "CLM-0467",
+    "CLM-0470",
+    "CLM-0493",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0359",
+    "SRC-0360",
+    "SRC-0361",
+    "SRC-0362",
+    "SRC-0552",
+    "SRC-0553",
+    "SRC-0554",
+    "SRC-0780",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0803",
+    "SRC-0804",
+    "SRC-0805",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 4
+}

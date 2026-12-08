@@ -1,0 +1,491 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-026",
+  "title": "BankService AI",
+  "name": "Customer service agent for regulated banking",
+  "upgrades": "MI-064",
+  "buyer": "Service leaders at banks and credit unions",
+  "agent_does": "resolves account, card and payment queries end to end with policy checks, and escalates disputes with a summary",
+  "human_gate": "limits set by compliance",
+  "revolution": "Banks offer instant service without growing the call centre.",
+  "biggest_risk": "Horizontal agents add banking packs",
+  "price_usd_month": 8000,
+  "themes": [
+    "customer_service",
+    "banking_payments"
+  ],
+  "task_type": "customer_support",
+  "keywords": [
+    "bank",
+    "customer service",
+    "support",
+    "credit union"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "core banking and contact-centre platforms",
+    "regulation": "consumer protection rules"
+  },
+  "market": {
+    "key": "contact",
+    "name": "Contact-centre AI",
+    "median": 2.6,
+    "min": 2.41,
+    "max": 4.2,
+    "n": 3,
+    "spread_x": 1.7,
+    "cagr_median": 20.8,
+    "conservative": false,
+    "size_used": 2.6,
+    "cagr_used": 20.8,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 2.41,
+        "cagr_pct": 20.8,
+        "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 2.6,
+        "cagr_pct": 17.0,
+        "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 4.2,
+        "cagr_pct": 20.95,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_bfsi"
+  ],
+  "labor": [
+    {
+      "soc": "434051",
+      "title": "Customer service representatives",
+      "employment": 2900000,
+      "median_pay": 45760,
+      "wage_bill_usd_b": 132.7
+    }
+  ],
+  "occupations": [
+    "434051"
+  ],
+  "analogs": [
+    {
+      "key": "sierra",
+      "company": "Sierra",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 950M at USD 15.8B, May 2026.",
+      "val_b": 15.8,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI customer-service agents for large brands (Bret Taylor).",
+      "how": "Agents that resolve support cases using company policy and systems.",
+      "unique": "Outcome-style customer-service agents rather than chatbots.",
+      "why_funded": "Support is a large cost centre and the agent replaces handled cases.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0278",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    },
+    {
+      "key": "decagon",
+      "company": "Decagon",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Valuation USD 4.5B, Jan 2026 (Bloomberg via O-mega).",
+      "val_b": 4.5,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI customer-support agents; closest rival to Sierra.",
+      "how": "Agents that resolve tickets inside the helpdesk.",
+      "unique": "Tripled its valuation in under six months.",
+      "why_funded": "Same support-cost thesis as Sierra, sold to fast-growing software and consumer companies.",
+      "urls": [
+        "https://o-mega.ai/articles/ai-customer-support-agents-sierra-vs-decagon-2026"
+      ],
+      "claim_id": "CLM-0279",
+      "source_ids": [
+        "SRC-0292"
+      ]
+    },
+    {
+      "key": "parloa",
+      "company": "Parloa",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 350M Series D at USD 3B valuation, 15 Jan 2026, led by General Catalyst; USD 1B eight months earlier.",
+      "val_b": 3.0,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI agents for enterprise customer service, voice first.",
+      "how": "An agent management platform that builds, tests and runs conversational agents across phone and chat.",
+      "unique": "Tripled its valuation in eight months; partnerships with SAP, Microsoft, OpenAI, Five9 and Epic.",
+      "why_funded": "Enterprises want conversational agents that handle service calls end to end; led by General Catalyst.",
+      "urls": [
+        "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/",
+        "https://siliconangle.com/2026/01/15/parloa-raises-350m-make-enterprise-customer-experience-fully-conversational"
+      ],
+      "claim_id": "CLM-0431",
+      "source_ids": [
+        "SRC-0742",
+        "SRC-0743"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_01",
+    "b1_02",
+    "b1_40",
+    "b2_23",
+    "b2_24",
+    "b2_25"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_01",
+    "c_23"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 9,
+    "yc_early": 5,
+    "yc_late": 4,
+    "antler": 1,
+    "recent": 5,
+    "rate_multiple": 0.58,
+    "early_per_batch": 0.62,
+    "late_per_batch": 0.36,
+    "active_share": 0.78,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "bank",
+      "customer service",
+      "support",
+      "credit union"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Calltree",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Enterprise-grade AI support reps for call centers",
+        "source": "YC"
+      },
+      {
+        "name": "Open",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Enterprise AI customer support",
+        "source": "YC"
+      },
+      {
+        "name": "Parahelp",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Build an AI support agent that securely uses all your tools",
+        "source": "YC"
+      },
+      {
+        "name": "Rulebase",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "AI customer operations for regulated industries.",
+        "source": "YC"
+      },
+      {
+        "name": "Ariglad",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "Knowledge base maintenance on auto-pilot",
+        "source": "YC"
+      },
+      {
+        "name": "Letterbook",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-native customer support platform",
+        "source": "YC"
+      },
+      {
+        "name": "Atlas",
+        "cohort": "Winter 2022",
+        "status": "Inactive",
+        "one_liner": "Modern customer support platform replacement for Intercom and Zendesk",
+        "source": "YC"
+      },
+      {
+        "name": "Nara",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Answer 70% of your support and sales questions. Instantly",
+        "source": "YC"
+      },
+      {
+        "name": "Chatwoot",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "The modern, open source, self-hosted AI customer support platform",
+        "source": "YC"
+      },
+      {
+        "name": "Vero Technologies",
+        "cohort": "Antler 2021",
+        "status": "unknown",
+        "one_liner": "Vero gives banks, captives, and specialty lenders the technology and operational support to scale floor plan portfolios, cut risk, and deliver a modern dealer experience.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "Contact-centre AI: USD 2.6B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "US wage bill USD 132.7B (BLS via snippets)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 20.8% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "6 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task customer_support: level B, counter-evidence (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "9 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.58x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Sierra (adjacent): USD 950M at USD 15.8B, May 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "5 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 89.2,
+    "min": 62,
+    "n_scored": 20,
+    "n_abstained": 0,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.9,
+    "judgments_one_notch_worse": 82.8
+  },
+  "founder_fit": {
+    "score": 50.0,
+    "basis": "carried over from MI-064 (category prior 'CX' (agent judgment) with the crowding rule applied (9 look-alikes, penalty 2))"
+  },
+  "claim_ids": [
+    "CLM-0238",
+    "CLM-0278",
+    "CLM-0279",
+    "CLM-0431",
+    "CLM-0437",
+    "CLM-0438",
+    "CLM-0472",
+    "CLM-0495",
+    "CLM-0496",
+    "CLM-0497",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0508",
+    "CLM-0530",
+    "CLM-0539"
+  ],
+  "source_ids": [
+    "SRC-0185",
+    "SRC-0186",
+    "SRC-0187",
+    "SRC-0292",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0742",
+    "SRC-0743",
+    "SRC-0751",
+    "SRC-0752",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0805",
+    "SRC-0806",
+    "SRC-0807",
+    "SRC-0808",
+    "SRC-0830",
+    "SRC-0840",
+    "SRC-0841"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 67
+}

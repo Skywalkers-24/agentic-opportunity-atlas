@@ -1,0 +1,23 @@
+# Limitations and unfinished research
+
+- Non-YC coverage: only Antler enumerated (1085 of '1,800+' claimed; HTML exposes 21 pages). Peak XV, Blume and 100X.VC portfolio URLs returned 404, and Blume's sector pages answer scripts with a Cloudflare challenge (respected, not bypassed). Indian investors, other accelerators, specialist funds and bootstrapped companies remain unenumerated.
+- Funding: 8 sourced funding events for competitors/acquisition cases only; the 300 enriched YC companies still have funding null with missing_reason.
+- Option C spike (Kpow Community Edition hands-on) NOT run: CE requires requesting a licence key (account registration), which is not authorised. Comparison relies on vendor docs/pricing pages.
+- YC 'B2B' classification uses YC's own industry label; B2B companies labelled Fintech/Healthcare/Industrials are undercounted (806 in-window non-B2B-labelled companies excluded).
+- Cluster classification of YC companies is keyword-based agent inference; 268 B2B records unclassified.
+- Most competitor/pricing evidence is search-snippet level (112 snippet_only vs 42 opened sources).
+- No buyer interviews, payment tests, or hands-on product tests were performed.
+- Market sizes: only the top-3 have bottom-up sizing, built on one sourced base each plus labelled assumptions; other 27 dossiers state required inputs only.
+- Rilo primary announcement blocked (HTTP 402); deal structure relies on TechCrunch.
+- Five acquisition cases remain 'unverified' (single secondary or snippet source).
+- Persona evaluations are rule-derived from one model's dimension scores: correlated, not independent.
+- Dimension scores are one agent's judgments against rubric anchors; persona scores are derived mechanically from them, so persona agreement adds no independent confidence.
+- Top-10 'five competitors inspected' is met only as 'named with a source' for most ideas. Competitor pages opened in full: Kpow (article + pricing), Conduktor, Langfuse, pganalyze, Datadog pricing, Vyapar TaxOne; no competitor product was used hands-on.
+- All five technical tests used synthetic data designed by the same author as the code under test (Squawk used real cal.com migrations). Real-world performance is untested.
+- The 100 agentic ideas were scored by the author against the rubric. About 30 near the top were red-teamed with targeted searches (mostly search snippets); the rest rely on the crowding rule only.
+- The crowding rule matches keywords against two directories (YC Winter 2024 to Fall 2026 B2B, Antler). It misses older companies, incumbents and most Indian startups, and can include loose matches.
+- No LLM step in any agent was tested, because no model API key was authorised.
+- Original-study tracing for top-10 claims: LangChain survey methodology read (vendor-run, self-selected, Nov to Dec 2025); Transport Intelligence report (paywalled) not accessed; DPDP Rules text not opened directly (government answer and law-firm snippets only).
+- The yc-oss dataset is a community mirror; YC's own directory requires JavaScript and was not scraped.
+- FX: INR↔USD conversions are planning assumptions (₹85/US$), not sourced dated rates.
+- The dashboard is local only and has no background research worker; it shows committed data.

@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-015",
+  "name": "Freight document-pack discrepancy checker for Indian CHAs",
+  "proposition": "For Indian customs brokers/forwarders, before filing, this tool cross-checks invoice, packing list, B/L and certificate of origin and flags mismatches, replacing manual comparison.",
+  "cluster": "PRB-12",
+  "status": "hypothesis",
+  "decision": "watch",
+  "buyer": "CHAs/forwarders (10 to 200 staff)",
+  "price_hypothesis": "₹3,000 to 10,000/month",
+  "recurring_founder_hours_week": 5,
+  "operating_cost_month_inr": 5000,
+  "biggest_risk": "In-house builds and many vendors",
+  "dimension_scores": {
+    "pain_urgency": 6,
+    "budget_payment": 4,
+    "solo_feasibility": 5,
+    "distribution": 3,
+    "unit_economics": 5,
+    "differentiation": 0,
+    "technical_feasibility": 6,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 43.5,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      43.5,
+      43.5
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "fail",
+    "part_time_operable": "unknown",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "fail"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": "reachable_channel, workflow_advantage",
+  "claim_ids": [
+    "CLM-0040",
+    "CLM-0041",
+    "CLM-0085"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0049",
+    "SRC-0050",
+    "SRC-0051",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For Indian customs brokers/forwarders, before filing, this tool cross-checks invoice, packing list, B/L and certificate of origin and flags mismatches, replacing manual comparison.",
+      "buyer": "CHAs/forwarders (10 to 200 staff)",
+      "daily_user": "Documentation executive",
+      "budget_owner": "Owner",
+      "sector_cluster": "PRB-12",
+      "geography": "India",
+      "buying_trigger": "Each shipment"
+    },
+    "02_problem_evidence": [
+      "CLM-0040 [third_party_reported/low] Freight forwarders: 23 of 32 mapped AI use cases built in-house (TI 2026 via Shipthis)",
+      "CLM-0041 [observed/medium] Freight document AI: multiple document checkers listed; vendors pitching widely",
+      "CLM-0085 [observed/medium] Freight document-pack discrepancy checker for Indian CHAs: 9 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Manifold Freight (YC Winter 2024); Forge (YC Winter 2024); Lighthouz AI (YC Summer 2024); Cartage (YC Summer 2024); transload (YC Spring 2026); Alchemize (YC Spring 2026); Peer (YC Summer 2026); Ekho Labs (YC Summer 2026)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Each shipment. Dependencies that could invalidate: In-house builds and many vendors",
+    "04_wedge": {
+      "initial_wedge": "Upload pack → discrepancy report",
+      "first_sellable_outcome": "Upload pack → discrepancy report",
+      "mvp_exclusions": "No customs filing",
+      "prototype_scope": "~150 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "security questionnaire, DPA, SOC 2/ISO roadmap (enterprise only)"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Fillindo",
+          "note": "trade docs → declarations"
+        },
+        {
+          "name": "FluentMinds",
+          "note": "BOL/invoice automation"
+        },
+        {
+          "name": "CargoEZ / Magaya",
+          "note": "forwarding software"
+        },
+        {
+          "name": "In-house builds",
+          "note": "23/32 use cases in-house (TI via Shipthis)"
+        },
+        {
+          "name": "Manifold Freight",
+          "note": "look-alike in YC Winter 2024: Aggregating Spot Freight Opportunities for Carriers"
+        },
+        {
+          "name": "Forge",
+          "note": "look-alike in YC Winter 2024: AI native freight forwarder and customs broker"
+        },
+        {
+          "name": "Lighthouz AI",
+          "note": "look-alike in YC Summer 2024: Freight bill audits, AP, AR automation for freight brokers with…"
+        },
+        {
+          "name": "Cartage",
+          "note": "look-alike in YC Summer 2024: Autonomous freight coordination"
+        },
+        {
+          "name": "transload",
+          "note": "look-alike in YC Spring 2026: Measure freight with security cameras"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 0/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "LLM extraction; deterministic comparison.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 150,
+      "recurring_founder_hours_week": 5,
+      "operating_cost_month_inr": 5000,
+      "weeks_at_12h": 12.5,
+      "weeks_at_5h": 30.0,
+      "weeks_at_20h": 7.5
+    },
+    "08_economics": {
+      "price_hypothesis": "₹3,000 to 10,000/month",
+      "price_usd_month_planning": 70,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 15,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 150,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "25 to 38 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $70/month that is ~119048 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Logistics platforms (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "In-house builds and many vendors",
+      "falsification_experiment_2_4_weeks": "Pass if 2 CHAs share 20 packs and 1 pays"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Pass if 2 CHAs share 20 packs and 1 pays",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 6,
+        "budget_payment": 4,
+        "solo_feasibility": 5,
+        "distribution": 3,
+        "unit_economics": 5,
+        "differentiation": 0,
+        "technical_feasibility": 6,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-015",
+        "name": "Freight document-pack discrepancy checker for Indian CHAs",
+        "score": 43.5,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          43.5,
+          43.5
+        ],
+        "official": true,
+        "band": "D",
+        "gates_failed": [
+          "reachable_channel",
+          "workflow_advantage"
+        ],
+        "gates_unknown": [
+          "part_time_operable"
+        ],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 9,
+        "rank": 124
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "fail",
+        "part_time_operable": "unknown",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "fail"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "crowding_rule",
+      "dimension": "differentiation",
+      "old": 2,
+      "new": 0,
+      "claim_ref": "k_crowd_IDEA-015",
+      "rationale": "9 look-alike companies in YC/Antler directories (rule: 3 to 5 lowers by 1, 6 or more by 2).",
+      "at": "2026-11-21T17:25:20Z"
+    }
+  ],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [
+    {
+      "name": "Manifold Freight",
+      "cohort": "YC Winter 2024",
+      "status": "Active",
+      "one_liner": "Aggregating Spot Freight Opportunities for Carriers"
+    },
+    {
+      "name": "Forge",
+      "cohort": "YC Winter 2024",
+      "status": "Active",
+      "one_liner": "AI native freight forwarder and customs broker"
+    },
+    {
+      "name": "Lighthouz AI",
+      "cohort": "YC Summer 2024",
+      "status": "Active",
+      "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…"
+    },
+    {
+      "name": "Cartage",
+      "cohort": "YC Summer 2024",
+      "status": "Active",
+      "one_liner": "Autonomous freight coordination"
+    },
+    {
+      "name": "transload",
+      "cohort": "YC Spring 2026",
+      "status": "Active",
+      "one_liner": "Measure freight with security cameras"
+    },
+    {
+      "name": "Alchemize",
+      "cohort": "YC Spring 2026",
+      "status": "Active",
+      "one_liner": "Building AI Native Customs Brokerages"
+    },
+    {
+      "name": "Peer",
+      "cohort": "YC Summer 2026",
+      "status": "Active",
+      "one_liner": "AI-native freight brokerage"
+    },
+    {
+      "name": "Ekho Labs",
+      "cohort": "YC Summer 2026",
+      "status": "Active",
+      "one_liner": "World Model for Freight"
+    },
+    {
+      "name": "Navigare",
+      "cohort": "Antler 2023",
+      "status": "unknown",
+      "one_liner": "Optimising international trade and logistics processes through uncomplicated document flow."
+    }
+  ],
+  "lookalike_count": 9,
+  "keywords": [
+    "freight",
+    "customs",
+    "document",
+    "logistics"
+  ],
+  "flags": {
+    "enterprise_sales": true,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

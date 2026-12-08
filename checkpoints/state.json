@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "phase": "v3_panel",
+  "status": "done",
+  "updated_at": "2026-11-22T10:28:29Z",
+  "research_as_of": "2026-11-21",
+  "counts": {
+    "sources": 841,
+    "claims": 539,
+    "acquisitions": 18,
+    "discovery": 1258,
+    "companies_enriched": 300,
+    "problems": 15,
+    "ideas": 130,
+    "evaluations": 711,
+    "rejected": 34
+  },
+  "next_action": "41 of 131 ideas at panel 90+. Next: buyer conversations for the top 10 (needs approval), or more distinct candidates against the same rubric.",
+  "queue": [
+    "Buyer interviews need approval",
+    "Labor judge needs BLS job counts (blocked for scripts)"
+  ]
+}

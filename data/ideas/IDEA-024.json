@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-024",
+  "name": "Partner file-feed failure triage for B2B SaaS",
+  "proposition": "For B2B SaaS teams receiving customer data via SFTP/S3 files, this tool detects missing, late or malformed files and sends partners fix instructions.",
+  "cluster": "PRB-02",
+  "status": "watchlist",
+  "decision": "watch",
+  "buyer": "B2B SaaS integration/onboarding teams",
+  "price_hypothesis": "$199 to 499/month",
+  "recurring_founder_hours_week": 4,
+  "operating_cost_month_inr": 3000,
+  "biggest_risk": "Pain not evidenced in this run",
+  "dimension_scores": {
+    "pain_urgency": null,
+    "budget_payment": null,
+    "solo_feasibility": 7,
+    "distribution": null,
+    "unit_economics": 7,
+    "differentiation": 4,
+    "technical_feasibility": 8,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": null,
+    "known_weight_coverage": 0.5,
+    "partial_range": [
+      32.0,
+      82.0
+    ],
+    "official": false
+  },
+  "gates": {
+    "paying_b2b_buyer": "unknown",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "unknown",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "pass"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0094"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0079"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For B2B SaaS teams receiving customer data via SFTP/S3 files, this tool detects missing, late or malformed files and sends partners fix instructions.",
+      "buyer": "B2B SaaS integration/onboarding teams",
+      "daily_user": "Integration engineer",
+      "budget_owner": "VP Eng / CS",
+      "sector_cluster": "PRB-02",
+      "geography": "Global",
+      "buying_trigger": "Customer feed breaks"
+    },
+    "02_problem_evidence": [
+      "CLM-0094 [observed/medium] Partner file-feed failure triage for B2B SaaS: 0 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: Customer feed breaks. Dependencies that could invalidate: Pain not evidenced in this run",
+    "04_wedge": {
+      "initial_wedge": "File watcher + schema diff + partner notice",
+      "first_sellable_outcome": "File watcher + schema diff + partner notice",
+      "mvp_exclusions": "No MFT server",
+      "prototype_scope": "~140 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "MFT vendors (GoAnywhere, Cleo)",
+          "note": "file transfer"
+        },
+        {
+          "name": "Flatfile / OneSchema",
+          "note": "imports"
+        },
+        {
+          "name": "Monte Carlo",
+          "note": "data observability"
+        },
+        {
+          "name": "Scripts",
+          "note": "default"
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 4/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Deterministic; LLM drafts partner notices.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Not applicable to deterministic core",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 140,
+      "recurring_founder_hours_week": 4,
+      "operating_cost_month_inr": 3000,
+      "weeks_at_12h": 11.7,
+      "weeks_at_5h": 28.0,
+      "weeks_at_20h": 7.0
+    },
+    "08_economics": {
+      "price_hypothesis": "$199 to 499/month",
+      "price_usd_month_planning": 299,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Infra + model cost per tenant estimated <10% of price at MVP scale (assumption; no measured usage)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "80%",
+        "pessimistic": "65%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 4,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 40,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "7 to 10 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": "Not quantified bottom-up in this run. Required inputs: count of target companies per geography from public directories, adoption assumption, price. No figure is reported to avoid fabrication.",
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $299/month that is ~27871 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Integration platforms (speculative). Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Pain not evidenced in this run",
+      "falsification_experiment_2_4_weeks": "Collect 10 public posts/issues on broken partner feeds; interview 5 integration engineers"
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Collect 10 public posts/issues on broken partner feeds; interview 5 integration engineers",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": null,
+        "budget_payment": null,
+        "solo_feasibility": 7,
+        "distribution": null,
+        "unit_economics": 7,
+        "differentiation": 4,
+        "technical_feasibility": 8,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-024",
+        "name": "Partner file-feed failure triage for B2B SaaS",
+        "score": null,
+        "known_weight_coverage": 0.5,
+        "partial_range": [
+          32.0,
+          82.0
+        ],
+        "official": false,
+        "band": "unranked",
+        "gates_failed": [],
+        "gates_unknown": [
+          "paying_b2b_buyer",
+          "reachable_channel"
+        ],
+        "founder_ready": false,
+        "decision": "watch",
+        "persona_mean": null,
+        "persona_min": null,
+        "persona_max": null,
+        "persona_spread": null,
+        "in_top30": false,
+        "origin": "original_30",
+        "lookalikes": 0,
+        "rank": null
+      },
+      "gates": {
+        "paying_b2b_buyer": "unknown",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "unknown",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "pass"
+      },
+      "decision": "watch"
+    }
+  },
+  "score_history": [],
+  "origin": "original_30",
+  "in_top30": false,
+  "lookalikes": [],
+  "lookalike_count": 0,
+  "keywords": [
+    "import",
+    "csv",
+    "file",
+    "data mapping"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": false,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": false
+  }
+}

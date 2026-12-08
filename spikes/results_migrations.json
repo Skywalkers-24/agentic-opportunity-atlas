@@ -1,0 +1,731 @@
+{
+ "summary": {
+  "repo": "calcom/cal.com packages/prisma/migrations",
+  "total_migration_files": 595,
+  "sampled": 50,
+  "evaluated": 50,
+  "squawk_errors": [],
+  "my_findings": 28,
+  "squawk_findings_mapped": 44,
+  "my_findings_also_flagged_by_squawk": 16,
+  "squawk_coverage_of_my_findings": 0.571,
+  "only_mine_by_category": {
+   "add_column_not_null_or_default": 12
+  },
+  "only_squawk_by_category": {
+   "check_without_not_valid": 12,
+   "fk_without_not_valid": 7,
+   "index_not_concurrent": 9
+  },
+  "my_findings_by_category": {
+   "set_not_null": 3,
+   "index_not_concurrent": 6,
+   "fk_without_not_valid": 4,
+   "add_column_not_null_or_default": 12,
+   "drop_column_or_table": 2,
+   "rename": 1
+  },
+  "squawk_rules_not_in_my_list": {
+   "require-statement-timeout": 45,
+   "require-lock-timeout": 45,
+   "prefer-robust-stmts": 42,
+   "prefer-bigint-over-int": 17,
+   "prefer-timestamp-tz": 9,
+   "prefer-identity": 9,
+   "require-enum-value-ordering": 3,
+   "ban-drop-constraint": 2,
+   "require-concurrent-index-deletion": 2,
+   "adding-serial-primary-key-field": 1,
+   "ban-drop-default": 1,
+   "ban-drop-not-null": 1
+  },
+  "files_with_any_finding_mine": 23,
+  "files_with_any_finding_squawk": 46,
+  "kill_criterion_met": false
+ },
+ "rows": [
+  {
+   "file": "20251205111359_add_is_trust_to_o_auth_client",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230420222915_add_whatsapp_workflow_migrations",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "require-enum-value-ordering",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20240429100018_add_org_admin_no_slots_notification",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241122050747_add_title_to_event_type_auto_translated_field",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "require-enum-value-ordering",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20220413173832_add_seats_to_event_type_model",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241101180315_add_created_at_to_host",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20220323033335_reschedule_fields_to_bookings_table",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20210615140247_added_selected_calendar",
+   "mine": [],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230522115850_add_enum_booking_requested_booking_rejected",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "require-enum-value-ordering",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230303162003_add_booking_seat_reference",
+   "mine": [
+    "fk_without_not_valid"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "ban-drop-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241224023424_add_index_team_id_on_attribute",
+   "mine": [
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241127102756_remove_fields_from_evenet_type_translation",
+   "mine": [
+    "drop_column_or_table",
+    "set_not_null"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "drop_column_or_table",
+    "set_not_null"
+   ],
+   "squawk_raw": [
+    "adding-not-nullable-field",
+    "adding-serial-primary-key-field",
+    "ban-drop-column",
+    "ban-drop-constraint",
+    "constraint-missing-not-valid",
+    "prefer-robust-stmts",
+    "require-concurrent-index-deletion",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230412094052_fix_apps",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": []
+  },
+  {
+   "file": "20230328204152_add_selected_slots_table",
+   "mine": [],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250101000000_add_calendar_cache_and_sync_fields",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250409135411_updated_at_routing_form_response",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241129194340_add_requires_confirmation_for_free_email_to_eventtype",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241119132536_add_source_locale_and_target_locale",
+   "mine": [
+    "set_not_null"
+   ],
+   "squawk_mapped": [
+    "set_not_null"
+   ],
+   "squawk_raw": [
+    "adding-not-nullable-field",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20220811132430_add_unique_index_to_webhook",
+   "mine": [
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20240220151951_add_dsync_data",
+   "mine": [],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250502154530900_add_login_overlay",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": []
+  },
+  {
+   "file": "20220404132522_redirect_url",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250820094118_add_event_type_booking_requires_auth_column",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20220409155714_impersonate_users",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20241008124232_remove_attribute_value_unique",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-deletion",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230124154235_add_booking_fields",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20220513151152_adds_feedback_table",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz"
+   ]
+  },
+  {
+   "file": "20240111075727_remove_brand_colours_default",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "ban-drop-default",
+    "ban-drop-not-null",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20231014180034_add_temp_org_redirect",
+   "mine": [],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250122083420_create_internal_notes_tables",
+   "mine": [
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20210606013704_made_booking_uid_unique",
+   "mine": [],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20251129125459_add_show_note_publicly_to_ooo",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250528061149_add_transcription_setting",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20210902112455_event_type_unique_user_id_slug",
+   "mine": [],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20231113202947_add_ical_columns_to_booking",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230719214513_update_booking_time_status_fields_event_parent_id",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20230422152301_add_team_invite_token",
+   "mine": [
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20221017115710_add_number_required_to_workflow_step",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20240321153033_add_travel_schedules",
+   "mine": [],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "prefer-timestamp-tz",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250204105304_add_updated_by_to_routing_form",
+   "mine": [
+    "fk_without_not_valid"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250311134135_add_tracking_to_booking",
+   "mine": [],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-identity",
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250609132708_added_bookerbookinglimit",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250730091450_add_host_many_to_member_one_relation",
+   "mine": [
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "check_without_not_valid",
+    "fk_without_not_valid",
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "adding-foreign-key-constraint",
+    "constraint-missing-not-valid",
+    "prefer-bigint-over-int",
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250529130535_add_index_restriction_schedule_id",
+   "mine": [
+    "index_not_concurrent"
+   ],
+   "squawk_mapped": [
+    "index_not_concurrent"
+   ],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-concurrent-index-creation",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20240325082604_add_is_platform_flag_to_team",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20251126085109_pbac_add_attributes_edit_users_permission",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": []
+  },
+  {
+   "file": "20210814175645_custom_inputs_type_enum",
+   "mine": [
+    "drop_column_or_table",
+    "rename",
+    "set_not_null"
+   ],
+   "squawk_mapped": [
+    "drop_column_or_table",
+    "rename",
+    "set_not_null"
+   ],
+   "squawk_raw": [
+    "adding-not-nullable-field",
+    "ban-drop-column",
+    "prefer-robust-stmts",
+    "renaming-column",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20231117002911_add_users_locked",
+   "mine": [
+    "add_column_not_null_or_default"
+   ],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20240214093418_add_banner_url",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": [
+    "prefer-robust-stmts",
+    "require-lock-timeout",
+    "require-statement-timeout"
+   ]
+  },
+  {
+   "file": "20250818151914_routing_form_response_denormalized_backfill2",
+   "mine": [],
+   "squawk_mapped": [],
+   "squawk_raw": []
+  }
+ ]
+}

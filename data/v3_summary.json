@@ -1,0 +1,52 @@
+{
+  "schema_version": "3.0",
+  "as_of": "2026-11-21",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rubric_fixed_at": "2026-11-21, session 6, written before any v3 research output was read and before any v3 idea was scored",
+  "candidates": 131,
+  "qualifying_90": 41,
+  "every_judge_80_plus_and_90": 1,
+  "every_judge_90_plus": 0,
+  "robust_low_end_market_90": 28,
+  "robust_one_notch_worse_90": 0,
+  "panel_min": 83.5,
+  "panel_median": 89.2,
+  "panel_max": 93.5,
+  "judge_means": {
+    "J01": 92.0,
+    "J02": 98.5,
+    "J03": 84.1,
+    "J04": 96.0,
+    "J05": 91.2,
+    "J06": 77.3,
+    "J07": 70.2,
+    "J08": 82.9,
+    "J09": 77.4,
+    "J10": 94.7,
+    "J11": 93.4,
+    "J12": 92.1,
+    "J13": 96.8,
+    "J14": 84.7,
+    "J15": 88.7,
+    "J16": 93.7,
+    "J17": 95.5,
+    "J18": 94.4,
+    "J19": 91.9,
+    "J20": 92.8
+  },
+  "abstentions": {
+    "J02": 118
+  },
+  "evidence_counts": {
+    "markets": 85,
+    "analogs": 113,
+    "predictions": 71,
+    "studies": 30,
+    "labor_occupations": 2
+  },
+  "warnings": [
+    "V3-068: analog fireworks not found",
+    "V3-068: analog baseten not found",
+    "V3-076: analog writer_ai not found"
+  ]
+}

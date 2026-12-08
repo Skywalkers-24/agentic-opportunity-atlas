@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-036",
+  "title": "RevLedger",
+  "name": "Contract-to-revenue-recognition agent",
+  "rewrites": null,
+  "buyer": "Finance teams with usage or multi-element contracts",
+  "agent_does": "reads contracts and order forms, proposes revenue schedules and flags changes",
+  "human_gate": "the controller approves",
+  "wedge_vs_analog": "Rillet shows AI-native finance gets funded. Revenue recognition is a hard sub-problem that takes manual reading of contracts.",
+  "price_usd_month": 399,
+  "biggest_risk": "ERP vendors add it",
+  "category_market": {
+    "key": "acct",
+    "name": "Accounting software",
+    "median_size_usd_b": 21.18,
+    "min_usd_b": 7.4,
+    "max_usd_b": 28.6,
+    "median_cagr_pct": 8.93,
+    "spread_x": 3.9,
+    "n_estimates": 4,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 7.4,
+        "cagr_pct": 10.16,
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/accounting-software-market-100107"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 20.8,
+        "cagr_pct": 8.1,
+        "url": "https://www.grandviewresearch.com/industry-analysis/accounting-software-market-report"
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 28.6,
+        "cagr_pct": 9.0,
+        "url": "https://www.emergenresearch.com/industry-report/accounting-software-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 21.56,
+        "cagr_pct": 8.85,
+        "url": "https://www.mordorintelligence.com/industry-reports/accounting-software-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.059,
+  "analogs": [
+    {
+      "key": "rillet",
+      "company": "Rillet",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 100M Series C at USD 1B, Aug 2026, led by Iconiq; over USD 200M raised in total.",
+      "val_b": 1.0,
+      "as_of": "2026-08",
+      "does": "AI-native ERP and accounting platform for finance teams (founded 2024).",
+      "how": "Puts AI agents inside the general ledger instead of around it; 600+ customers per Forbes.",
+      "unique": "Rebuilds the ledger for agents; reached unicorn status about two years after launch.",
+      "why_funded": "Investors back replacing decades-old ERP for mid-market finance teams.",
+      "claim_id": "CLM-0274",
+      "source_ids": [
+        "SRC-0285",
+        "SRC-0286"
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/08/19/rillet-raises-100m-series-c-at-1b-valuation-2-years-after-emerging-from-stealth/",
+        "https://www.forbes.com/sites/digital-assets/2026/08/20/rillet-hits-1-billion-as-ai-learns-to-do-the-books/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 50,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 14,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 45,
+      "share_doubled": 54
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 40,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 6,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior 'FIN' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 6,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 6,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "revenue recognition",
+    "contract",
+    "accounting",
+    "asc 606"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": false,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 0.094,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0236",
+    "CLM-0274"
+  ],
+  "source_ids": [
+    "SRC-0178",
+    "SRC-0179",
+    "SRC-0180",
+    "SRC-0181",
+    "SRC-0285",
+    "SRC-0286"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "FIN",
+  "market_rank": 42
+}

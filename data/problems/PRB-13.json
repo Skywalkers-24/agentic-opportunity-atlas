@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "problem_id": "PRB-13",
+  "name": "Agent tool access governance (MCP)",
+  "who_experiences": "AI platform engineers",
+  "budget_owner": "CTO/CISO",
+  "buying_trigger": "Connecting agents to production tools",
+  "current_workflow": "Hand-rolled auth, gateways",
+  "why_unsolved": "10+ gateways incl. hyperscalers and OSS.",
+  "model_progress_persistence": "Platform layer, hyperscalers win.",
+  "claim_ids": [
+    "CLM-0038"
+  ],
+  "source_ids": [
+    "SRC-0045",
+    "SRC-0046"
+  ],
+  "frequency_cost": null,
+  "frequency_cost_missing_reason": "no primary cost/frequency study located in this run",
+  "basis": "agent synthesis of cited claims; not buyer interviews"
+}

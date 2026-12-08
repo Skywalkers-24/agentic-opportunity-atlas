@@ -1,0 +1,347 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-015",
+  "title": "FreightProof",
+  "name": "Document discrepancy checker for freight",
+  "rewrites": "IDEA-015",
+  "buyer": "Freight forwarders and customs brokers",
+  "agent_does": "compares bill of lading, invoice, packing list and customs entry, lists mismatches and drafts corrections",
+  "human_gate": "the broker approves",
+  "wedge_vs_analog": "HappyRobot and Augment automate calls and email in freight. Paperwork matching is the same buyer and a narrower first step.",
+  "price_usd_month": 249,
+  "biggest_risk": "Forwarders may build it themselves",
+  "category_market": {
+    "key": "tms",
+    "name": "Transportation management systems",
+    "median_size_usd_b": 18.6,
+    "min_usd_b": 15.0,
+    "max_usd_b": 18.7,
+    "median_cagr_pct": 10.6,
+    "spread_x": 1.2,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 18.7,
+        "cagr_pct": 9.8,
+        "url": "https://www.fortunebusinessinsights.com/transportation-management-system-market-105954"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 18.6,
+        "cagr_pct": 17.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/transportation-management-systems-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.0,
+        "cagr_pct": 10.6,
+        "url": "https://www.gminsights.com/industry-analysis/transportation-management-system-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.93,
+  "analogs": [
+    {
+      "key": "happyrobot",
+      "company": "HappyRobot",
+      "relevance": "direct",
+      "points": 14,
+      "funding": "USD 150M Series C at USD 1.2B (2026).",
+      "val_b": 1.2,
+      "as_of": "2026",
+      "does": "AI agents for freight operations (calls and workflow).",
+      "how": "Voice and workflow agents handle brokerage and carrier tasks.",
+      "unique": "Reached unicorn level 20 months after its first institutional round.",
+      "why_funded": "Freight brokers run on phone calls and email.",
+      "claim_id": "CLM-0295",
+      "source_ids": [
+        "SRC-0318"
+      ],
+      "urls": [
+        "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+      ]
+    },
+    {
+      "key": "augment",
+      "company": "Augment (logistics)",
+      "relevance": "direct",
+      "points": 6,
+      "funding": "USD 85M Series A, USD 110M total.",
+      "val_b": null,
+      "as_of": "2025-09",
+      "does": "AI trained on logistics workflows.",
+      "how": "Assistant for logistics teams.",
+      "unique": "Launched in 2024 with large seed funding.",
+      "why_funded": "Logistics paperwork and communication volume.",
+      "claim_id": "CLM-0296",
+      "source_ids": [
+        "SRC-0319"
+      ],
+      "urls": [
+        "https://techfundingnews.com/with-85m-funding-augment-develops-chatgpt-like-ai-trained-on-logistics-workflows/"
+      ]
+    },
+    {
+      "key": "flexport",
+      "company": "Flexport",
+      "relevance": "adjacent",
+      "points": 7,
+      "funding": "Last primary valuation about USD 8B (2022); valuation reported near USD 3.5B after 2023 revenue halved.",
+      "val_b": 8.0,
+      "as_of": "2022",
+      "does": "Freight forwarding and logistics platform.",
+      "how": "Software-led forwarder.",
+      "unique": "Digital-first forwarder; revenue fell after the 2022 rate normalisation.",
+      "why_funded": "Freight is a huge, paper-heavy market.",
+      "claim_id": "CLM-0294",
+      "source_ids": [
+        "SRC-0316",
+        "SRC-0317"
+      ],
+      "urls": [
+        "https://www.forbes.com/sites/jodiecook/2026/10/08/how-ryan-petersen-finds-billion-dollar-ideas-everyone-else-ignores/",
+        "https://www.failory.com/startups/shipping-unicorns"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 58,
+    "size": 16,
+    "growth": 5,
+    "analog_proof": 14,
+    "yc_demand": 15,
+    "ai_shift": 4,
+    "whitespace": 4,
+    "sensitivity": {
+      "share_halved": 53,
+      "share_doubled": 63
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": true,
+  "gap_to_threshold": {
+    "points_missing": 32,
+    "by_part": {
+      "size": 9,
+      "growth": 10,
+      "analog_proof": 6,
+      "yc_demand": 0,
+      "ai_shift": 11,
+      "whitespace": 6
+    }
+  },
+  "yc_signal": {
+    "yc_total": 17,
+    "yc_early": 7,
+    "yc_late": 10,
+    "antler": 1,
+    "recent": 11,
+    "rate_multiple": 1.04,
+    "early_per_batch": 0.88,
+    "late_per_batch": 0.91,
+    "active_share": 1.0,
+    "ai_share": 0.65,
+    "peers": [
+      {
+        "name": "Alchemize",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Building AI Native Customs Brokerages",
+        "source": "YC"
+      },
+      {
+        "name": "Ekho Labs",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "World Model for Freight",
+        "source": "YC"
+      },
+      {
+        "name": "Peer",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "AI-native freight brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "transload",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Measure freight with security cameras",
+        "source": "YC"
+      },
+      {
+        "name": "chrt",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "chrt is a logistics platform for time-critical shipping",
+        "source": "YC"
+      },
+      {
+        "name": "Cartage",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Autonomous freight coordination",
+        "source": "YC"
+      },
+      {
+        "name": "Forge",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI native freight forwarder and customs broker",
+        "source": "YC"
+      },
+      {
+        "name": "Getcho",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Same day delivery and shipping for stores, brands and 3PLs",
+        "source": "YC"
+      },
+      {
+        "name": "Lighthouz AI",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…",
+        "source": "YC"
+      },
+      {
+        "name": "Manifold Freight",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Aggregating Spot Freight Opportunities for Carriers",
+        "source": "YC"
+      },
+      {
+        "name": "Conduit",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "The operating system for shipping and receiving.",
+        "source": "YC"
+      },
+      {
+        "name": "Navigare",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "Optimising international trade and logistics processes through uncomplicated document flow.",
+        "source": "Antler"
+      },
+      {
+        "name": "BiggerPicture",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "The freight appointment network for carriers, shippers and warehouses",
+        "source": "YC"
+      },
+      {
+        "name": "Shipmates",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Shipping platform for online merchants in the Philippines",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 43.5,
+    "basis": "carried over from the earlier evaluation of IDEA-015; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 4,
+      "solo_feasibility": 5,
+      "distribution": 3,
+      "unit_economics": 5,
+      "differentiation": 0,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 11,
+  "lookalikes": [
+    {
+      "name": "Manifold Freight",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Aggregating Spot Freight Opportunities for Carriers"
+    },
+    {
+      "name": "Forge",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI native freight forwarder and customs broker"
+    },
+    {
+      "name": "Lighthouz AI",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Freight bill audits, AP, AR automation for freight brokers with…"
+    },
+    {
+      "name": "Cartage",
+      "cohort": "YC Summer 2024",
+      "one_liner": "Autonomous freight coordination"
+    },
+    {
+      "name": "Getcho",
+      "cohort": "YC Fall 2024",
+      "one_liner": "Same day delivery and shipping for stores, brands and 3PLs"
+    },
+    {
+      "name": "chrt",
+      "cohort": "YC Spring 2025",
+      "one_liner": "chrt is a logistics platform for time-critical shipping"
+    },
+    {
+      "name": "transload",
+      "cohort": "YC Spring 2026",
+      "one_liner": "Measure freight with security cameras"
+    },
+    {
+      "name": "Alchemize",
+      "cohort": "YC Spring 2026",
+      "one_liner": "Building AI Native Customs Brokerages"
+    }
+  ],
+  "keywords": [
+    "freight",
+    "customs",
+    "shipping",
+    "logistics",
+    "document"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 33468,
+  "share_of_serviceable_for_100m_arr": 0.108,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0261",
+    "CLM-0295",
+    "CLM-0296",
+    "CLM-0294"
+  ],
+  "source_ids": [
+    "SRC-0253",
+    "SRC-0254",
+    "SRC-0255",
+    "SRC-0316",
+    "SRC-0317",
+    "SRC-0318",
+    "SRC-0319"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 19
+}

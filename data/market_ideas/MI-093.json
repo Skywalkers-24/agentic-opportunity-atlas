@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-093",
+  "title": "FNOL Agent",
+  "name": "First-notice-of-loss and document chase agent",
+  "rewrites": null,
+  "buyer": "Claims teams",
+  "agent_does": "takes the first report, requests documents and opens the claim",
+  "human_gate": "an adjuster approves",
+  "wedge_vs_analog": "Claims software is USD 8.5 to 21.7B; the front step is bounded.",
+  "price_usd_month": 399,
+  "biggest_risk": "Insurers use incumbents",
+  "category_market": {
+    "key": "claims_sw",
+    "name": "Insurance claims software",
+    "median_size_usd_b": 15.075,
+    "min_usd_b": 8.5,
+    "max_usd_b": 21.65,
+    "median_cagr_pct": 11.66,
+    "spread_x": 2.5,
+    "n_estimates": 2,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Emergen Research (claims processing)",
+        "size_usd_b": 8.5,
+        "cagr_pct": 11.5,
+        "url": "https://www.emergenresearch.com/jp/industry-report/claims-processing-software-market"
+      },
+      {
+        "publisher": "Verified Market Research (claims management)",
+        "size_usd_b": 21.65,
+        "cagr_pct": 11.83,
+        "url": "https://www.verifiedmarketresearch.com/product/insurance-claims-management-software-market/"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.754,
+  "analogs": [
+    {
+      "key": "federato",
+      "company": "Federato",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 40M Series C, USD 80M total.",
+      "val_b": null,
+      "as_of": "2025-12",
+      "does": "AI-native underwriting platform for insurers.",
+      "how": "Risk-selection workflow across the policy lifecycle.",
+      "unique": "Used by large insurers and MGAs.",
+      "why_funded": "Underwriters spend time on submission handling.",
+      "claim_id": "CLM-0300",
+      "source_ids": [
+        "SRC-0324"
+      ],
+      "urls": [
+        "https://www.federato.ai/articles/federato-raises-80-million-to-date-with-series-c-accelerating-ai-era-for-insurance"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 52,
+    "size": 16,
+    "growth": 5,
+    "analog_proof": 4,
+    "yc_demand": 12,
+    "ai_shift": 8,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 47,
+      "share_doubled": 57
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 38,
+    "by_part": {
+      "size": 9,
+      "growth": 10,
+      "analog_proof": 16,
+      "yc_demand": 3,
+      "ai_shift": 7,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 6,
+    "yc_early": 2,
+    "yc_late": 4,
+    "antler": 1,
+    "recent": 5,
+    "rate_multiple": 1.45,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.36,
+    "active_share": 0.83,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Elithia",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Agents for the medical review behind every claim",
+        "source": "YC"
+      },
+      {
+        "name": "Adaptional",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "AI-powered insurance claims review",
+        "source": "YC"
+      },
+      {
+        "name": "Parsewise",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Multi-document processing for your risk teams, AI agents, pipelines",
+        "source": "YC"
+      },
+      {
+        "name": "Basepilot",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI agents for insurance claims",
+        "source": "YC"
+      },
+      {
+        "name": "Mulligan",
+        "cohort": "Winter 2023",
+        "status": "Acquired",
+        "one_liner": "AI automation for insurance brokerages",
+        "source": "YC"
+      },
+      {
+        "name": "WeatherMind",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "WeatherMind is an AI-native platform that automates property insurance claims from first notice to settlement-ready decision, replacing weeks of manual handling with minutes.",
+        "source": "Antler"
+      },
+      {
+        "name": "Cozmo AI",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "End-to-end AI agents for property claims, from loss report to estimate",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "category prior 'DOC' (agent judgment) with the crowding rule applied (5 look-alikes, penalty 1)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 5,
+  "lookalikes": [
+    {
+      "name": "Basepilot",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI agents for insurance claims"
+    },
+    {
+      "name": "Parsewise",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Multi-document processing for your risk teams, AI agents, pipelines"
+    },
+    {
+      "name": "Adaptional",
+      "cohort": "YC Summer 2025",
+      "one_liner": "AI-powered insurance claims review"
+    },
+    {
+      "name": "Elithia",
+      "cohort": "YC Fall 2026",
+      "one_liner": "Agents for the medical review behind every claim"
+    },
+    {
+      "name": "WeatherMind",
+      "cohort": "Antler 2023",
+      "one_liner": "WeatherMind is an AI-native platform that automates property insurance claims from first notice to settlement-ready decision, replacing weeks of manual handling with minutes."
+    }
+  ],
+  "keywords": [
+    "claim",
+    "fnol",
+    "insurance",
+    "document"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 0.133,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0241",
+    "CLM-0300"
+  ],
+  "source_ids": [
+    "SRC-0194",
+    "SRC-0195",
+    "SRC-0324"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DOC",
+  "market_rank": 37
+}

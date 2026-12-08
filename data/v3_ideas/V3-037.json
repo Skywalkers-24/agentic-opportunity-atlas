@@ -1,0 +1,370 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-037",
+  "title": "SalesTax Pilot",
+  "name": "Sales tax and VAT compliance agent",
+  "upgrades": null,
+  "buyer": "Finance teams at SaaS and online sellers",
+  "agent_does": "tracks nexus and thresholds, registers, files returns and answers notices",
+  "human_gate": "the tax lead approves filings",
+  "revolution": "Global indirect tax becomes a subscription, not a project.",
+  "biggest_risk": "Incumbents dominate",
+  "price_usd_month": 800,
+  "themes": [
+    "finance_accounting"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "sales tax",
+    "vat",
+    "nexus",
+    "compliance"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "monthly",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Avalara and Vertex",
+    "regulation": "new nexus and e-invoicing rules keep arriving"
+  },
+  "market": {
+    "key": "tax",
+    "name": "Tax software",
+    "median": 23.94,
+    "min": 22.78,
+    "max": 26.53,
+    "n": 3,
+    "spread_x": 1.2,
+    "cagr_median": 11.3,
+    "conservative": false,
+    "size_used": 23.94,
+    "cagr_used": 11.3,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 26.53,
+        "cagr_pct": 11.82,
+        "url": "https://mordorintelligence.com/industry-reports/tax-software-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research (tax management)",
+        "size_usd_b": 23.94,
+        "cagr_pct": 11.3,
+        "url": "https://www.grandviewresearch.com/horizon/outlook/tax-management-software-market-size/global",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Expert Market Research (tax management)",
+        "size_usd_b": 22.78,
+        "cagr_pct": 10.5,
+        "url": "https://www.expertmarketresearch.com/reports/tax-management-software-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "132082"
+  ],
+  "analogs": [
+    {
+      "key": "anrok",
+      "company": "Anrok",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "USD 55M Series C (round size) at USD 525M valuation, Oct 2025, led by Spark Capital with Sapphire, Khosla, Sequoia and Index; total over USD 100M; valuation told to Bloomberg by the company",
+      "val_b": 0.525,
+      "exit": false,
+      "as_of": "2025-10",
+      "does": "Global sales tax and VAT compliance platform for digital businesses such as AI, SaaS, marketplace and hardware firms.",
+      "how": "Combines AI-native automation with in-house tax experts to automate compliance across all countries and jurisdictions, scaling with billing.",
+      "unique": "Claims full global jurisdiction coverage; over 40% of the Forbes AI 50 use it; analyzes 32M+ monthly transactions.",
+      "why_funded": "Company cites filing needs rising 47x as firms grow from under USD 1M to 50M+ revenue; customers include Anthropic and Cursor.",
+      "urls": [
+        "https://finance.yahoo.com/news/anrok-raises-series-c-bring-130000557.html",
+        "https://www.bloomberg.com/news/articles/2025-10-21/spark-khosla-sequoia-back-startup-bringing-ai-to-tax-collection",
+        "https://www.businesswire.com/news/home/20251015978298/en/Anrok-Raises-Series-C-to-Bring-Funding-to-Over-"
+      ],
+      "claim_id": "CLM-0398",
+      "source_ids": [
+        "SRC-0624",
+        "SRC-0625",
+        "SRC-0626"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_06",
+    "b1_07",
+    "b1_08"
+  ],
+  "predictions_warning": [
+    "b1_09",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 2,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.25,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "sales tax",
+      "vat",
+      "nexus",
+      "compliance"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Numeral",
+        "cohort": "Winter 2023",
+        "status": "Active",
+        "one_liner": "The AI-native sales tax solution.",
+        "source": "YC"
+      },
+      {
+        "name": "Sphere",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "AI-powered sales tax, VAT and GST compliance",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Tax software: USD 23.94B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 74,
+      "abstained": false,
+      "evidence": "CAGR 11.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Anrok (direct): USD 55M Series C (round size) at USD 525M valuation, Oct 2025, led by Spark Capital with Sapphire, Khosla, Sequoia and Index; total over USD 100M; valuation told to Bloomberg by the company"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "volume = monthly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 89.5,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 89.5,
+    "judgments_one_notch_worse": 82.4
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0260",
+    "CLM-0398",
+    "CLM-0441",
+    "CLM-0442",
+    "CLM-0443",
+    "CLM-0444",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0250",
+    "SRC-0251",
+    "SRC-0252",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0624",
+    "SRC-0625",
+    "SRC-0626",
+    "SRC-0755",
+    "SRC-0756",
+    "SRC-0757",
+    "SRC-0758",
+    "SRC-0783",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 55
+}

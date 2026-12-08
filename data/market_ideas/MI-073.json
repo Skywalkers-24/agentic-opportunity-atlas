@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-073",
+  "title": "LegacyLift",
+  "name": "Legacy code migration agent",
+  "rewrites": null,
+  "buyer": "Enterprise IT teams with COBOL, Java or .NET estates",
+  "agent_does": "inventories code, converts modules with tests and flags risky logic",
+  "human_gate": "engineers approve each module",
+  "wedge_vs_analog": "Application modernization is a USD 20 to 23B services market; no funded analog with a verified figure was found this session.",
+  "price_usd_month": 2000,
+  "biggest_risk": "Enterprise sales and liability",
+  "category_market": {
+    "key": "modern",
+    "name": "Application modernization",
+    "median_size_usd_b": 21.32,
+    "min_usd_b": 20.55,
+    "max_usd_b": 22.67,
+    "median_cagr_pct": 16.5,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 22.67,
+        "cagr_pct": 14.6,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/application-modernization-services-market-149625724.html"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 21.32,
+        "cagr_pct": 18.7,
+        "url": "https://www.verifiedmarketresearch.com/product/application-modernization-market/"
+      },
+      {
+        "publisher": "Polaris Market Research",
+        "size_usd_b": 20.55,
+        "cagr_pct": 16.5,
+        "url": "https://www.polarismarketresearch.com/industry-analysis/application-modernization-services-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.066,
+  "analogs": [],
+  "market_score": {
+    "total": 40,
+    "size": 21,
+    "growth": 9,
+    "analog_proof": 0,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 35,
+      "share_doubled": 44
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 50,
+    "by_part": {
+      "size": 4,
+      "growth": 6,
+      "analog_proof": 20,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": []
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior 'DEV' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 6,
+      "distribution": 6,
+      "unit_economics": 7,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 0,
+  "lookalikes": [],
+  "keywords": [
+    "legacy",
+    "migration",
+    "cobol",
+    "modernization"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 4167,
+  "share_of_serviceable_for_100m_arr": 0.094,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0269"
+  ],
+  "source_ids": [
+    "SRC-0275",
+    "SRC-0276",
+    "SRC-0277"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DEV",
+  "market_rank": 76
+}

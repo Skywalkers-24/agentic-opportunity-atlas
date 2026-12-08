@@ -1,0 +1,1546 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-11-21",
+  "markets": [
+    {
+      "key": "ai_security",
+      "name": "AI in cybersecurity",
+      "estimates": [
+        {
+          "publisher": "Polaris Market Research",
+          "size_usd_b": 31.42,
+          "cagr_pct": 24.1,
+          "url": "https://www.polarismarketresearch.com/industry-analysis/ai-in-cybersecurity-market"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 31.5,
+          "cagr_pct": 24.7,
+          "url": "https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-cybersecurity-market-report"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 30.92,
+          "cagr_pct": 22.8,
+          "url": "https://www.mordorintelligence.com/industry-reports/ai-cybersecurity-solutions-market"
+        }
+      ],
+      "median_size_usd_b": 31.42,
+      "min_usd_b": 30.92,
+      "max_usd_b": 31.5,
+      "median_cagr_pct": 24.1,
+      "spread_x": 1.0,
+      "n_estimates": 3,
+      "claim_id": "CLM-0229",
+      "source_ids": [
+        "SRC-0157",
+        "SRC-0158",
+        "SRC-0159"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "rcm",
+      "name": "Revenue cycle management (healthcare)",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 163.72,
+          "cagr_pct": 12.75,
+          "url": "https://www.fortunebusinessinsights.com/industry-reports/revenue-cycle-management-market-100275"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 65.49,
+          "cagr_pct": 12.4,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/revenue-cycle-management-market-153900104.html"
+        },
+        {
+          "publisher": "Polaris Market Research",
+          "size_usd_b": 85.2,
+          "cagr_pct": 11.53,
+          "url": "https://www.polarismarketresearch.com/industry-analysis/revenue-cycle-management-market"
+        }
+      ],
+      "median_size_usd_b": 85.2,
+      "min_usd_b": 65.49,
+      "max_usd_b": 163.72,
+      "median_cagr_pct": 12.4,
+      "spread_x": 2.5,
+      "n_estimates": 3,
+      "claim_id": "CLM-0230",
+      "source_ids": [
+        "SRC-0160",
+        "SRC-0161",
+        "SRC-0162"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "ai_rcm",
+      "name": "AI in revenue cycle management",
+      "estimates": [
+        {
+          "publisher": "Globe Newswire (market report press release)",
+          "size_usd_b": 24.43,
+          "cagr_pct": 25.06,
+          "url": "https://finance.yahoo.com/healthcare/articles/ai-revenue-cycle-management-market-090600097.html"
+        }
+      ],
+      "median_size_usd_b": 24.43,
+      "min_usd_b": 24.43,
+      "max_usd_b": 24.43,
+      "median_cagr_pct": 25.06,
+      "spread_x": 1.0,
+      "n_estimates": 1,
+      "claim_id": "CLM-0231",
+      "source_ids": [
+        "SRC-0163"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "aiops",
+      "name": "AIOps and AI-driven IT operations",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 2.23,
+          "cagr_pct": 20.4,
+          "url": "https://www.fortunebusinessinsights.com/aiops-market-109984"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 17.8,
+          "cagr_pct": 11.4,
+          "url": "https://www.grandviewresearch.com/industry-analysis/aiops-platform-market"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 15.48,
+          "cagr_pct": 16.05,
+          "url": "https://www.gminsights.com/industry-analysis/aiops-market"
+        }
+      ],
+      "median_size_usd_b": 15.48,
+      "min_usd_b": 2.23,
+      "max_usd_b": 17.8,
+      "median_cagr_pct": 16.05,
+      "spread_x": 8.0,
+      "n_estimates": 3,
+      "claim_id": "CLM-0232",
+      "source_ids": [
+        "SRC-0164",
+        "SRC-0165",
+        "SRC-0166"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "aml",
+      "name": "Anti-money-laundering software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 2.58,
+          "cagr_pct": 11.1,
+          "url": "https://www.fortunebusinessinsights.com/anti-money-laundering-software-market-107106"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 2.0,
+          "cagr_pct": 16.6,
+          "url": "https://www.grandviewresearch.com/industry-analysis/anti-money-laundering-market"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 4.4,
+          "cagr_pct": 18.7,
+          "url": "https://www.gminsights.com/industry-analysis/anti-money-laundering-aml-market"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 4.13,
+          "cagr_pct": 17.8,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/anti-money-laundering-solutions-market-95490454.html"
+        }
+      ],
+      "median_size_usd_b": 3.355,
+      "min_usd_b": 2.0,
+      "max_usd_b": 4.4,
+      "median_cagr_pct": 17.2,
+      "spread_x": 2.2,
+      "n_estimates": 4,
+      "claim_id": "CLM-0233",
+      "source_ids": [
+        "SRC-0167",
+        "SRC-0168",
+        "SRC-0169",
+        "SRC-0170"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "ap",
+      "name": "Accounts payable automation",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 6.17,
+          "cagr_pct": 12.44,
+          "url": "https://www.mordorintelligence.com/industry-reports/ap-automation-market"
+        },
+        {
+          "publisher": "The Business Research Company",
+          "size_usd_b": 5.42,
+          "cagr_pct": 21.6,
+          "url": "https://www.thebusinessresearchcompany.com/report/accounts-payable-automation-global-market-report"
+        },
+        {
+          "publisher": "Custom Market Insights",
+          "size_usd_b": 5.7,
+          "cagr_pct": 14.0,
+          "url": "https://www.custommarketinsights.com/press-releases/accounts-payable-automation-apa-market-size/"
+        }
+      ],
+      "median_size_usd_b": 5.7,
+      "min_usd_b": 5.42,
+      "max_usd_b": 6.17,
+      "median_cagr_pct": 14.0,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0234",
+      "source_ids": [
+        "SRC-0171",
+        "SRC-0172",
+        "SRC-0173"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "ar",
+      "name": "Accounts receivable automation",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 4.88,
+          "cagr_pct": 13.42,
+          "url": "https://www.fortunebusinessinsights.com/accounts-receivable-automation-market-116151"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 4.8,
+          "cagr_pct": 13.2,
+          "url": "https://www.grandviewresearch.com/industry-analysis/accounts-receivable-automation-market-report"
+        },
+        {
+          "publisher": "Verified Market Research",
+          "size_usd_b": 12.6,
+          "cagr_pct": 13.6,
+          "url": "https://www.verifiedmarketresearch.com/product/accounts-receivable-automation-market/"
+        },
+        {
+          "publisher": "IMARC Group",
+          "size_usd_b": 3.0,
+          "cagr_pct": 9.34,
+          "url": "https://www.imarcgroup.com/accounts-receivable-automation-market"
+        }
+      ],
+      "median_size_usd_b": 4.84,
+      "min_usd_b": 3.0,
+      "max_usd_b": 12.6,
+      "median_cagr_pct": 13.31,
+      "spread_x": 4.2,
+      "n_estimates": 4,
+      "claim_id": "CLM-0235",
+      "source_ids": [
+        "SRC-0174",
+        "SRC-0175",
+        "SRC-0176",
+        "SRC-0177"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "acct",
+      "name": "Accounting software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 7.4,
+          "cagr_pct": 10.16,
+          "url": "https://www.fortunebusinessinsights.com/industry-reports/accounting-software-market-100107"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 20.8,
+          "cagr_pct": 8.1,
+          "url": "https://www.grandviewresearch.com/industry-analysis/accounting-software-market-report"
+        },
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 28.6,
+          "cagr_pct": 9.0,
+          "url": "https://www.emergenresearch.com/industry-report/accounting-software-market"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 21.56,
+          "cagr_pct": 8.85,
+          "url": "https://www.mordorintelligence.com/industry-reports/accounting-software-market"
+        }
+      ],
+      "median_size_usd_b": 21.18,
+      "min_usd_b": 7.4,
+      "max_usd_b": 28.6,
+      "median_cagr_pct": 8.93,
+      "spread_x": 3.9,
+      "n_estimates": 4,
+      "claim_id": "CLM-0236",
+      "source_ids": [
+        "SRC-0178",
+        "SRC-0179",
+        "SRC-0180",
+        "SRC-0181"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "grc",
+      "name": "Governance, risk and compliance software",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 21.04,
+          "cagr_pct": 10.84,
+          "url": "https://www.mordorintelligence.com/industry-reports/governance-risk-and-compliance-software-market"
+        },
+        {
+          "publisher": "Fortune Business Insights (eGRC)",
+          "size_usd_b": 49.85,
+          "cagr_pct": 10.8,
+          "url": "https://www.fortunebusinessinsights.com/industry-reports/enterprise-governance-risk-and-compliance-egrc-market-101415"
+        },
+        {
+          "publisher": "Grand View Research (eGRC)",
+          "size_usd_b": 72.4,
+          "cagr_pct": 13.7,
+          "url": "https://www.grandviewresearch.com/industry-analysis/enterprise-governance-risk-compliance-egrc-market"
+        }
+      ],
+      "median_size_usd_b": 49.85,
+      "min_usd_b": 21.04,
+      "max_usd_b": 72.4,
+      "median_cagr_pct": 10.84,
+      "spread_x": 3.4,
+      "n_estimates": 3,
+      "claim_id": "CLM-0237",
+      "source_ids": [
+        "SRC-0182",
+        "SRC-0183",
+        "SRC-0184"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "contact",
+      "name": "Contact-centre AI",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 2.41,
+          "cagr_pct": 20.8,
+          "url": "https://www.fortunebusinessinsights.com/call-center-ai-market-109249"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 2.6,
+          "cagr_pct": 17.0,
+          "url": "https://www.gminsights.com/industry-analysis/call-center-ai-market"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 4.2,
+          "cagr_pct": 20.95,
+          "url": "https://www.mordorintelligence.com/industry-reports/ai-market-in-call-center-applications"
+        }
+      ],
+      "median_size_usd_b": 2.6,
+      "min_usd_b": 2.41,
+      "max_usd_b": 4.2,
+      "median_cagr_pct": 20.8,
+      "spread_x": 1.7,
+      "n_estimates": 3,
+      "claim_id": "CLM-0238",
+      "source_ids": [
+        "SRC-0185",
+        "SRC-0186",
+        "SRC-0187"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "idp",
+      "name": "Intelligent document processing",
+      "estimates": [
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 3.0,
+          "cagr_pct": 33.8,
+          "url": "https://www.grandviewresearch.com/industry-analysis/intelligent-document-processing-market-report"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 2.88,
+          "cagr_pct": 23.94,
+          "url": "https://www.gminsights.com/industry-analysis/intelligent-document-processing-market"
+        },
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 2.66,
+          "cagr_pct": 17.75,
+          "url": "https://straitsresearch.com/report/intelligent-document-processing-market"
+        }
+      ],
+      "median_size_usd_b": 2.88,
+      "min_usd_b": 2.66,
+      "max_usd_b": 3.0,
+      "median_cagr_pct": 23.94,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0239",
+      "source_ids": [
+        "SRC-0188",
+        "SRC-0189",
+        "SRC-0190"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "clm",
+      "name": "Contract lifecycle management software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 1.84,
+          "cagr_pct": 11.9,
+          "url": "https://www.fortunebusinessinsights.com/contract-lifecycle-management-clm-solution-market-106472"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 1.8,
+          "cagr_pct": 12.9,
+          "url": "https://www.grandviewresearch.com/industry-analysis/contract-lifecycle-management-software-market-report"
+        },
+        {
+          "publisher": "Expert Market Research",
+          "size_usd_b": 2.81,
+          "cagr_pct": 17.0,
+          "url": "https://www.expertmarketresearch.com/reports/contract-lifecycle-management-software-market"
+        }
+      ],
+      "median_size_usd_b": 1.84,
+      "min_usd_b": 1.8,
+      "max_usd_b": 2.81,
+      "median_cagr_pct": 12.9,
+      "spread_x": 1.6,
+      "n_estimates": 3,
+      "claim_id": "CLM-0240",
+      "source_ids": [
+        "SRC-0191",
+        "SRC-0192",
+        "SRC-0193"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "claims_sw",
+      "name": "Insurance claims software",
+      "estimates": [
+        {
+          "publisher": "Emergen Research (claims processing)",
+          "size_usd_b": 8.5,
+          "cagr_pct": 11.5,
+          "url": "https://www.emergenresearch.com/jp/industry-report/claims-processing-software-market"
+        },
+        {
+          "publisher": "Verified Market Research (claims management)",
+          "size_usd_b": 21.65,
+          "cagr_pct": 11.83,
+          "url": "https://www.verifiedmarketresearch.com/product/insurance-claims-management-software-market/"
+        }
+      ],
+      "median_size_usd_b": 15.075,
+      "min_usd_b": 8.5,
+      "max_usd_b": 21.65,
+      "median_cagr_pct": 11.66,
+      "spread_x": 2.5,
+      "n_estimates": 2,
+      "claim_id": "CLM-0241",
+      "source_ids": [
+        "SRC-0194",
+        "SRC-0195"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "insurtech",
+      "name": "Insurtech",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 19.06,
+          "cagr_pct": 24.1,
+          "url": "https://www.fortunebusinessinsights.com/insurtech-market-112110"
+        },
+        {
+          "publisher": "Credence Research",
+          "size_usd_b": 17.54,
+          "cagr_pct": 15.36,
+          "url": "https://www.credenceresearch.com/report/insurtech-market"
+        },
+        {
+          "publisher": "Mordor Intelligence (insurance software)",
+          "size_usd_b": 14.14,
+          "cagr_pct": 6.31,
+          "url": "https://www.mordorintelligence.com/industry-reports/insurance-software-market"
+        }
+      ],
+      "median_size_usd_b": 17.54,
+      "min_usd_b": 14.14,
+      "max_usd_b": 19.06,
+      "median_cagr_pct": 15.36,
+      "spread_x": 1.3,
+      "n_estimates": 3,
+      "claim_id": "CLM-0242",
+      "source_ids": [
+        "SRC-0196",
+        "SRC-0197",
+        "SRC-0198"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "iam",
+      "name": "Identity and access management",
+      "estimates": [
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 25.96,
+          "cagr_pct": 10.4,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/identity-access-management-iam-market-1168.html"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 22.27,
+          "cagr_pct": 15.1,
+          "url": "https://www.fortunebusinessinsights.com/industry-reports/identity-and-access-management-market-100373"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 26.8,
+          "cagr_pct": 11.3,
+          "url": "https://www.grandviewresearch.com/industry-analysis/identity-and-access-management-market"
+        }
+      ],
+      "median_size_usd_b": 25.96,
+      "min_usd_b": 22.27,
+      "max_usd_b": 26.8,
+      "median_cagr_pct": 11.3,
+      "spread_x": 1.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0243",
+      "source_ids": [
+        "SRC-0199",
+        "SRC-0200",
+        "SRC-0201"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "ai_test",
+      "name": "AI-enabled software testing",
+      "estimates": [
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 2.31,
+          "cagr_pct": 12.5,
+          "url": "https://www.emergenresearch.com/jp/industry-report/ai-enabled-testing-market"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 1.01,
+          "cagr_pct": 18.3,
+          "url": "https://www.fortunebusinessinsights.com/ai-enabled-testing-market-108825"
+        },
+        {
+          "publisher": "MarketsandMarkets (AI test automation)",
+          "size_usd_b": 8.81,
+          "cagr_pct": 22.3,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/ai-test-automation-market-3693343.html"
+        }
+      ],
+      "median_size_usd_b": 2.31,
+      "min_usd_b": 1.01,
+      "max_usd_b": 8.81,
+      "median_cagr_pct": 18.3,
+      "spread_x": 8.7,
+      "n_estimates": 3,
+      "claim_id": "CLM-0244",
+      "source_ids": [
+        "SRC-0202",
+        "SRC-0203",
+        "SRC-0204"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "procure",
+      "name": "Procurement software",
+      "estimates": [
+        {
+          "publisher": "IMARC Group",
+          "size_usd_b": 8.88,
+          "cagr_pct": 8.05,
+          "url": "https://www.imarcgroup.com/procurement-software-market"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 10.1,
+          "cagr_pct": 10.0,
+          "url": "https://www.grandviewresearch.com/industry-analysis/procurement-software-market-report"
+        },
+        {
+          "publisher": "Expert Market Research",
+          "size_usd_b": 8.3,
+          "cagr_pct": 12.0,
+          "url": "https://www.expertmarketresearch.com/reports/procurement-software-market"
+        }
+      ],
+      "median_size_usd_b": 8.88,
+      "min_usd_b": 8.3,
+      "max_usd_b": 10.1,
+      "median_cagr_pct": 10.0,
+      "spread_x": 1.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0245",
+      "source_ids": [
+        "SRC-0205",
+        "SRC-0206",
+        "SRC-0207"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "einv",
+      "name": "E-invoicing",
+      "estimates": [
+        {
+          "publisher": "IMARC Group",
+          "size_usd_b": 18.54,
+          "cagr_pct": 15.96,
+          "url": "https://www.imarcgroup.com/e-invoicing-market"
+        },
+        {
+          "publisher": "Verified Market Research",
+          "size_usd_b": 19.8,
+          "cagr_pct": 18.0,
+          "url": "https://www.verifiedmarketresearch.com/product/electronic-invoicing-einvoicing-market/"
+        },
+        {
+          "publisher": "The Business Research Company",
+          "size_usd_b": 24.18,
+          "cagr_pct": 19.5,
+          "url": "https://www.thebusinessresearchcompany.com/report/e-invoicing-global-market-report"
+        }
+      ],
+      "median_size_usd_b": 19.8,
+      "min_usd_b": 18.54,
+      "max_usd_b": 24.18,
+      "median_cagr_pct": 18.0,
+      "spread_x": 1.3,
+      "n_estimates": 3,
+      "claim_id": "CLM-0246",
+      "source_ids": [
+        "SRC-0208",
+        "SRC-0209",
+        "SRC-0210"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "sectest",
+      "name": "Security testing",
+      "estimates": [
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 10.96,
+          "cagr_pct": 24.6,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/security-testing-market-150407261.html"
+        },
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 8.4,
+          "cagr_pct": 13.8,
+          "url": "https://www.emergenresearch.com/industry-report/security-testing-market"
+        },
+        {
+          "publisher": "IMARC Group",
+          "size_usd_b": 15.4,
+          "cagr_pct": 16.72,
+          "url": "https://www.imarcgroup.com/security-testing-market"
+        }
+      ],
+      "median_size_usd_b": 10.96,
+      "min_usd_b": 8.4,
+      "max_usd_b": 15.4,
+      "median_cagr_pct": 16.72,
+      "spread_x": 1.8,
+      "n_estimates": 3,
+      "claim_id": "CLM-0247",
+      "source_ids": [
+        "SRC-0211",
+        "SRC-0212",
+        "SRC-0213"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "scm",
+      "name": "Supply chain management software",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 33.39,
+          "cagr_pct": 9.01,
+          "url": "https://www.mordorintelligence.com/market-analysis/supply-chain-management-software"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 38.51,
+          "cagr_pct": 8.7,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/supply-chain-management-market-190997554.html"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 29.34,
+          "cagr_pct": 10.4,
+          "url": "https://www.fortunebusinessinsights.com/supply-chain-management-market-102977"
+        }
+      ],
+      "median_size_usd_b": 33.39,
+      "min_usd_b": 29.34,
+      "max_usd_b": 38.51,
+      "median_cagr_pct": 9.01,
+      "spread_x": 1.3,
+      "n_estimates": 3,
+      "claim_id": "CLM-0248",
+      "source_ids": [
+        "SRC-0214",
+        "SRC-0215",
+        "SRC-0216"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "fraud",
+      "name": "Fraud detection and prevention",
+      "estimates": [
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 35.3,
+          "cagr_pct": 18.1,
+          "url": "https://www.grandviewresearch.com/industry-analysis/fraud-detection-prevention-market"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 54.61,
+          "cagr_pct": 17.5,
+          "url": "https://www.fortunebusinessinsights.com/industry-reports/fraud-detection-and-prevention-market-100231"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 55.98,
+          "cagr_pct": 19.61,
+          "url": "https://www.mordorintelligence.com/industry-reports/global-fraud-detection-and-prevention-fdp-market-industry"
+        }
+      ],
+      "median_size_usd_b": 54.61,
+      "min_usd_b": 35.3,
+      "max_usd_b": 55.98,
+      "median_cagr_pct": 18.1,
+      "spread_x": 1.6,
+      "n_estimates": 3,
+      "claim_id": "CLM-0249",
+      "source_ids": [
+        "SRC-0217",
+        "SRC-0218",
+        "SRC-0219"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "finops",
+      "name": "Cloud FinOps",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 15.11,
+          "cagr_pct": 11.12,
+          "url": "https://www.fortunebusinessinsights.com/cloud-finops-market-112227"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 15.08,
+          "cagr_pct": 11.0,
+          "url": "https://www.gminsights.com/industry-analysis/cloud-finops-market"
+        },
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 2.4,
+          "cagr_pct": 17.5,
+          "url": "https://www.emergenresearch.com/industry-report/cloud-finops-market"
+        }
+      ],
+      "median_size_usd_b": 15.08,
+      "min_usd_b": 2.4,
+      "max_usd_b": 15.11,
+      "median_cagr_pct": 11.12,
+      "spread_x": 6.3,
+      "n_estimates": 3,
+      "claim_id": "CLM-0250",
+      "source_ids": [
+        "SRC-0220",
+        "SRC-0221",
+        "SRC-0222"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "agents",
+      "name": "AI agents",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 8.03,
+          "cagr_pct": 46.61,
+          "url": "https://www.fortunebusinessinsights.com/ai-agents-market-111574"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 7.84,
+          "cagr_pct": 46.3,
+          "url": "https://marketsandmarkets.com/Market-Reports/ai-agents-market-15761548.html"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 7.6,
+          "cagr_pct": 49.6,
+          "url": "https://www.grandviewresearch.com/industry-analysis/ai-agents-market-report"
+        }
+      ],
+      "median_size_usd_b": 7.84,
+      "min_usd_b": 7.6,
+      "max_usd_b": 8.03,
+      "median_cagr_pct": 46.61,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0251",
+      "source_ids": [
+        "SRC-0223",
+        "SRC-0224",
+        "SRC-0225"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "prior_auth",
+      "name": "Prior-authorization software",
+      "estimates": [
+        {
+          "publisher": "Verified Market Research",
+          "size_usd_b": 2.76,
+          "cagr_pct": 10.2,
+          "url": "https://www.verifiedmarketresearch.com/product/prior-authorization-software-market/"
+        },
+        {
+          "publisher": "Fortune Business Insights (AI-based)",
+          "size_usd_b": 0.7219,
+          "cagr_pct": 31.69,
+          "url": "https://www.fortunebusinessinsights.com/ai-based-prior-authorization-automation-market-118733"
+        },
+        {
+          "publisher": "Mordor Intelligence (AI-based)",
+          "size_usd_b": 1.5,
+          "cagr_pct": 19.38,
+          "url": "https://www.mordorintelligence.com/pt/industry-reports/ai-based-prior-authorization-market"
+        }
+      ],
+      "median_size_usd_b": 1.5,
+      "min_usd_b": 0.7219,
+      "max_usd_b": 2.76,
+      "median_cagr_pct": 19.38,
+      "spread_x": 3.8,
+      "n_estimates": 3,
+      "claim_id": "CLM-0252",
+      "source_ids": [
+        "SRC-0226",
+        "SRC-0227",
+        "SRC-0228"
+      ],
+      "confidence": "low"
+    },
+    {
+      "key": "legal_ai",
+      "name": "Legal AI software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 4.02,
+          "cagr_pct": 29.4,
+          "url": "https://www.fortunebusinessinsights.com/legal-ai-software-market-111369"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 3.11,
+          "cagr_pct": 28.3,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html"
+        },
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 2.48,
+          "cagr_pct": 10.91,
+          "url": "https://straitsresearch.com/report/ai-software-market-in-legal-industry"
+        }
+      ],
+      "median_size_usd_b": 3.11,
+      "min_usd_b": 2.48,
+      "max_usd_b": 4.02,
+      "median_cagr_pct": 28.3,
+      "spread_x": 1.6,
+      "n_estimates": 3,
+      "claim_id": "CLM-0253",
+      "source_ids": [
+        "SRC-0229",
+        "SRC-0230",
+        "SRC-0231"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "idv",
+      "name": "Identity verification and KYC",
+      "estimates": [
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 12.85,
+          "cagr_pct": 15.4,
+          "url": "https://www.emergenresearch.com/industry-report/identity-verification-market"
+        },
+        {
+          "publisher": "Market Research Future",
+          "size_usd_b": 15.12,
+          "cagr_pct": 12.18,
+          "url": "https://www.marketresearchfuture.com/reports/identity-verification-market/companies"
+        },
+        {
+          "publisher": "Maximize Market Research",
+          "size_usd_b": 13.44,
+          "cagr_pct": 15.4,
+          "url": "https://www.maximizemarketresearch.com/market-report/global-identity-verification-market/91493/"
+        }
+      ],
+      "median_size_usd_b": 13.44,
+      "min_usd_b": 12.85,
+      "max_usd_b": 15.12,
+      "median_cagr_pct": 15.4,
+      "spread_x": 1.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0254",
+      "source_ids": [
+        "SRC-0232",
+        "SRC-0233",
+        "SRC-0234"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "privacy",
+      "name": "Privacy management software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights (data privacy)",
+          "size_usd_b": 5.37,
+          "cagr_pct": 29.7,
+          "url": "https://www.fortunebusinessinsights.com/data-privacy-software-market-105420"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 7.0,
+          "cagr_pct": 16.7,
+          "url": "https://www.gminsights.com/industry-analysis/privacy-management-software-market"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 5.07,
+          "cagr_pct": 23.08,
+          "url": "https://www.mordorintelligence.com/industry-reports/privacy-management-software-market"
+        }
+      ],
+      "median_size_usd_b": 5.37,
+      "min_usd_b": 5.07,
+      "max_usd_b": 7.0,
+      "median_cagr_pct": 23.08,
+      "spread_x": 1.4,
+      "n_estimates": 3,
+      "claim_id": "CLM-0255",
+      "source_ids": [
+        "SRC-0235",
+        "SRC-0236",
+        "SRC-0237"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "predmaint",
+      "name": "Predictive maintenance",
+      "estimates": [
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 14.2,
+          "cagr_pct": 27.9,
+          "url": "https://www.grandviewresearch.com/industry-analysis/predictive-maintenance-market"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 13.65,
+          "cagr_pct": 24.3,
+          "url": "https://www.fortunebusinessinsights.com/predictive-maintenance-market-102104"
+        },
+        {
+          "publisher": "IMARC Group",
+          "size_usd_b": 15.6,
+          "cagr_pct": 21.01,
+          "url": "https://www.imarcgroup.com/predictive-maintenance-market"
+        }
+      ],
+      "median_size_usd_b": 14.2,
+      "min_usd_b": 13.65,
+      "max_usd_b": 15.6,
+      "median_cagr_pct": 24.3,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0256",
+      "source_ids": [
+        "SRC-0238",
+        "SRC-0239",
+        "SRC-0240"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "aigov",
+      "name": "AI governance",
+      "estimates": [
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 0.8392,
+          "cagr_pct": 31.4,
+          "url": "https://www.gminsights.com/industry-analysis/ai-governance-market"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 0.34,
+          "cagr_pct": 28.15,
+          "url": "https://www.mordorintelligence.com/industry-reports/ai-governance-market"
+        },
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 0.37,
+          "cagr_pct": 27.08,
+          "url": "https://straitsresearch.com/report/ai-governance-market"
+        }
+      ],
+      "median_size_usd_b": 0.37,
+      "min_usd_b": 0.34,
+      "max_usd_b": 0.8392,
+      "median_cagr_pct": 28.15,
+      "spread_x": 2.5,
+      "n_estimates": 3,
+      "claim_id": "CLM-0257",
+      "source_ids": [
+        "SRC-0241",
+        "SRC-0242",
+        "SRC-0243"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "carbon",
+      "name": "Carbon accounting software",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 22.51,
+          "cagr_pct": 22.2,
+          "url": "https://www.fortunebusinessinsights.com/carbon-accounting-software-market-107292"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 14.1,
+          "cagr_pct": 21.9,
+          "url": "https://www.grandviewresearch.com/industry-analysis/carbon-accounting-software-market-report"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 23.53,
+          "cagr_pct": 26.78,
+          "url": "https://www.mordorintelligence.com/industry-reports/carbon-accounting-market"
+        }
+      ],
+      "median_size_usd_b": 22.51,
+      "min_usd_b": 14.1,
+      "max_usd_b": 23.53,
+      "median_cagr_pct": 22.2,
+      "spread_x": 1.7,
+      "n_estimates": 3,
+      "claim_id": "CLM-0258",
+      "source_ids": [
+        "SRC-0244",
+        "SRC-0245",
+        "SRC-0246"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "dataobs",
+      "name": "Data observability",
+      "estimates": [
+        {
+          "publisher": "SNS Insider",
+          "size_usd_b": 2.9,
+          "cagr_pct": 11.6,
+          "url": "https://www.snsinsider.com/reports/data-observability-market-6375"
+        },
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 3.15,
+          "cagr_pct": 11.42,
+          "url": "https://www.mordorintelligence.com/industry-reports/data-observability-market"
+        },
+        {
+          "publisher": "Spherical Insights",
+          "size_usd_b": 1.927,
+          "cagr_pct": 15.44,
+          "url": "https://www.sphericalinsights.com/reports/data-observability-market"
+        }
+      ],
+      "median_size_usd_b": 2.9,
+      "min_usd_b": 1.927,
+      "max_usd_b": 3.15,
+      "median_cagr_pct": 11.6,
+      "spread_x": 1.6,
+      "n_estimates": 3,
+      "claim_id": "CLM-0259",
+      "source_ids": [
+        "SRC-0247",
+        "SRC-0248",
+        "SRC-0249"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "tax",
+      "name": "Tax software",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 26.53,
+          "cagr_pct": 11.82,
+          "url": "https://mordorintelligence.com/industry-reports/tax-software-market"
+        },
+        {
+          "publisher": "Grand View Research (tax management)",
+          "size_usd_b": 23.94,
+          "cagr_pct": 11.3,
+          "url": "https://www.grandviewresearch.com/horizon/outlook/tax-management-software-market-size/global"
+        },
+        {
+          "publisher": "Expert Market Research (tax management)",
+          "size_usd_b": 22.78,
+          "cagr_pct": 10.5,
+          "url": "https://www.expertmarketresearch.com/reports/tax-management-software-market"
+        }
+      ],
+      "median_size_usd_b": 23.94,
+      "min_usd_b": 22.78,
+      "max_usd_b": 26.53,
+      "median_cagr_pct": 11.3,
+      "spread_x": 1.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0260",
+      "source_ids": [
+        "SRC-0250",
+        "SRC-0251",
+        "SRC-0252"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "tms",
+      "name": "Transportation management systems",
+      "estimates": [
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 18.7,
+          "cagr_pct": 9.8,
+          "url": "https://www.fortunebusinessinsights.com/transportation-management-system-market-105954"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 18.6,
+          "cagr_pct": 17.9,
+          "url": "https://www.grandviewresearch.com/industry-analysis/transportation-management-systems-market"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 15.0,
+          "cagr_pct": 10.6,
+          "url": "https://www.gminsights.com/industry-analysis/transportation-management-system-market"
+        }
+      ],
+      "median_size_usd_b": 18.6,
+      "min_usd_b": 15.0,
+      "max_usd_b": 18.7,
+      "median_cagr_pct": 10.6,
+      "spread_x": 1.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0261",
+      "source_ids": [
+        "SRC-0253",
+        "SRC-0254",
+        "SRC-0255"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "voice",
+      "name": "AI voice agents",
+      "estimates": [
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 2.5,
+          "cagr_pct": 39.0,
+          "url": "https://www.grandviewresearch.com/industry-analysis/ai-voice-agents-market-report"
+        },
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 2.32,
+          "cagr_pct": 42.0,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/voice-agents-market-174295232.html"
+        },
+        {
+          "publisher": "Astute Analytica",
+          "size_usd_b": 3.0,
+          "cagr_pct": 31.1,
+          "url": "https://www.astuteanalytica.com/ja/industry-report/ai-voice-agent-market"
+        }
+      ],
+      "median_size_usd_b": 2.5,
+      "min_usd_b": 2.32,
+      "max_usd_b": 3.0,
+      "median_cagr_pct": 39.0,
+      "spread_x": 1.3,
+      "n_estimates": 3,
+      "claim_id": "CLM-0262",
+      "source_ids": [
+        "SRC-0256",
+        "SRC-0257",
+        "SRC-0258"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "constr_est",
+      "name": "Construction estimating software",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 2.73,
+          "cagr_pct": 12.66,
+          "url": "https://mordorintelligence.com/industry-reports/construction-estimating-software-market"
+        },
+        {
+          "publisher": "The Business Research Company",
+          "size_usd_b": 1.56,
+          "cagr_pct": 9.3,
+          "url": "https://thebusinessresearchcompany.com/report/construction-estimating-software-global-market-report"
+        }
+      ],
+      "median_size_usd_b": 2.145,
+      "min_usd_b": 1.56,
+      "max_usd_b": 2.73,
+      "median_cagr_pct": 10.98,
+      "spread_x": 1.8,
+      "n_estimates": 2,
+      "claim_id": "CLM-0263",
+      "source_ids": [
+        "SRC-0259",
+        "SRC-0260"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "constr_sw",
+      "name": "Construction software",
+      "estimates": [
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 17.85,
+          "cagr_pct": 13.5,
+          "url": "https://www.emergenresearch.com/industry-report/construction-software-market"
+        },
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 10.4,
+          "cagr_pct": 9.4,
+          "url": "https://straitsresearch.com/report/construction-software-market"
+        }
+      ],
+      "median_size_usd_b": 14.125,
+      "min_usd_b": 10.4,
+      "max_usd_b": 17.85,
+      "median_cagr_pct": 11.45,
+      "spread_x": 1.7,
+      "n_estimates": 2,
+      "claim_id": "CLM-0264",
+      "source_ids": [
+        "SRC-0261",
+        "SRC-0262"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "aicode",
+      "name": "AI code generation and assistants",
+      "estimates": [
+        {
+          "publisher": "Emergen Research",
+          "size_usd_b": 5.2,
+          "cagr_pct": 27.0,
+          "url": "https://www.emergenresearch.com/industry-report/ai-code-generation-market"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 7.88,
+          "cagr_pct": 27.57,
+          "url": "https://www.fortunebusinessinsights.com/ai-code-tools-market-111725"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 8.5,
+          "cagr_pct": 22.5,
+          "url": "https://www.grandviewresearch.com/industry-analysis/ai-code-assistants-market-report"
+        }
+      ],
+      "median_size_usd_b": 7.88,
+      "min_usd_b": 5.2,
+      "max_usd_b": 8.5,
+      "median_cagr_pct": 27.0,
+      "spread_x": 1.6,
+      "n_estimates": 3,
+      "claim_id": "CLM-0265",
+      "source_ids": [
+        "SRC-0263",
+        "SRC-0264",
+        "SRC-0265"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "soar",
+      "name": "Security orchestration, automation and response",
+      "estimates": [
+        {
+          "publisher": "Mordor Intelligence",
+          "size_usd_b": 1.87,
+          "cagr_pct": 18.82,
+          "url": "https://www.mordorintelligence.com/industry-reports/security-orchestration-automation-and-response-market"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 2.3,
+          "cagr_pct": 14.7,
+          "url": "https://www.grandviewresearch.com/industry-analysis/security-orchestration-automation-response-market-report"
+        },
+        {
+          "publisher": "TechSci Research",
+          "size_usd_b": 4.04,
+          "cagr_pct": 15.15,
+          "url": "https://www.techsciresearch.com/report/security-orchestration-automation-and-response-market/24707.html"
+        }
+      ],
+      "median_size_usd_b": 2.3,
+      "min_usd_b": 1.87,
+      "max_usd_b": 4.04,
+      "median_cagr_pct": 15.15,
+      "spread_x": 2.2,
+      "n_estimates": 3,
+      "claim_id": "CLM-0266",
+      "source_ids": [
+        "SRC-0266",
+        "SRC-0267",
+        "SRC-0268"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "loan",
+      "name": "Loan origination software",
+      "estimates": [
+        {
+          "publisher": "Next Move Strategy Consulting",
+          "size_usd_b": 6.8,
+          "cagr_pct": 13.9,
+          "url": "https://www.nextmsc.com/report/loan-origination-software-market-ic5362"
+        },
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 6.6,
+          "cagr_pct": 10.5,
+          "url": "https://straitsresearch.com/es/report/loan-origination-software-market"
+        },
+        {
+          "publisher": "Research Nester",
+          "size_usd_b": 6.5,
+          "cagr_pct": 15.0,
+          "url": "https://www.researchnester.com/reports/loan-origination-software-market/8072"
+        }
+      ],
+      "median_size_usd_b": 6.6,
+      "min_usd_b": 6.5,
+      "max_usd_b": 6.8,
+      "median_cagr_pct": 13.9,
+      "spread_x": 1.0,
+      "n_estimates": 3,
+      "claim_id": "CLM-0267",
+      "source_ids": [
+        "SRC-0269",
+        "SRC-0270",
+        "SRC-0271"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "fsm",
+      "name": "Field service management software",
+      "estimates": [
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 5.1,
+          "cagr_pct": 12.5,
+          "url": "https://marketsandmarkets.com/Market-Reports/field-service-management-market-209977425.html"
+        },
+        {
+          "publisher": "Global Market Insights",
+          "size_usd_b": 5.49,
+          "cagr_pct": 16.0,
+          "url": "https://www.gminsights.com/industry-analysis/field-service-management-market"
+        },
+        {
+          "publisher": "Polaris Market Research",
+          "size_usd_b": 5.08,
+          "cagr_pct": 12.2,
+          "url": "https://www.polarismarketresearch.com/industry-analysis/field-service-management-market"
+        }
+      ],
+      "median_size_usd_b": 5.1,
+      "min_usd_b": 5.08,
+      "max_usd_b": 5.49,
+      "median_cagr_pct": 12.5,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0268",
+      "source_ids": [
+        "SRC-0272",
+        "SRC-0273",
+        "SRC-0274"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "modern",
+      "name": "Application modernization",
+      "estimates": [
+        {
+          "publisher": "MarketsandMarkets",
+          "size_usd_b": 22.67,
+          "cagr_pct": 14.6,
+          "url": "https://www.marketsandmarkets.com/Market-Reports/application-modernization-services-market-149625724.html"
+        },
+        {
+          "publisher": "Verified Market Research",
+          "size_usd_b": 21.32,
+          "cagr_pct": 18.7,
+          "url": "https://www.verifiedmarketresearch.com/product/application-modernization-market/"
+        },
+        {
+          "publisher": "Polaris Market Research",
+          "size_usd_b": 20.55,
+          "cagr_pct": 16.5,
+          "url": "https://www.polarismarketresearch.com/industry-analysis/application-modernization-services-market"
+        }
+      ],
+      "median_size_usd_b": 21.32,
+      "min_usd_b": 20.55,
+      "max_usd_b": 22.67,
+      "median_cagr_pct": 16.5,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0269",
+      "source_ids": [
+        "SRC-0275",
+        "SRC-0276",
+        "SRC-0277"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "key": "trade",
+      "name": "Trade management software",
+      "estimates": [
+        {
+          "publisher": "Straits Research",
+          "size_usd_b": 1.3,
+          "cagr_pct": 9.3,
+          "url": "https://straitsresearch.com/report/trade-management-software-market"
+        },
+        {
+          "publisher": "Grand View Research",
+          "size_usd_b": 1.4,
+          "cagr_pct": 10.1,
+          "url": "https://www.grandviewresearch.com/industry-analysis/trade-management-software-market"
+        },
+        {
+          "publisher": "Fortune Business Insights",
+          "size_usd_b": 1.267,
+          "cagr_pct": 8.5,
+          "url": "https://www.fortunebusinessinsights.com/trade-management-software-market-106816"
+        }
+      ],
+      "median_size_usd_b": 1.3,
+      "min_usd_b": 1.267,
+      "max_usd_b": 1.4,
+      "median_cagr_pct": 9.3,
+      "spread_x": 1.1,
+      "n_estimates": 3,
+      "claim_id": "CLM-0270",
+      "source_ids": [
+        "SRC-0278",
+        "SRC-0279",
+        "SRC-0280"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

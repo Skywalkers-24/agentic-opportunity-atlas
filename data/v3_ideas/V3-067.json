@@ -1,0 +1,443 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-067",
+  "title": "AgentOps",
+  "name": "Fleet management for enterprise AI agents",
+  "upgrades": "MI-100",
+  "buyer": "IT and AI platform teams",
+  "agent_does": "inventories every agent, its owner, tools, cost and outcomes, and enforces policies and retirement",
+  "human_gate": "the platform team approves changes",
+  "revolution": "Companies run agents like a workforce: hired, measured and retired.",
+  "biggest_risk": "Hyperscalers bundle agent management",
+  "price_usd_month": 3000,
+  "themes": [
+    "ai_infrastructure",
+    "ai_governance_security"
+  ],
+  "task_type": "agents_general",
+  "keywords": [
+    "agent",
+    "governance",
+    "observability",
+    "management"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "tailwind",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "cloud and ITSM vendors",
+    "regulation": "AI governance rules and insurer controls"
+  },
+  "market": {
+    "key": "llm_observability",
+    "name": "LLM observability or AI observability",
+    "median": 1.35,
+    "min": 1.24,
+    "max": 1.97,
+    "n": 4,
+    "spread_x": 1.6,
+    "cagr_median": 33.1,
+    "conservative": false,
+    "size_used": 1.35,
+    "cagr_used": 33.1,
+    "estimates": [
+      {
+        "publisher": "MarketsandMarkets",
+        "base_year": 2025,
+        "size_usd_b": 1.24,
+        "cagr_pct": 40.0,
+        "forecast_period": "2026-2032",
+        "url": "https://www.marketsandmarkets.com/Market-Reports/ai-observability-market-1103999.html"
+      },
+      {
+        "publisher": "Emergen Research",
+        "base_year": 2025,
+        "size_usd_b": 1.45,
+        "cagr_pct": 30.0,
+        "forecast_period": "2026-2035",
+        "url": "https://www.emergenresearch.com/industry-report/ai-observability-market"
+      },
+      {
+        "publisher": "Meticulous Research",
+        "base_year": 2025,
+        "size_usd_b": 1.25,
+        "cagr_pct": 22.8,
+        "forecast_period": "2026-2036",
+        "url": "https://www.meticulousresearch.com/product/ai-observability-market-6879"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 1.97,
+        "cagr_pct": 36.2,
+        "forecast_period": "2025-2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/large-language-model-llm-observability-platform-global-market-report"
+      }
+    ]
+  },
+  "other_markets": [
+    "aigov"
+  ],
+  "labor": [],
+  "occupations": [
+    "151211"
+  ],
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "exit": true,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ],
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ]
+    },
+    {
+      "key": "braintrust",
+      "company": "Braintrust",
+      "relevance": "adjacent",
+      "points": 76,
+      "funding": "USD 80M Series B at USD 800M post-money, Feb 2026, led by Iconiq with a16z and Greylock.",
+      "val_b": 0.8,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "Evaluation and observability platform for AI applications.",
+      "how": "Captures agent traces, runs automated evals in CI and can block a merge when evals fail (company-reported), plus production monitoring.",
+      "unique": "Evals, traces and release gating in one workflow, aimed at teams shipping agents.",
+      "why_funded": "Press frames it as the observability layer for AI quality; Gartner (via MarkTechPost) expects LLM observability in half of GenAI deployments by 2028.",
+      "urls": [
+        "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
+        "https://thereliabilitylayer.substack.com/p/the-reliability-layer-has-a-map-now"
+      ],
+      "claim_id": "CLM-0271",
+      "source_ids": [
+        "SRC-0281",
+        "SRC-0282"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_16",
+    "b1_25",
+    "b2_01",
+    "b2_02",
+    "b2_19"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "b2_07",
+    "b2_08",
+    "b2_10",
+    "b2_14",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_05",
+    "c_22",
+    "c_24",
+    "c_25"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 1,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.73,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "governance",
+      "observability",
+      "management"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Pennant",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "The World Model for Corporate Governance",
+        "source": "YC"
+      },
+      {
+        "name": "BotCity",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Observability and Governance for AI-Generated Python scripts.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "LLM observability or AI observability: USD 1.35B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 33.1% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "8 supporting analyst predictions; 9 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task agents_general: level B, counter-evidence (4 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "2 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "2 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Oasis Security (adjacent): USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "regulation = tailwind"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 90.0,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.6,
+    "judgments_one_notch_worse": 82.2
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "carried over from MI-100 (category prior 'SEC' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0354",
+    "CLM-0286",
+    "CLM-0271",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0451",
+    "CLM-0459",
+    "CLM-0473",
+    "CLM-0474",
+    "CLM-0491",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0479",
+    "CLM-0480",
+    "CLM-0482",
+    "CLM-0486",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0512",
+    "CLM-0529",
+    "CLM-0531",
+    "CLM-0532"
+  ],
+  "source_ids": [
+    "SRC-0281",
+    "SRC-0282",
+    "SRC-0303",
+    "SRC-0304",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0485",
+    "SRC-0486",
+    "SRC-0487",
+    "SRC-0488",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0765",
+    "SRC-0766",
+    "SRC-0773",
+    "SRC-0783",
+    "SRC-0786",
+    "SRC-0787",
+    "SRC-0790",
+    "SRC-0791",
+    "SRC-0793",
+    "SRC-0797",
+    "SRC-0802",
+    "SRC-0812",
+    "SRC-0829",
+    "SRC-0831",
+    "SRC-0832"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 40
+}

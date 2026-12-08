@@ -1,0 +1,328 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-020",
+  "title": "AgentLedger",
+  "name": "Audit trail for agent actions under AI-governance rules",
+  "rewrites": "IDEA-020",
+  "buyer": "Compliance leads deploying agents",
+  "agent_does": "records each agent action with inputs, approvals and outcomes in a tamper-evident log",
+  "human_gate": "compliance reviews exceptions",
+  "wedge_vs_analog": "AI governance is a small market today (USD 0.34 to 0.84B) growing 27 to 31% a year. OneTrust is adding AI governance to its suite.",
+  "price_usd_month": 199,
+  "biggest_risk": "Small market and bundling by privacy suites",
+  "category_market": {
+    "key": "aigov",
+    "name": "AI governance",
+    "median_size_usd_b": 0.37,
+    "min_usd_b": 0.34,
+    "max_usd_b": 0.8392,
+    "median_cagr_pct": 28.15,
+    "spread_x": 2.5,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 0.8392,
+        "cagr_pct": 31.4,
+        "url": "https://www.gminsights.com/industry-analysis/ai-governance-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 0.34,
+        "cagr_pct": 28.15,
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-governance-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 0.37,
+        "cagr_pct": 27.08,
+        "url": "https://straitsresearch.com/report/ai-governance-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.019,
+  "analogs": [
+    {
+      "key": "oasis",
+      "company": "Oasis Security",
+      "relevance": "adjacent",
+      "points": 8,
+      "funding": "USD 120M Series B (Mar 2026, USD 195M total); Cyera LOI about USD 1B (28 Jul 2026).",
+      "val_b": 1.0,
+      "as_of": "2026-07",
+      "does": "Agentic access management: inventory, ownership and control for machine and AI-agent identities.",
+      "how": "Discovers non-human identities and enforces least privilege.",
+      "unique": "Focus on agent and machine identities.",
+      "why_funded": "Agents multiply credentials; Cyera signed a letter of intent to acquire it for about USD 1B.",
+      "claim_id": "CLM-0286",
+      "source_ids": [
+        "SRC-0303",
+        "SRC-0304"
+      ],
+      "urls": [
+        "https://www.securityweek.com/oasis-security-raises-120-million-for-agentic-access-management/",
+        "https://www.crn.com/news/security/2026/5-things-to-know-about-cyera-s-deal-to-acquire-oasis-security"
+      ]
+    },
+    {
+      "key": "onetrust",
+      "company": "OneTrust",
+      "relevance": "adjacent",
+      "points": 7,
+      "funding": "Last priced USD 4.5B (Jul 2023, USD 150M); over USD 1.1B raised.",
+      "val_b": 4.5,
+      "as_of": "2023-07",
+      "does": "Privacy, consent, GRC and AI governance suite (14,000 customers per a competitor).",
+      "how": "Modules for consent, assessments, data mapping and third-party risk.",
+      "unique": "Broad suite incumbent; CEO changed Feb 2026.",
+      "why_funded": "Privacy law created a compliance purchase.",
+      "claim_id": "CLM-0306",
+      "source_ids": [
+        "SRC-0333",
+        "SRC-0334"
+      ],
+      "urls": [
+        "https://www.ciopages.com/compare/onetrust-vs-transcend",
+        "https://tooldirectory.ai/tools/one-trust"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 48,
+    "size": 2,
+    "growth": 15,
+    "analog_proof": 8,
+    "yc_demand": 15,
+    "ai_shift": 4,
+    "whitespace": 4,
+    "sensitivity": {
+      "share_halved": 48,
+      "share_doubled": 48
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": true,
+  "gap_to_threshold": {
+    "points_missing": 42,
+    "by_part": {
+      "size": 23,
+      "growth": 0,
+      "analog_proof": 12,
+      "yc_demand": 0,
+      "ai_shift": 11,
+      "whitespace": 6
+    }
+  },
+  "yc_signal": {
+    "yc_total": 19,
+    "yc_early": 8,
+    "yc_late": 11,
+    "antler": 3,
+    "recent": 14,
+    "rate_multiple": 1.0,
+    "early_per_batch": 1.0,
+    "late_per_batch": 1.0,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "GetTeddy",
+        "cohort": "Antler 2026",
+        "status": "unknown",
+        "one_liner": "Agentic compliance for ISO 27001, SOC 2, TISAX and more: Teddy does the GRC work your team doesn't have time for.",
+        "source": "Antler"
+      },
+      {
+        "name": "Hickory & Company",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Hickory is agentic compliance and BSA for banks and fintechs",
+        "source": "YC"
+      },
+      {
+        "name": "Wise Applications",
+        "cohort": "Antler 2026",
+        "status": "unknown",
+        "one_liner": "AI Operating System in automotive R&D for test fleet management, compliance and audit-traceability.",
+        "source": "Antler"
+      },
+      {
+        "name": "Cotool",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Security operations optimized for agents.",
+        "source": "YC"
+      },
+      {
+        "name": "Denki",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "The full-stack AI financial audit firm",
+        "source": "YC"
+      },
+      {
+        "name": "Golf",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "Agentic AI Security and Governance",
+        "source": "YC"
+      },
+      {
+        "name": "Multifactor",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "Zero-trust authentication, authorization, and auditing for AI agents",
+        "source": "YC"
+      },
+      {
+        "name": "Resollect",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "An intelligent, Agentic AI-powered recovery platform that seamlessly connects financial institutions, legal teams, recovery agents, and valuers on a single secure, auditable, and fully automated system.",
+        "source": "Antler"
+      },
+      {
+        "name": "Tergle",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI Agents for Audit",
+        "source": "YC"
+      },
+      {
+        "name": "Trava",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI agents for global trade compliance",
+        "source": "YC"
+      },
+      {
+        "name": "truthsystems",
+        "cohort": "Summer 2025",
+        "status": "Active",
+        "one_liner": "Automatically blocking risky behavior with real-time governance agents",
+        "source": "YC"
+      },
+      {
+        "name": "Guide Labs",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Frontier models and agents you can learn from, audit, and steer.",
+        "source": "YC"
+      },
+      {
+        "name": "Luthor",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "Real-time governance for enterprise communications",
+        "source": "YC"
+      },
+      {
+        "name": "Reform",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI Agents for high-stakes work.",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 42.0,
+    "basis": "carried over from the earlier evaluation of IDEA-020; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 3,
+      "budget_payment": 3,
+      "solo_feasibility": 6,
+      "distribution": 4,
+      "unit_economics": 7,
+      "differentiation": 0,
+      "technical_feasibility": 7,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 14,
+  "lookalikes": [
+    {
+      "name": "Guide Labs",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Frontier models and agents you can learn from, audit, and steer."
+    },
+    {
+      "name": "Reform",
+      "cohort": "YC Winter 2024",
+      "one_liner": "AI Agents for high-stakes work."
+    },
+    {
+      "name": "Luthor",
+      "cohort": "YC Fall 2024",
+      "one_liner": "Real-time governance for enterprise communications"
+    },
+    {
+      "name": "Trava",
+      "cohort": "YC Winter 2025",
+      "one_liner": "AI agents for global trade compliance"
+    },
+    {
+      "name": "Tergle",
+      "cohort": "YC Winter 2025",
+      "one_liner": "AI Agents for Audit"
+    },
+    {
+      "name": "Golf",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Agentic AI Security and Governance"
+    },
+    {
+      "name": "Cotool",
+      "cohort": "YC Spring 2025",
+      "one_liner": "Security operations optimized for agents."
+    },
+    {
+      "name": "truthsystems",
+      "cohort": "YC Summer 2025",
+      "one_liner": "Automatically blocking risky behavior with real-time governance agents"
+    }
+  ],
+  "keywords": [
+    "audit",
+    "governance",
+    "ai act",
+    "agent",
+    "compliance"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 41877,
+  "share_of_serviceable_for_100m_arr": 5.263,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0257",
+    "CLM-0286",
+    "CLM-0306"
+  ],
+  "source_ids": [
+    "SRC-0241",
+    "SRC-0242",
+    "SRC-0243",
+    "SRC-0303",
+    "SRC-0304",
+    "SRC-0333",
+    "SRC-0334"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 53
+}

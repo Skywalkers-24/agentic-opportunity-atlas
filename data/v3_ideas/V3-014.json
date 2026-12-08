@@ -1,0 +1,569 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-014",
+  "title": "SubmissionIQ",
+  "name": "Commercial underwriting submission agent",
+  "upgrades": "MI-092",
+  "buyer": "Underwriters at commercial insurers and MGAs",
+  "agent_does": "reads broker submissions, extracts exposures, checks appetite and third-party data and drafts the underwriting summary",
+  "human_gate": "the underwriter decides",
+  "revolution": "Underwriters quote the submissions they used to decline for lack of time.",
+  "biggest_risk": "Crowded with funded rivals",
+  "price_usd_month": 6000,
+  "themes": [
+    "insurance"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "underwriting",
+    "submission",
+    "insurance",
+    "broker"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "policy admin platforms",
+    "regulation": "underwriting decisions stay human"
+  },
+  "market": {
+    "key": "ai_insurance",
+    "name": "AI in insurance",
+    "median": 14.98,
+    "min": 9.0,
+    "max": 20.9,
+    "n": 4,
+    "spread_x": 2.3,
+    "cagr_median": 32.85,
+    "conservative": false,
+    "size_used": 14.98,
+    "cagr_used": 32.85,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 10.36,
+        "cagr_pct": 35.7,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/ai-in-insurance-market-114760"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 19.6,
+        "cagr_pct": 34.2,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-in-insurance-market"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 9.0,
+        "cagr_pct": 27.0,
+        "forecast_period": "to 2033",
+        "url": "https://www.verifiedmarketresearch.com/product/ai-in-insurance-market/"
+      },
+      {
+        "publisher": "Market Research Future",
+        "base_year": 2025,
+        "size_usd_b": 20.9,
+        "cagr_pct": 31.5,
+        "forecast_period": "2026-2035",
+        "url": "https://www.marketresearchfuture.com/de/reports/ai-in-insurance-market-8465"
+      }
+    ]
+  },
+  "other_markets": [
+    "insurtech"
+  ],
+  "labor": [],
+  "occupations": [
+    "132053"
+  ],
+  "analogs": [
+    {
+      "key": "sixfold",
+      "company": "Sixfold",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 30M Series B (round size), Jan 2026, led by Brewer Lane with strategic investment from Guidewire, plus Bessemer and Salesforce Ventures; total over USD 50M; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "AI underwriting platform that runs underwriting tasks end to end for P&C and life and health insurers.",
+      "how": "AI agents execute submission work inside underwriters' existing workbenches, policy admin systems and email, while underwriters set risk appetite.",
+      "unique": "No rip-and-replace; 1M+ submissions processed across 40+ lines for insurers with USD 265B gross written premium.",
+      "why_funded": "Company cites proven production use: Skyward cut quote response time 35%; Zurich saves up to 2 hours per submission.",
+      "urls": [
+        "https://www.sixfold.ai/content/post/series-b-ai-underwriter",
+        "https://iireporter.com/sixfold-raises-30-million-series-b/",
+        "https://coverager.com/sixfold-raises-30m-series-b/"
+      ],
+      "claim_id": "CLM-0377",
+      "source_ids": [
+        "SRC-0563",
+        "SRC-0564",
+        "SRC-0565"
+      ]
+    },
+    {
+      "key": "kalepa",
+      "company": "Kalepa",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "USD 75M Series B (round size) at USD 470M valuation, Nov 2026, led by Updata Partners with IA Ventures and Inspired Capital; total USD 91M",
+      "val_b": 0.47,
+      "exit": false,
+      "as_of": "2026-11",
+      "does": "Insurance-specific AI that performs and orchestrates work across operations, underwriting, pricing and portfolio management.",
+      "how": "An insurance-specific AI harness coordinates agents, matches autonomy to task risk, routes approvals to staff and verifies results for audit.",
+      "unique": "Customers report 30% to 60% more premium per underwriter, 58% shorter quote time and a 960 bps combined ratio gain.",
+      "why_funded": "Company tripled revenue and customer count in a year and has been cash flow positive for over two years.",
+      "urls": [
+        "https://kalepa.com/news-posts/kalepa-raises-75-million-series-b",
+        "https://www.businesswire.com/news/home/20261105796873/en/Kalepa-Raises-$75-Million-at-a-$470-Million-Valuation-to-Bring-Professional-Grade-AI-to-Every-Task-in-the-Insurance-Value-Chain",
+        "https://coverager.com/kalepa-raises-75-million/"
+      ],
+      "claim_id": "CLM-0378",
+      "source_ids": [
+        "SRC-0566",
+        "SRC-0567",
+        "SRC-0568"
+      ]
+    },
+    {
+      "key": "federato",
+      "company": "Federato",
+      "relevance": "direct",
+      "points": 74,
+      "funding": "USD 40M Series C, USD 80M total.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-12",
+      "does": "AI-native underwriting platform for insurers.",
+      "how": "Risk-selection workflow across the policy lifecycle.",
+      "unique": "Used by large insurers and MGAs.",
+      "why_funded": "Underwriters spend time on submission handling.",
+      "urls": [
+        "https://www.federato.ai/articles/federato-raises-80-million-to-date-with-series-c-accelerating-ai-era-for-insurance"
+      ],
+      "claim_id": "CLM-0300",
+      "source_ids": [
+        "SRC-0324"
+      ]
+    },
+    {
+      "key": "hyperexponential",
+      "company": "hyperexponential",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "Guidewire (NYSE: GWRE) agreed Oct 27, 2026 to acquire it for USD 1.7B base cash plus up to USD 400M contingent on recurring revenue targets; close expected in Guidewire fiscal Q2 2027. Prior round USD 73M Series B (Jan 2024)",
+      "val_b": 1.7,
+      "exit": true,
+      "as_of": "2026-10",
+      "does": "AI-native underwriting and pricing platform (hx) for commercial P&C insurers and reinsurers.",
+      "how": "Specialist AI works across clearance, triage, risk assessment, appetite and pricing, combining distributed data, expert judgment and portfolio context.",
+      "unique": "Pairs actuarial pricing expertise with software engineering to deploy pricing models, including for niche specialty lines.",
+      "why_funded": "Guidewire said the deal positions it to define agentic underwriting, with AI agents helping underwriters and actuaries assess and price risk.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1528396/000119312526432656/d121813dex991.htm",
+        "https://www.insurtechinsights.com/news/1-7bn-deal-guidewire-to-acquire-ai-underwriting-and-pricing-software-firm-hyperexponential/7032/",
+        "https://www.hyperexponential.com/about-us/"
+      ],
+      "claim_id": "CLM-0381",
+      "source_ids": [
+        "SRC-0575",
+        "SRC-0576",
+        "SRC-0577"
+      ]
+    },
+    {
+      "key": "pibit",
+      "company": "Pibit.ai",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 7M Series A (round size), Nov 2025, led by Stellaris Venture Partners with Y Combinator and Arali Ventures; valuation not disclosed",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "AI underwriting platform (CURE) for commercial insurers and MGAs that turns messy submissions into decision-ready output.",
+      "how": "Modules handle triage, document parsing, data enrichment, portfolio-specific risk scoring and workflow orchestration, with a human verification layer.",
+      "unique": "Focus on explainable, audit-ready AI that supports underwriters rather than replacing them.",
+      "why_funded": "Stellaris cited automating manual, inconsistent underwriting reviews; clients report up to 85% faster cycles and 700 bps loss ratio gains.",
+      "urls": [
+        "https://finance.yahoo.com/news/pibit-ai-lands-7m-series-140000893.html",
+        "https://iireporter.com/pibit-ai-raises-7m-to-advance-ai-underwriting-platform/",
+        "https://b2b.economictimes.indiatimes.com/news/entrepreneur/pibitai-secures-7-million-series-a-funding-to-revolutionize-underwriting-automation/125485535"
+      ],
+      "claim_id": "CLM-0380",
+      "source_ids": [
+        "SRC-0572",
+        "SRC-0573",
+        "SRC-0574"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 15,
+    "yc_early": 2,
+    "yc_late": 13,
+    "antler": 1,
+    "recent": 14,
+    "rate_multiple": 4.73,
+    "early_per_batch": 0.25,
+    "late_per_batch": 1.18,
+    "active_share": 0.8,
+    "yc_acquired": 2,
+    "keywords_used": [
+      "underwriting",
+      "submission",
+      "insurance",
+      "broker"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Covera",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Covera gets insurance brokers to quote first and win more business.",
+        "source": "YC"
+      },
+      {
+        "name": "Ignition Benefits",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "The AI-Native Benefits Brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "Kinro",
+        "cohort": "Spring 2026",
+        "status": "Active",
+        "one_liner": "Autonomous insurance brokerage for small businesses",
+        "source": "YC"
+      },
+      {
+        "name": "Panta",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI Native Commercial Insurance Brokerage ",
+        "source": "YC"
+      },
+      {
+        "name": "Acolite",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "AI Native Commercial Insurance Broker",
+        "source": "YC"
+      },
+      {
+        "name": "Casey",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "Casey is an AI-native commercial insurance brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "Fernstone",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "AI-native insurance brokerage. ",
+        "source": "YC"
+      },
+      {
+        "name": "Harper",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI-native commercial insurance brokerage",
+        "source": "YC"
+      },
+      {
+        "name": "Vantel",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "AI Platform for Commercial Insurance Brokerages",
+        "source": "YC"
+      },
+      {
+        "name": "Blume Benefits",
+        "cohort": "Winter 2024",
+        "status": "Inactive",
+        "one_liner": "The AI copilot for health insurance brokers.",
+        "source": "YC"
+      },
+      {
+        "name": "Harper",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "AI-native commercial insurance brokerage with automated end-to-end workflow.",
+        "source": "Antler"
+      },
+      {
+        "name": "Lucite",
+        "cohort": "Winter 2024",
+        "status": "Acquired",
+        "one_liner": "Supercharging Insurance Brokers & Advisors",
+        "source": "YC"
+      },
+      {
+        "name": "RiskCube",
+        "cohort": "Fall 2024",
+        "status": "Active",
+        "one_liner": "AI commercial insurance brokerage for startups. ",
+        "source": "YC"
+      },
+      {
+        "name": "SuretyNow",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "AI-enabled Surety Bond Broker",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "AI in insurance: USD 14.98B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 32.85% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "15 YC + 1 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4.73x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Kalepa (direct): USD 75M Series B (round size) at USD 470M valuation, Nov 2026, led by Updata Partners with IA Ventures and Inspired Capital; total USD 91M"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "3 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "14 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 93.5,
+    "min": 80,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": true,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 93.1,
+    "judgments_one_notch_worse": 86.9
+  },
+  "founder_fit": {
+    "score": 53.0,
+    "basis": "carried over from MI-092 (category prior 'DOC' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0327",
+    "CLM-0377",
+    "CLM-0378",
+    "CLM-0300",
+    "CLM-0381",
+    "CLM-0380",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0324",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0379",
+    "SRC-0380",
+    "SRC-0381",
+    "SRC-0382",
+    "SRC-0563",
+    "SRC-0564",
+    "SRC-0565",
+    "SRC-0566",
+    "SRC-0567",
+    "SRC-0568",
+    "SRC-0572",
+    "SRC-0573",
+    "SRC-0574",
+    "SRC-0575",
+    "SRC-0576",
+    "SRC-0577",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 1
+}

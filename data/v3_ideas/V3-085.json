@@ -1,0 +1,363 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-085",
+  "title": "MaintainAI",
+  "name": "Maintenance work-order and repair agent",
+  "upgrades": "MI-086",
+  "buyer": "Maintenance teams at plants and facilities",
+  "agent_does": "triages requests, pulls asset history and manuals, guides technicians and orders parts",
+  "human_gate": "supervisors approve work orders",
+  "revolution": "Unplanned downtime falls as every technician has an expert at hand.",
+  "biggest_risk": "CMMS vendors add AI",
+  "price_usd_month": 2000,
+  "themes": [
+    "manufacturing_industrial"
+  ],
+  "task_type": "knowledge_research",
+  "keywords": [
+    "maintenance",
+    "work order",
+    "asset",
+    "repair"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "CMMS vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "predmaint",
+    "name": "Predictive maintenance",
+    "median": 14.2,
+    "min": 13.65,
+    "max": 15.6,
+    "n": 3,
+    "spread_x": 1.1,
+    "cagr_median": 24.3,
+    "conservative": false,
+    "size_used": 14.2,
+    "cagr_used": 24.3,
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 14.2,
+        "cagr_pct": 27.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/predictive-maintenance-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 13.65,
+        "cagr_pct": 24.3,
+        "url": "https://www.fortunebusinessinsights.com/predictive-maintenance-market-102104",
+        "base_year": 2025
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 15.6,
+        "cagr_pct": 21.01,
+        "url": "https://www.imarcgroup.com/predictive-maintenance-market",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "fsm"
+  ],
+  "labor": [],
+  "occupations": [
+    "499071"
+  ],
+  "analogs": [
+    {
+      "key": "neara",
+      "company": "Neara",
+      "relevance": "adjacent",
+      "points": 84,
+      "funding": "USD 90M Series D valuing it at more than USD 1B (2026).",
+      "val_b": 1.0,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "AI-powered digital twin modelling of energy grids and network assets.",
+      "how": "Builds a 3D model of the network to plan, inspect and harden grid assets.",
+      "unique": "Ten-year-old Australian platform that reached unicorn status.",
+      "why_funded": "Utilities need to model and harden networks for load growth and climate risk.",
+      "urls": [
+        "https://www.startupdaily.net/topic/funding/energy-grid-digital-twin-platform-neara-turns-unicorn-with-90-million-series-d/"
+      ],
+      "claim_id": "CLM-0434",
+      "source_ids": [
+        "SRC-0748"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_22"
+  ],
+  "predictions_warning": [
+    "b1_18",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [],
+  "research_level": "none",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "maintenance",
+      "work order",
+      "asset",
+      "repair"
+    ],
+    "ai_share": 0.0,
+    "peers": [
+      {
+        "name": "Enerzyz",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "The AI autopilot for energy asset management and maintenance that cuts energy waste and unlocks $8T in stranded facility value",
+        "source": "Antler"
+      },
+      {
+        "name": "AssetFindr",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "End-to-end asset maintenance management ecosystem",
+        "source": "Antler"
+      },
+      {
+        "name": "Mecho Autotech",
+        "cohort": "Summer 2021",
+        "status": "Active",
+        "one_liner": "On-demand  auto maintenance & repairs",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "Predictive maintenance: USD 14.2B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 24.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "task knowledge_research: level none (0 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "1 YC + 2 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "Neara (adjacent): USD 90M Series D valuing it at more than USD 1B (2026)."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "2 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "research_level_C_D_or_none -6"
+    }
+  ],
+  "panel": {
+    "mean": 88.8,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 10,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.8,
+    "judgments_one_notch_worse": 82.0
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "carried over from MI-086 (category prior 'IND' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0256",
+    "CLM-0434",
+    "CLM-0456",
+    "CLM-0452",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506"
+  ],
+  "source_ids": [
+    "SRC-0238",
+    "SRC-0239",
+    "SRC-0240",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0748",
+    "SRC-0766",
+    "SRC-0770",
+    "SRC-0783"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 73
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-086",
+  "title": "WorkOrder Triage",
+  "name": "Maintenance request triage",
+  "rewrites": null,
+  "buyer": "Maintenance teams",
+  "agent_does": "classifies requests, finds the asset history and drafts the work order",
+  "human_gate": "a supervisor approves",
+  "wedge_vs_analog": "Predictive maintenance is a USD 13.7 to 15.6B market; no funded analog with a verified figure was found this session.",
+  "price_usd_month": 249,
+  "biggest_risk": "CMMS vendors add it",
+  "category_market": {
+    "key": "predmaint",
+    "name": "Predictive maintenance",
+    "median_size_usd_b": 14.2,
+    "min_usd_b": 13.65,
+    "max_usd_b": 15.6,
+    "median_cagr_pct": 24.3,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 14.2,
+        "cagr_pct": 27.9,
+        "url": "https://www.grandviewresearch.com/industry-analysis/predictive-maintenance-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 13.65,
+        "cagr_pct": 24.3,
+        "url": "https://www.fortunebusinessinsights.com/predictive-maintenance-market-102104"
+      },
+      {
+        "publisher": "IMARC Group",
+        "size_usd_b": 15.6,
+        "cagr_pct": 21.01,
+        "url": "https://www.imarcgroup.com/predictive-maintenance-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.71,
+  "analogs": [],
+  "market_score": {
+    "total": 38,
+    "size": 16,
+    "growth": 12,
+    "analog_proof": 0,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 33,
+      "share_doubled": 43
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 52,
+    "by_part": {
+      "size": 9,
+      "growth": 3,
+      "analog_proof": 20,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 2,
+    "recent": 2,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Enerzyz",
+        "cohort": "Antler 2025",
+        "status": "unknown",
+        "one_liner": "The AI autopilot for energy asset management and maintenance that cuts energy waste and unlocks $8T in stranded facility value",
+        "source": "Antler"
+      },
+      {
+        "name": "AssetFindr",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "End-to-end asset maintenance management ecosystem",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior 'IND' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 5,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 4,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "AssetFindr",
+      "cohort": "Antler 2024",
+      "one_liner": "End-to-end asset maintenance management ecosystem"
+    },
+    {
+      "name": "Enerzyz",
+      "cohort": "Antler 2025",
+      "one_liner": "The AI autopilot for energy asset management and maintenance that cuts energy waste and unlocks $8T in stranded facility value"
+    }
+  ],
+  "keywords": [
+    "maintenance",
+    "work order",
+    "asset",
+    "facility"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 33468,
+  "share_of_serviceable_for_100m_arr": 0.141,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0256"
+  ],
+  "source_ids": [
+    "SRC-0238",
+    "SRC-0239",
+    "SRC-0240"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "IND",
+  "market_rank": 86
+}

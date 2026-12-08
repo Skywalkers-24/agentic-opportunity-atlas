@@ -1,0 +1,397 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-027",
+  "title": "PayOps",
+  "name": "Payment operations exception agent",
+  "upgrades": null,
+  "buyer": "Payment operations teams at banks and fintechs",
+  "agent_does": "investigates failed, returned and unmatched payments, contacts counterparties and repairs or returns them",
+  "human_gate": "ops approves repairs",
+  "revolution": "Payment exceptions stop sitting in queues for days.",
+  "biggest_risk": "Bank sales cycles",
+  "price_usd_month": 6000,
+  "themes": [
+    "banking_payments"
+  ],
+  "task_type": "document_extraction",
+  "keywords": [
+    "payment",
+    "exceptions",
+    "reconciliation",
+    "operations"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "payment hubs",
+    "regulation": "payment scheme rules"
+  },
+  "market": {
+    "key": "ai_bfsi",
+    "name": "AI in banking or BFSI",
+    "median": 34.05,
+    "min": 31.29,
+    "max": 101.2,
+    "n": 4,
+    "spread_x": 3.2,
+    "cagr_median": 32.47,
+    "conservative": false,
+    "size_used": 34.05,
+    "cagr_used": 32.47,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 35.4,
+        "cagr_pct": 32.33,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/ai-in-banking-market-109322"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 31.29,
+        "cagr_pct": 32.6,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/artificial-intelligence-in-banking-market"
+      },
+      {
+        "publisher": "IMARC Group",
+        "base_year": 2025,
+        "size_usd_b": 32.7,
+        "cagr_pct": 27.64,
+        "forecast_period": "2026-2034",
+        "url": "https://www.imarcgroup.com/artificial-intelligence-in-bfsi-market"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "base_year": 2025,
+        "size_usd_b": 101.2,
+        "cagr_pct": 38.5,
+        "forecast_period": "to 2030",
+        "url": "https://www.thebusinessresearchcompany.com/report/ai-in-bfsi-global-market-report"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "434041"
+  ],
+  "analogs": [
+    {
+      "key": "brex_capital_one",
+      "company": "Brex",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "Acquired by Capital One for USD 5.15B in cash and stock; announced Jan 22, 2026, completed Apr 2026 (about USD 2.56B cash plus 10.7M COF shares); prior private valuation USD 12.3B per CNBC",
+      "val_b": 5.15,
+      "exit": true,
+      "as_of": "2026-04",
+      "does": "AI-native business finance platform combining corporate cards, expense management, bill pay and business banking.",
+      "how": "Pairs every money movement with spend controls; expenses file themselves and accounting is automated from the card swipe.",
+      "unique": "Global card-issuing infrastructure for local cards in 50+ countries; serves 1 in 3 US startups.",
+      "why_funded": "Brex framed the deal around growth using Capital One's scale, distribution and balance sheet; Forbes cites USD 700M gross revenue run-rate.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20260122016437/en/Brex",
+        "https://www.brex.com/journal/brex-and-capital-one-join-forces",
+        "https://finance.yahoo.com/markets/stocks/articles/capital-one-completes-brex-buyout-152400899.html",
+        "https://www.forbes.com/sites/jeffkauflin/2026/01/23/why-capital-ones-5-billion-acquisition-of-fintech-brex-could-be-another-masterstroke-for-billionaire-richard-fairbank/"
+      ],
+      "claim_id": "CLM-0390",
+      "source_ids": [
+        "SRC-0601",
+        "SRC-0602",
+        "SRC-0603",
+        "SRC-0604"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_40"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_29"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 4,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": 0.18,
+    "early_per_batch": 0.5,
+    "late_per_batch": 0.09,
+    "active_share": 0.8,
+    "yc_acquired": 1,
+    "keywords_used": [
+      "payment",
+      "exceptions",
+      "reconciliation",
+      "operations"
+    ],
+    "ai_share": 0.6,
+    "peers": [
+      {
+        "name": "End Close",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI powered reconciliation for high-volume payments companies",
+        "source": "YC"
+      },
+      {
+        "name": "Bretton AI",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-native operations for the banks",
+        "source": "YC"
+      },
+      {
+        "name": "BlueHill Payments",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Client management, communication, and projects in one platform.",
+        "source": "YC"
+      },
+      {
+        "name": "Peakflo",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Agentic workflows that automate your back‑office operations",
+        "source": "YC"
+      },
+      {
+        "name": "Proper",
+        "cohort": "Winter 2022",
+        "status": "Acquired",
+        "one_liner": "Reconciliation and financial operations platform",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "AI in banking or BFSI: USD 34.05B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "CAGR 32.47% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "1 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "task document_extraction: level B (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "5 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 62,
+      "abstained": false,
+      "evidence": "0.18x per batch"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "Brex (adjacent): Acquired by Capital One for USD 5.15B in cash and stock; announced Jan 22, 2026, completed Apr 2026 (about USD 2.56B cash plus 10.7M COF shares); prior private valuation USD 12.3B per CNBC"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "1 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "no deductions"
+    }
+  ],
+  "panel": {
+    "mean": 92.2,
+    "min": 62,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 12,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 92.0,
+    "judgments_one_notch_worse": 85.4
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior FIN with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0329",
+    "CLM-0390",
+    "CLM-0472",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0536"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0387",
+    "SRC-0388",
+    "SRC-0389",
+    "SRC-0390",
+    "SRC-0601",
+    "SRC-0602",
+    "SRC-0603",
+    "SRC-0604",
+    "SRC-0783",
+    "SRC-0785",
+    "SRC-0836"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 7
+}

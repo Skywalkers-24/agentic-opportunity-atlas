@@ -1,0 +1,324 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-130",
+  "title": "TaxAgency Desk",
+  "name": "Correspondence agent for tax and revenue agencies",
+  "upgrades": null,
+  "buyer": "State and national tax agencies",
+  "agent_does": "reads taxpayer letters and filings, drafts replies, resolves simple cases and routes complex ones",
+  "human_gate": "officers approve determinations",
+  "revolution": "Taxpayer letters get answered in days, not months.",
+  "biggest_risk": "Public procurement",
+  "price_usd_month": 15000,
+  "themes": [
+    "government_public"
+  ],
+  "task_type": "writing_documents",
+  "keywords": [
+    "tax agency",
+    "government",
+    "correspondence",
+    "revenue"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "medium",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "public",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "government case systems",
+    "regulation": "public-sector rules"
+  },
+  "market": {
+    "key": "ai_government",
+    "name": "AI in government or public sector",
+    "median": 22.4,
+    "min": 19.7,
+    "max": 26.37,
+    "n": 3,
+    "spread_x": 1.3,
+    "cagr_median": 17.8,
+    "conservative": false,
+    "size_used": 22.4,
+    "cagr_used": 17.8,
+    "estimates": [
+      {
+        "publisher": "Global Market Insights",
+        "base_year": 2025,
+        "size_usd_b": 19.7,
+        "cagr_pct": 19.4,
+        "forecast_period": "2026-2035",
+        "url": "https://www.gminsights.com/industry-analysis/ai-in-government-and-public-services-market"
+      },
+      {
+        "publisher": "Grand View Research",
+        "base_year": 2024,
+        "size_usd_b": 22.4,
+        "cagr_pct": 17.8,
+        "forecast_period": "2025-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-government-public-services-market-report"
+      },
+      {
+        "publisher": "Next Move Strategy Consulting",
+        "base_year": 2025,
+        "size_usd_b": 26.37,
+        "cagr_pct": 17.8,
+        "forecast_period": "2026-2035",
+        "url": "https://www.nextmsc.com/report/ai-public-sector-market-ic5120"
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "132081"
+  ],
+  "analogs": [],
+  "predictions_support": [
+    "b1_11",
+    "b1_30"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_06",
+    "c_30"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "tax agency",
+      "government",
+      "correspondence",
+      "revenue"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "AI in government or public sector: USD 22.4B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 17.8% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task writing_documents: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 50,
+      "abstained": false,
+      "evidence": "no funded analog found"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "gtm = public"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6; no_funded_analog -6"
+    }
+  ],
+  "panel": {
+    "mean": 85.1,
+    "min": 50,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 9,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 84.8,
+    "judgments_one_notch_worse": 77.5
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior IND with crowding penalty 0 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0335",
+    "CLM-0446",
+    "CLM-0464",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0513",
+    "CLM-0537"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0411",
+    "SRC-0412",
+    "SRC-0413",
+    "SRC-0760",
+    "SRC-0783",
+    "SRC-0813",
+    "SRC-0837"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 127
+}

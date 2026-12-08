@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-084",
+  "title": "SupplyWatch",
+  "name": "Supplier disruption monitoring",
+  "rewrites": null,
+  "buyer": "Supply chain teams",
+  "agent_does": "monitors news, filings and shipping data for supplier risk and proposes actions",
+  "human_gate": "a planner approves",
+  "wedge_vs_analog": "No funded analog with a verified figure was found this session.",
+  "price_usd_month": 399,
+  "biggest_risk": "Risk data vendors cover it",
+  "category_market": {
+    "key": "scm",
+    "name": "Supply chain management software",
+    "median_size_usd_b": 33.39,
+    "min_usd_b": 29.34,
+    "max_usd_b": 38.51,
+    "median_cagr_pct": 9.01,
+    "spread_x": 1.3,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 33.39,
+        "cagr_pct": 9.01,
+        "url": "https://www.mordorintelligence.com/market-analysis/supply-chain-management-software"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 38.51,
+        "cagr_pct": 8.7,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/supply-chain-management-market-190997554.html"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 29.34,
+        "cagr_pct": 10.4,
+        "url": "https://www.fortunebusinessinsights.com/supply-chain-management-market-102977"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 1.669,
+  "analogs": [],
+  "market_score": {
+    "total": 45,
+    "size": 21,
+    "growth": 5,
+    "analog_proof": 0,
+    "yc_demand": 8,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 40,
+      "share_doubled": 49
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 45,
+    "by_part": {
+      "size": 4,
+      "growth": 10,
+      "analog_proof": 20,
+      "yc_demand": 7,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 4,
+    "yc_early": 3,
+    "yc_late": 1,
+    "antler": 1,
+    "recent": 2,
+    "rate_multiple": 0.24,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 0.5,
+    "peers": [
+      {
+        "name": "Shielded",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "We help Fortune 500 companies hedge their supply chain risk",
+        "source": "YC"
+      },
+      {
+        "name": "Plutto",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Supply-chain risk management and compliance platform for Latin…",
+        "source": "YC"
+      },
+      {
+        "name": "Alpas",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Software for procurement departments to find suppliers 10x faster",
+        "source": "YC"
+      },
+      {
+        "name": "Lagrange",
+        "cohort": "Antler 2021",
+        "status": "unknown",
+        "one_liner": "AI-enabled platform to reduce supply chain uncertainties and disruptions, automatically scan your distribution network, and identifies areas for improvement",
+        "source": "Antler"
+      },
+      {
+        "name": "BeGo",
+        "cohort": "Winter 2020",
+        "status": "Active",
+        "one_liner": "BeGo Connects cargo shippers with truck suppliers in Mexico and US",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 50.5,
+    "basis": "category prior 'SC' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 4,
+      "unit_economics": 6,
+      "differentiation": 4,
+      "technical_feasibility": 5,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Shielded",
+      "cohort": "YC Summer 2026",
+      "one_liner": "We help Fortune 500 companies hedge their supply chain risk"
+    },
+    {
+      "name": "Lagrange",
+      "cohort": "Antler 2021",
+      "one_liner": "AI-enabled platform to reduce supply chain uncertainties and disruptions, automatically scan your distribution network, and identifies areas for improvement"
+    }
+  ],
+  "keywords": [
+    "supplier",
+    "risk",
+    "disruption",
+    "supply chain"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": true,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": false,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": true,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 0.06,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0248"
+  ],
+  "source_ids": [
+    "SRC-0214",
+    "SRC-0215",
+    "SRC-0216"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "SC",
+  "market_rank": 62
+}

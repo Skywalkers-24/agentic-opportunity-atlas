@@ -1,0 +1,371 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-103",
+  "title": "ProcessMiner",
+  "name": "Workflow capture to automation roadmap",
+  "upgrades": "MI-096",
+  "buyer": "Operations and transformation leaders",
+  "agent_does": "records how teams work, measures time per step, and ranks tasks by automation value with a business case",
+  "human_gate": "leaders approve pilots",
+  "revolution": "Companies automate the work that pays first, not the work that demos well.",
+  "biggest_risk": "Scribe moves down-market",
+  "price_usd_month": 2000,
+  "themes": [
+    "services_as_software"
+  ],
+  "task_type": "consulting_analysis",
+  "keywords": [
+    "process",
+    "workflow",
+    "automation",
+    "process mining"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "throughput",
+    "volume": "weekly",
+    "incumbent": "medium",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "enterprise",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Scribe and process-mining vendors",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "hyperautomation",
+    "name": "intelligent process automation or hyperautomation",
+    "median": 19.87,
+    "min": 15.62,
+    "max": 55.54,
+    "n": 5,
+    "spread_x": 3.6,
+    "cagr_median": 17.38,
+    "conservative": false,
+    "size_used": 19.87,
+    "cagr_used": 17.38,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 15.62,
+        "cagr_pct": 19.36,
+        "forecast_period": "2026-2031",
+        "url": "https://mordorintelligence.com/industry-reports/hyperautomation-market"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 55.54,
+        "cagr_pct": 17.38,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/hyper-automation-market-106642"
+      },
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 21.99,
+        "cagr_pct": 22.94,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/intelligent-process-automation-market-116152"
+      },
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 19.87,
+        "cagr_pct": 14.3,
+        "forecast_period": "2026-2035",
+        "url": "https://www.precedenceresearch.com/intelligent-process-automation-market"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "base_year": 2025,
+        "size_usd_b": 16.7,
+        "cagr_pct": 14.8,
+        "forecast_period": "2026-2034",
+        "url": "https://www.gminsights.com/industry-analysis/intelligent-process-automation-market"
+      }
+    ]
+  },
+  "other_markets": [
+    "rpa"
+  ],
+  "labor": [],
+  "occupations": [
+    "131111"
+  ],
+  "analogs": [
+    {
+      "key": "scribe",
+      "company": "Scribe",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 75M Series C at USD 1.3B, Nov 2025; USD 130M raised in total.",
+      "val_b": 1.3,
+      "exit": false,
+      "as_of": "2025-11",
+      "does": "Captures how work is done and writes step-by-step guides; Scribe Optimize maps workflows to find where AI will pay off.",
+      "how": "Browser capture of a process becomes an annotated SOP automatically.",
+      "unique": "6 million users, 94% of the Fortune 500 per company; crossed USD 100M ARR in Apr 2026 (Forbes).",
+      "why_funded": "Workflow data shows where automation returns money.",
+      "urls": [
+        "https://techcrunch.com/2025/11/10/scribe-hits-1-3b-valuation-as-it-moves-to-show-where-ai-will-actually-pay-off",
+        "https://www.forbes.com/sites/rashishrivastava/2026/05/10/this-ai-startups-software-watches-employees-as-they-work-to-reduce-inefficiencies/"
+      ],
+      "claim_id": "CLM-0304",
+      "source_ids": [
+        "SRC-0329",
+        "SRC-0330"
+      ]
+    }
+  ],
+  "predictions_support": [],
+  "predictions_warning": [
+    "b1_33",
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_07"
+  ],
+  "research_level": "D",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "process",
+      "process mining"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Linc.",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI-Native Process Mining and Enterprise Transformation Platform",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "intelligent process automation or hyperautomation: USD 19.87B used (median of 5); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 17.38% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 supporting analyst predictions; 5 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "task consulting_analysis: level D (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Scribe (direct): USD 75M Series C at USD 1.3B, Nov 2025; USD 130M raised in total."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent = medium"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "research_level_C_D_or_none -6"
+    }
+  ],
+  "panel": {
+    "mean": 85.9,
+    "min": 66,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 9,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 85.6,
+    "judgments_one_notch_worse": 77.8
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "carried over from MI-096 (category prior 'DOC' (agent judgment) with the crowding rule applied (52 look-alikes, penalty 2))"
+  },
+  "claim_ids": [
+    "CLM-0350",
+    "CLM-0304",
+    "CLM-0467",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0514"
+  ],
+  "source_ids": [
+    "SRC-0329",
+    "SRC-0330",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0468",
+    "SRC-0469",
+    "SRC-0470",
+    "SRC-0471",
+    "SRC-0472",
+    "SRC-0780",
+    "SRC-0783",
+    "SRC-0814"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 123
+}

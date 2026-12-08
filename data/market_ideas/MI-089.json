@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-089",
+  "title": "TakeoffAI",
+  "name": "Construction takeoff and estimating agent",
+  "rewrites": null,
+  "buyer": "Estimators at contractors",
+  "agent_does": "reads drawings, produces quantities and a draft estimate with assumptions",
+  "human_gate": "an estimator approves",
+  "wedge_vs_analog": "Trunk Tools shows construction teams adopt AI on documents; estimating is the revenue-side task.",
+  "price_usd_month": 299,
+  "biggest_risk": "Incumbent estimating tools add AI",
+  "category_market": {
+    "key": "constr_est",
+    "name": "Construction estimating software",
+    "median_size_usd_b": 2.145,
+    "min_usd_b": 1.56,
+    "max_usd_b": 2.73,
+    "median_cagr_pct": 10.98,
+    "spread_x": 1.8,
+    "n_estimates": 2,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 2.73,
+        "cagr_pct": 12.66,
+        "url": "https://mordorintelligence.com/industry-reports/construction-estimating-software-market"
+      },
+      {
+        "publisher": "The Business Research Company",
+        "size_usd_b": 1.56,
+        "cagr_pct": 9.3,
+        "url": "https://thebusinessresearchcompany.com/report/construction-estimating-software-global-market-report"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.107,
+  "analogs": [
+    {
+      "key": "trunk",
+      "company": "Trunk Tools",
+      "relevance": "adjacent",
+      "points": 4,
+      "funding": "USD 70M raised; reported valuation USD 325M.",
+      "val_b": 0.325,
+      "as_of": "2026",
+      "does": "AI agents for construction project data (documents, change orders, field questions).",
+      "how": "Reads project documents and answers or flags issues.",
+      "unique": "Founder was a carpenter; Suffolk deployed it to 1,500+ field users.",
+      "why_funded": "Construction rework and admin cost; caught a change order near USD 4M on a USD 100M project (company anecdote).",
+      "claim_id": "CLM-0305",
+      "source_ids": [
+        "SRC-0331",
+        "SRC-0332"
+      ],
+      "urls": [
+        "https://trunktools.com/blog/suffolk-inks-enterprise-agreement-trunk-tools-ai-partnership/",
+        "https://completeaitraining.com/news/construction-worker-turned-founder-builds-ai-startup-for-an/"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 29,
+    "size": 6,
+    "growth": 5,
+    "analog_proof": 4,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 25,
+      "share_doubled": 29
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 61,
+    "by_part": {
+      "size": 19,
+      "growth": 10,
+      "analog_proof": 16,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 0,
+    "yc_late": 1,
+    "antler": 0,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.09,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Draftaid",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Go from 3D models to CAD drawings using AI",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 45.0,
+    "basis": "category prior 'IND' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 5,
+      "budget_payment": 5,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 4,
+      "technical_feasibility": 4,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "Draftaid",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Go from 3D models to CAD drawings using AI"
+    }
+  ],
+  "keywords": [
+    "estimating",
+    "takeoff",
+    "construction",
+    "drawings"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.935,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0263",
+    "CLM-0305"
+  ],
+  "source_ids": [
+    "SRC-0259",
+    "SRC-0260",
+    "SRC-0331",
+    "SRC-0332"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "IND",
+  "market_rank": 97
+}

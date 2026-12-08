@@ -1,0 +1,10 @@
+{"agent": "main", "retrieved": "2026-11-21",
+ "note": "Only occupations whose US job count and median pay could both be sourced. bls.gov blocks automated fetches (HTTP 403) and the BLS API's robots.txt disallows scripts, so figures come from search snippets quoting BLS. Wage bill = jobs x median annual pay (median, not mean, so a lower bound). J02 abstains for ideas whose occupations are not listed here.",
+ "occupations": [
+  {"soc": "131031", "title": "Claims adjusters, examiners and investigators", "employment": 365300, "employment_year": 2024, "median_pay": 76790, "pay_year": 2024,
+   "urls": ["https://www.sonant.ai/blog/insurance-claims-adjuster-salary", "https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm"],
+   "note": "Both figures from a secondary page citing BLS May 2024."},
+  {"soc": "434051", "title": "Customer service representatives", "employment": 2900000, "employment_year": 2023, "median_pay": 45760, "pay_year": 2024,
+   "urls": ["https://www.bls.gov/news.release/archives/ocwage_04032024.htm", "https://stealthagents.com/research/customer-support-agent-scheduling"],
+   "note": "Job count from the BLS May 2023 news release (2.9 million); median pay from a secondary page citing BLS OEWS May 2024. Years differ."}
+ ]}

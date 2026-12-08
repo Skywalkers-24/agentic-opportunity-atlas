@@ -1,0 +1,439 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-098",
+  "title": "ExpertData",
+  "name": "Expert data and evaluation for vertical AI",
+  "upgrades": null,
+  "buyer": "AI labs and enterprises training domain agents",
+  "agent_does": "recruits verified experts, designs tasks and rubrics, and produces training and evaluation data for agents",
+  "human_gate": "experts' work is quality checked",
+  "revolution": "Every vertical agent needs expert judgement to learn from.",
+  "biggest_risk": "Mercor and Scale are far ahead",
+  "price_usd_month": 20000,
+  "themes": [
+    "ai_infrastructure"
+  ],
+  "task_type": "agents_general",
+  "keywords": [
+    "training data",
+    "evaluation",
+    "experts",
+    "data labeling"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "low_risk",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "medium"
+  },
+  "notes": {
+    "incumbent": "Mercor and Scale AI",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "data_labeling",
+    "name": "AI training data or data labeling",
+    "median": 4.355,
+    "min": 1.89,
+    "max": 20.93,
+    "n": 4,
+    "spread_x": 11.1,
+    "cagr_median": 21.66,
+    "conservative": false,
+    "size_used": 4.355,
+    "cagr_used": 21.66,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "base_year": 2025,
+        "size_usd_b": 3.59,
+        "cagr_pct": 22.9,
+        "forecast_period": "2026-2034",
+        "url": "https://www.fortunebusinessinsights.com/ai-training-dataset-market-109241"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 1.89,
+        "cagr_pct": 22.95,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/ai-data-labeling-market"
+      },
+      {
+        "publisher": "Meticulous Research",
+        "base_year": 2025,
+        "size_usd_b": 5.12,
+        "cagr_pct": 18.6,
+        "forecast_period": "2026-2036",
+        "url": "https://www.meticulousresearch.com/product/ai-data-labeling-and-annotation-market-7094"
+      },
+      {
+        "publisher": "TechSci Research",
+        "base_year": 2025,
+        "size_usd_b": 20.93,
+        "cagr_pct": 20.42,
+        "forecast_period": "2025-2031",
+        "url": "https://www.techsciresearch.com/report/data-labeling-solution-and-services-market/16953.html"
+      }
+    ]
+  },
+  "other_markets": [
+    "llm_observability"
+  ],
+  "labor": [],
+  "occupations": [],
+  "analogs": [
+    {
+      "key": "mercor",
+      "company": "Mercor",
+      "relevance": "direct",
+      "points": 100,
+      "funding": "USD 750M Series D at USD 20B valuation, 10 Nov 2026 (includes an employee tender of undisclosed size); USD 10B in Oct 2025.",
+      "val_b": 20.0,
+      "exit": false,
+      "as_of": "2026-11",
+      "does": "Pays domain experts to train and evaluate AI models and agents.",
+      "how": "Recruits professionals to produce training data, evaluations and simulated work settings where agents practise professional tasks.",
+      "unique": "Human expertise marketplace aimed at every job function; valuation doubled in about a year.",
+      "why_funded": "Labs and enterprises need expert data and evaluations to make agents reliable on real jobs.",
+      "urls": [
+        "https://thenextweb.com/news/mercor-750m-series-d-20bn-valuation",
+        "https://growthlist.co/mercor-hits-20b-valuation-750m-series-d-nvidia-salesforce-zoom/"
+      ],
+      "claim_id": "CLM-0429",
+      "source_ids": [
+        "SRC-0739",
+        "SRC-0740"
+      ]
+    },
+    {
+      "key": "scale_ai",
+      "company": "Scale AI",
+      "relevance": "direct",
+      "points": 100,
+      "funding": "Meta invested about USD 14.3B for a 49% stake (reported), Jun 2025; Scale said this valued it at over USD 29B. Google, OpenAI and others reportedly pulled back afterward; Pentagon awarded a USD 500M contract in May 2026. No newer round found.",
+      "val_b": 29.0,
+      "exit": false,
+      "as_of": "2025-06",
+      "does": "Provides labeled training data and AI data and evaluation services to AI labs, enterprises and government.",
+      "how": "Data-labeling operations for model training; also data analysis and decision support for the Pentagon.",
+      "unique": "Meta holds a 49% non-voting stake; founder Alexandr Wang left to lead Meta's superintelligence work.",
+      "why_funded": "Meta sought AI training data capacity and Wang's leadership; Scale said the deal expands its commercial ties with Meta.",
+      "urls": [
+        "https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving",
+        "https://finance.yahoo.com/news/metas-14-3-billion-ai-173839280.html",
+        "https://sacra.com/c/scale-ai/",
+        "https://www.forbes.com/sites/aliciapark/2026/05/06/pentagon-hands-meta-backed-scale-ai-500-million-contract-5-times-last-years-deal-report-says/"
+      ],
+      "claim_id": "CLM-0428",
+      "source_ids": [
+        "SRC-0735",
+        "SRC-0736",
+        "SRC-0737",
+        "SRC-0738"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_16",
+    "b2_01",
+    "b2_02",
+    "b2_19"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "b2_07",
+    "b2_08",
+    "b2_10",
+    "b2_14",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_05",
+    "c_22",
+    "c_24",
+    "c_25"
+  ],
+  "research_level": "B",
+  "yc_signal": {
+    "yc_total": 3,
+    "yc_early": 0,
+    "yc_late": 3,
+    "antler": 0,
+    "recent": 3,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.27,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "training data",
+      "evaluation",
+      "experts",
+      "data labeling"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Datoric",
+        "cohort": "Summer 2026",
+        "status": "Active",
+        "one_liner": "The training data R&D engine for physical AI",
+        "source": "YC"
+      },
+      {
+        "name": "Perit.AI",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Expert-collected voice, egocentric and RL training data for frontier…",
+        "source": "YC"
+      },
+      {
+        "name": "TensorTest",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI training data, evals, and RL environments",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "AI training data or data labeling: USD 4.355B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "CAGR 21.66% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 8 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "task agents_general: level B, counter-evidence (4 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "3 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "3 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "Mercor (direct): USD 750M Series D at USD 20B valuation, 10 Nov 2026 (includes an employee tender of undisclosed size); USD 10B in Oct 2025."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "volume = daily"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "3 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "trust = low_risk"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "moat = medium"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "incumbent_high -8; market_estimate_uncertain -4"
+    }
+  ],
+  "panel": {
+    "mean": 89.6,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 88.5,
+    "judgments_one_notch_worse": 82.8
+  },
+  "founder_fit": {
+    "score": 55.0,
+    "basis": "category prior DEV with crowding penalty 1 (agent judgment)"
+  },
+  "claim_ids": [
+    "CLM-0355",
+    "CLM-0429",
+    "CLM-0428",
+    "CLM-0451",
+    "CLM-0473",
+    "CLM-0474",
+    "CLM-0491",
+    "CLM-0470",
+    "CLM-0479",
+    "CLM-0480",
+    "CLM-0482",
+    "CLM-0486",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0512",
+    "CLM-0529",
+    "CLM-0531",
+    "CLM-0532"
+  ],
+  "source_ids": [
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0489",
+    "SRC-0490",
+    "SRC-0491",
+    "SRC-0492",
+    "SRC-0735",
+    "SRC-0736",
+    "SRC-0737",
+    "SRC-0738",
+    "SRC-0739",
+    "SRC-0740",
+    "SRC-0765",
+    "SRC-0783",
+    "SRC-0786",
+    "SRC-0787",
+    "SRC-0790",
+    "SRC-0791",
+    "SRC-0793",
+    "SRC-0797",
+    "SRC-0802",
+    "SRC-0812",
+    "SRC-0829",
+    "SRC-0831",
+    "SRC-0832"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 53
+}

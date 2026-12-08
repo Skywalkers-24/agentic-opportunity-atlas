@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "idea_id": "IDEA-052",
+  "name": "Vendor bank-detail change verification agent",
+  "proposition": "For AP teams at mid-market companies, when a vendor emails new bank details, an agent checks headers and domain age, compares history, runs a call-back workflow to a known number and holds payment until verified, using email, ERP, with AP approval, replacing manual call-backs or none.",
+  "cluster": "PRB-18",
+  "status": "shortlisted",
+  "decision": "test",
+  "buyer": "AP teams at mid-market companies",
+  "price_hypothesis": "$199/month (hypothesis)",
+  "recurring_founder_hours_week": 3,
+  "operating_cost_month_inr": 6000,
+  "biggest_risk": "Buyers may see it as a feature of their AP suite",
+  "dimension_scores": {
+    "pain_urgency": 8,
+    "budget_payment": 6,
+    "solo_feasibility": 6,
+    "distribution": 5,
+    "unit_economics": 7,
+    "differentiation": 3,
+    "technical_feasibility": 6,
+    "expansion": 5
+  },
+  "dimension_basis": "agent judgment vs rubric anchors, citing claim_ids",
+  "score": {
+    "score": 60.0,
+    "known_weight_coverage": 1.0,
+    "partial_range": [
+      60.0,
+      60.0
+    ],
+    "official": true
+  },
+  "gates": {
+    "paying_b2b_buyer": "pass",
+    "data_api_access": "pass",
+    "narrow_entry_point": "pass",
+    "reachable_channel": "pass",
+    "part_time_operable": "pass",
+    "acceptable_initial_cost": "pass",
+    "manageable_legal_security": "pass",
+    "workflow_advantage": "unknown"
+  },
+  "validation_status": "unvalidated (no interviews or payment tests)",
+  "watch_reason": null,
+  "claim_ids": [
+    "CLM-0224",
+    "CLM-0225",
+    "CLM-0226",
+    "CLM-0203",
+    "CLM-0228",
+    "CLM-0203",
+    "CLM-0122"
+  ],
+  "source_ids": [
+    "SRC-0018",
+    "SRC-0079",
+    "SRC-0110",
+    "SRC-0111",
+    "SRC-0149",
+    "SRC-0150",
+    "SRC-0151",
+    "SRC-0152",
+    "SRC-0153",
+    "SRC-0156"
+  ],
+  "dossier": {
+    "01_basics": {
+      "proposition": "For AP teams at mid-market companies, when a vendor emails new bank details, an agent checks headers and domain age, compares history, runs a call-back workflow to a known number and holds payment until verified, using email, ERP, with AP approval, replacing manual call-backs or none.",
+      "buyer": "AP teams at mid-market companies",
+      "daily_user": "operator in the buyer team",
+      "budget_owner": "budget owner of the buyer team",
+      "sector_cluster": "PRB-18",
+      "geography": "Global",
+      "buying_trigger": "a vendor emails new bank details"
+    },
+    "02_problem_evidence": [
+      "CLM-0224 [observed/medium] Vendor bank-change verification (test): Look-alike rules caught 120/120 synthetic attack domains with 0 false flags on 20 real; name match 8/8 same-company, 7/8 different rejected (one dangerous false accept); RDAP returned registration dates for 3/3",
+      "CLM-0225 [company_reported/medium] India bank account verification: Cashfree and Razorpay offer penny-drop and reverse penny-drop APIs that return the account-holder name",
+      "CLM-0226 [third_party_reported/low] India business email compromise: MHA advisory on boss scams; Pune CFO lost ₹56 lakh, a second ₹1.5 crore demand was stopped by a phone call-back",
+      "CLM-0203 [company_reported/medium] Vendor bank verification: Eftsure and Trustpair verify vendor accounts continuously; Eftsure guarantee up to US$1M",
+      "CLM-0228 [third_party_reported/medium] India active companies: about 2.2 million active companies (30 Oct 2026)",
+      "CLM-0203 [company_reported/medium] Vendor bank verification: Eftsure and Trustpair verify vendor accounts continuously; Eftsure guarantee up to US$1M",
+      "CLM-0122 [observed/medium] Vendor bank-detail change verification agent: 2 companies in the collected YC (Winter 2024 to Fall 2026, B2B) and Antler directories describe similar work: Churpy (Antler 2021); Soap Payments (Antler 2024)"
+    ],
+    "02b_frequency_cost": "Not measured. No primary frequency/cost study located; must come from buyer interviews.",
+    "03_why_now": "Trigger: a vendor emails new bank details. Dependencies that could invalidate: Buyers may see it as a feature of their AP suite",
+    "04_wedge": {
+      "initial_wedge": "One integration, one workflow: checks headers and domain age",
+      "first_sellable_outcome": "One integration, one workflow: checks headers and domain age",
+      "mvp_exclusions": "No autonomous writes without approval; one integration only in the MVP",
+      "prototype_scope": "~120 h part-time: single-tenant, one integration, manual onboarding.",
+      "production_readiness_adds": "tenant isolation, audit log, secrets management, backups, rate limits, monitoring, incident process",
+      "procurement_readiness_adds": "basic security page and DPA"
+    },
+    "05_competition": {
+      "compared": [
+        {
+          "name": "Trustpair",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Eftsure",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Paymentology",
+          "note": "named competitor or substitute (not verified this session)"
+        },
+        {
+          "name": "Churpy",
+          "note": "look-alike in Antler 2021: Churpy is on mission to connect developers with an aggregated API for both financial data and payment processing. We are expanding across the African continent after connecting to the leading banks APIs in Kenya."
+        },
+        {
+          "name": "Soap Payments",
+          "note": "look-alike in Antler 2024: Seamless payments, instant verification, zero fraud — for real-money gaming."
+        }
+      ],
+      "search_coverage": "One to two web searches per cluster on 2026-11-21; pricing mostly from snippets/competitor pages (labelled). 'No close competitor found' is never claimed.",
+      "differentiation_claim": "Differentiation score 3/10 (agent judgment)."
+    },
+    "06_architecture": {
+      "ai_role": "Agent plans and calls tools (email, ERP); the model drafts and classifies, code enforces limits; human approval: AP approval.",
+      "agent_boundaries": "Read-only by default; any write/replay/send action requires explicit human approval; idempotency keys; full audit log",
+      "permissions": "least-privilege credentials scoped per tenant; no credentials in browser",
+      "prompt_injection": "Treat customer content as data; no tool calls driven by content without approval",
+      "evaluation_plan": "Build 50 to 200 labelled cases from volunteer/customer exports; measure precision/recall or task success; targets are untested",
+      "fallback": "Deterministic rules or human queue when model confidence is low or API unavailable"
+    },
+    "07_effort_cost": {
+      "mvp_build_hours": 120,
+      "recurring_founder_hours_week": 3,
+      "operating_cost_month_inr": 6000,
+      "weeks_at_12h": 10.0,
+      "weeks_at_5h": 24.0,
+      "weeks_at_20h": 6.0
+    },
+    "08_economics": {
+      "price_hypothesis": "$199/month (hypothesis)",
+      "price_usd_month_planning": 199,
+      "fx_note": "USD figures for INR-priced ideas use an assumed planning rate of ₹85/US$ (assumption, not a sourced dated FX rate).",
+      "buyer_roi": "Unknown until measured; hypothesis is recoverable engineer/staff hours or avoided incidents, not total wages.",
+      "cost_per_outcome": "Model cost per outcome unmeasured; scenario: 20 to 40% of price at low volume (assumption)",
+      "gross_margin_scenarios": {
+        "optimistic": "85%",
+        "base": "70%",
+        "pessimistic": "50%",
+        "basis": "assumption"
+      }
+    },
+    "10_route_to_1000_usd_mrr": {
+      "customers_needed": 6,
+      "assumed_conversion_qualified_conversation_to_paid": "10% (assumption)",
+      "qualified_conversations_needed": 60,
+      "sales_capacity": "~4 to 6 conversations/week at 10 to 15 h/week (assumption)",
+      "time_range": "10 to 15 weeks of selling after MVP (assumption)",
+      "metric_note": "Monthly subscriptions."
+    },
+    "11_market_size": {
+      "observed_inputs": {
+        "india_active_companies": "about 2.2 million (k_india_companies)",
+        "building_blocks": "Cashfree/Razorpay penny-drop name match (k_india_bav)",
+        "incumbents": "Eftsure, Trustpair at mid-market/enterprise (k_rt_bankverify)"
+      },
+      "assumptions": {
+        "companies_with_formal_ap_and_100plus_vendors": "1 to 2% of active companies (assumption)",
+        "adoption": [
+          0.01,
+          0.03
+        ],
+        "price_inr_year": 120000
+      },
+      "calc": "2.2M × 1 to 2% ≈ 22,000 to 44,000 companies; × 1 to 3% ≈ 220 to 1,320 customers × ₹1.2 lakh ≈ ₹2.6 to 15.8 crore/yr (≈$0.3M to 1.9M)",
+      "reachable_year1": "5 to 15 Indian mid-market companies via CA firms and CFO communities (assumption)",
+      "excludes": "global mid-market (Eftsure and Trustpair compete there)",
+      "verdict": "India-only revenue is modest; the venture case needs payment-time verification sold through banks or AP platforms."
+    },
+    "12_five_year_upside": {
+      "for_1B_valuation": "At an assumed 10x ARR multiple, ~$100M ARR; at $199/month that is ~41876 paying customers, or much higher ACV via expansion.",
+      "assessment": "Venture-scale case weak unless the wedge expands into a platform; an attractive profitable small business is the more plausible outcome."
+    },
+    "13_strategic_buyers": "Speculative: Speculative: platform vendors in this workflow. Not a business model.",
+    "14_failure_modes": {
+      "biggest_risk": "Buyers may see it as a feature of their AP suite",
+      "falsification_experiment_2_4_weeks": "Find 10 target buyers in public communities, confirm 'a vendor emails new bank details' happens at least monthly for them, and get 2 to agree to a paid pilot at $199/month within 4 weeks."
+    },
+    "15_30_60_90": {
+      "day_30": "Run falsification test: Find 10 target buyers in public communities, confirm 'a vendor emails new bank details' happens at least monthly for them, and get 2 to agree to a paid pilot at $199/month within 4 weeks.",
+      "day_60": "Build MVP wedge for the 1 to 2 pilot accounts only",
+      "day_90": "Charge for pilot; measure task success and weekly usage",
+      "kill_criteria": "No paid pilot by day 90, or pilot users stop using it within 3 weeks",
+      "pivot_criteria": "Pain confirmed but buyer refuses to pay → try adjacent buyer or service-assisted model"
+    },
+    "16_evaluation_summary": {
+      "dimension_scores": {
+        "pain_urgency": 8,
+        "budget_payment": 6,
+        "solo_feasibility": 6,
+        "distribution": 5,
+        "unit_economics": 7,
+        "differentiation": 3,
+        "technical_feasibility": 6,
+        "expansion": 5
+      },
+      "weighted": {
+        "idea_id": "IDEA-052",
+        "name": "Vendor bank-detail change verification agent",
+        "score": 60.0,
+        "known_weight_coverage": 1.0,
+        "partial_range": [
+          60.0,
+          60.0
+        ],
+        "official": true,
+        "band": "B",
+        "gates_failed": [],
+        "gates_unknown": [
+          "workflow_advantage"
+        ],
+        "founder_ready": false,
+        "decision": "test",
+        "persona_mean": 5.7,
+        "persona_min": 4,
+        "persona_max": 8,
+        "persona_spread": 4,
+        "in_top30": true,
+        "origin": "agentic_100",
+        "lookalikes": 2,
+        "rank": 2
+      },
+      "gates": {
+        "paying_b2b_buyer": "pass",
+        "data_api_access": "pass",
+        "narrow_entry_point": "pass",
+        "reachable_channel": "pass",
+        "part_time_operable": "pass",
+        "acceptable_initial_cost": "pass",
+        "manageable_legal_security": "pass",
+        "workflow_advantage": "unknown"
+      },
+      "decision": "test"
+    }
+  },
+  "score_history": [
+    {
+      "phase": "G_red_team",
+      "dimension": "differentiation",
+      "old": 4,
+      "new": 3,
+      "claim_ref": "k_rt_bankverify",
+      "rationale": "Eftsure and Trustpair cover verification for mid-market and enterprise; gap only for smaller AP teams.",
+      "at": "2026-11-21T17:25:19Z"
+    }
+  ],
+  "origin": "agentic_100",
+  "in_top30": true,
+  "lookalikes": [
+    {
+      "name": "Churpy",
+      "cohort": "Antler 2021",
+      "status": "unknown",
+      "one_liner": "Churpy is on mission to connect developers with an aggregated API for both financial data and payment processing. We are expanding across the African continent after connecting to the leading banks APIs in Kenya."
+    },
+    {
+      "name": "Soap Payments",
+      "cohort": "Antler 2024",
+      "status": "unknown",
+      "one_liner": "Seamless payments, instant verification, zero fraud — for real-money gaming."
+    }
+  ],
+  "lookalike_count": 2,
+  "keywords": [
+    "fraud",
+    "vendor",
+    "payment",
+    "accounts payable",
+    "bank"
+  ],
+  "flags": {
+    "enterprise_sales": false,
+    "ai_heavy": true,
+    "single_api_dependency": false,
+    "incumbent_bundle_risk": true
+  }
+}

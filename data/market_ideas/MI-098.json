@@ -1,0 +1,302 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-098",
+  "title": "CallToCRM",
+  "name": "Call notes into CRM updates",
+  "rewrites": null,
+  "buyer": "Sales teams",
+  "agent_does": "turns calls into field updates and next steps",
+  "human_gate": "the rep approves",
+  "wedge_vs_analog": "Enterprise assistants like Glean show demand for work summarisation.",
+  "price_usd_month": 99,
+  "biggest_risk": "CRM vendors build it",
+  "category_market": {
+    "key": "agents",
+    "name": "AI agents",
+    "median_size_usd_b": 7.84,
+    "min_usd_b": 7.6,
+    "max_usd_b": 8.03,
+    "median_cagr_pct": 46.61,
+    "spread_x": 1.1,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 8.03,
+        "cagr_pct": 46.61,
+        "url": "https://www.fortunebusinessinsights.com/ai-agents-market-111574"
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 7.84,
+        "cagr_pct": 46.3,
+        "url": "https://marketsandmarkets.com/Market-Reports/ai-agents-market-15761548.html"
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 7.6,
+        "cagr_pct": 49.6,
+        "url": "https://www.grandviewresearch.com/industry-analysis/ai-agents-market-report"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.392,
+  "analogs": [
+    {
+      "key": "glean",
+      "company": "Glean",
+      "relevance": "adjacent",
+      "points": 10,
+      "funding": "Valuation USD 7.2B (reported 2026); USD 4.6B earlier.",
+      "val_b": 7.2,
+      "as_of": "2026",
+      "does": "Enterprise AI search and work assistant.",
+      "how": "Indexes a company's apps and answers questions with permissions respected.",
+      "unique": "Permission-aware search across SaaS tools.",
+      "why_funded": "Every large company has the same scattered-knowledge problem.",
+      "claim_id": "CLM-0280",
+      "source_ids": [
+        "SRC-0293",
+        "SRC-0294"
+      ],
+      "urls": [
+        "https://umatechnology.org/enterprise-ai-startup-glean-lands-a-7-2b-valuation/",
+        "https://pitchbook.com/news/articles/glean-doubles-valuation-4-6-billion"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 59,
+    "size": 11,
+    "growth": 15,
+    "analog_proof": 10,
+    "yc_demand": 15,
+    "ai_shift": 1,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 54,
+      "share_doubled": 64
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 31,
+    "by_part": {
+      "size": 14,
+      "growth": 0,
+      "analog_proof": 10,
+      "yc_demand": 0,
+      "ai_shift": 14,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 17,
+    "yc_early": 9,
+    "yc_late": 8,
+    "antler": 1,
+    "recent": 9,
+    "rate_multiple": 0.65,
+    "early_per_batch": 1.12,
+    "late_per_batch": 0.73,
+    "active_share": 0.82,
+    "ai_share": 0.71,
+    "peers": [
+      {
+        "name": "Caretta",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "Realtime AI for Sales Calls",
+        "source": "YC"
+      },
+      {
+        "name": "Fixture",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "An agentic CRM built for Startups",
+        "source": "YC"
+      },
+      {
+        "name": "Caseflood.ai",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "How elite law firms do intake",
+        "source": "YC"
+      },
+      {
+        "name": "Cedar",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "Execute the best sales playbook in industry",
+        "source": "YC"
+      },
+      {
+        "name": "Cohesive",
+        "cohort": "Spring 2025",
+        "status": "Active",
+        "one_liner": "The agentic CRM for blue-collar services",
+        "source": "YC"
+      },
+      {
+        "name": "Peppr AI",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "In-call AI teleprompter that helps reps close enterprise deals",
+        "source": "YC"
+      },
+      {
+        "name": "item",
+        "cohort": "Fall 2025",
+        "status": "Active",
+        "one_liner": "The AI-Native CRM that works for you",
+        "source": "YC"
+      },
+      {
+        "name": "Simple AI",
+        "cohort": "Summer 2024",
+        "status": "Active",
+        "one_liner": "AI voice that sells",
+        "source": "YC"
+      },
+      {
+        "name": "Fabius",
+        "cohort": "Winter 2023",
+        "status": "Inactive",
+        "one_liner": "AI to improve Sales Calls",
+        "source": "YC"
+      },
+      {
+        "name": "Twenty",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "Open Source CRM",
+        "source": "YC"
+      },
+      {
+        "name": "Paragon AI",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "Turns your sales calls into CRM data, automatically.",
+        "source": "YC"
+      },
+      {
+        "name": "Relate",
+        "cohort": "Summer 2022",
+        "status": "Active",
+        "one_liner": "All-in-One Sales and Marketing CRM for B2B teams",
+        "source": "YC"
+      },
+      {
+        "name": "Sonnet",
+        "cohort": "Summer 2022",
+        "status": "Inactive",
+        "one_liner": "Meeting notes and CRM, automated",
+        "source": "YC"
+      },
+      {
+        "name": "Trellus",
+        "cohort": "Winter 2022",
+        "status": "Active",
+        "one_liner": "Power and parallel dialing with AI coaching, inside your CRM",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 51.0,
+    "basis": "category prior 'DOC' (agent judgment) with the crowding rule applied (9 look-alikes, penalty 2)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 5,
+      "distribution": 5,
+      "unit_economics": 6,
+      "differentiation": 2,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 9,
+  "lookalikes": [
+    {
+      "name": "Simple AI",
+      "cohort": "YC Summer 2024",
+      "one_liner": "AI voice that sells"
+    },
+    {
+      "name": "Caseflood.ai",
+      "cohort": "YC Winter 2025",
+      "one_liner": "How elite law firms do intake"
+    },
+    {
+      "name": "Peppr AI",
+      "cohort": "YC Winter 2025",
+      "one_liner": "In-call AI teleprompter that helps reps close enterprise deals"
+    },
+    {
+      "name": "Cedar",
+      "cohort": "YC Winter 2025",
+      "one_liner": "Execute the best sales playbook in industry"
+    },
+    {
+      "name": "Cohesive",
+      "cohort": "YC Spring 2025",
+      "one_liner": "The agentic CRM for blue-collar services"
+    },
+    {
+      "name": "item",
+      "cohort": "YC Fall 2025",
+      "one_liner": "The AI-Native CRM that works for you"
+    },
+    {
+      "name": "Caretta",
+      "cohort": "YC Winter 2026",
+      "one_liner": "Realtime AI for Sales Calls"
+    },
+    {
+      "name": "Fixture",
+      "cohort": "YC Winter 2026",
+      "one_liner": "An agentic CRM built for Startups"
+    }
+  ],
+  "keywords": [
+    "crm",
+    "call",
+    "sales",
+    "notes"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.255,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0251",
+    "CLM-0280"
+  ],
+  "source_ids": [
+    "SRC-0223",
+    "SRC-0224",
+    "SRC-0225",
+    "SRC-0293",
+    "SRC-0294"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DOC",
+  "market_rank": 14
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-042",
+  "title": "PreAuth Pilot",
+  "name": "Prior-authorization agent for specialty clinics",
+  "rewrites": null,
+  "buyer": "Practice managers at specialty clinics",
+  "agent_does": "gathers chart notes, fills payer forms, submits and chases status",
+  "human_gate": "staff approve submission",
+  "wedge_vs_analog": "Commure (USD 7B) automates healthcare admin. PreAuth Pilot picks the single workflow with the clearest payer rules.",
+  "price_usd_month": 399,
+  "biggest_risk": "Health IT vendors and payers' own APIs",
+  "category_market": {
+    "key": "prior_auth",
+    "name": "Prior-authorization software",
+    "median_size_usd_b": 1.5,
+    "min_usd_b": 0.7219,
+    "max_usd_b": 2.76,
+    "median_cagr_pct": 19.38,
+    "spread_x": 3.8,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Verified Market Research",
+        "size_usd_b": 2.76,
+        "cagr_pct": 10.2,
+        "url": "https://www.verifiedmarketresearch.com/product/prior-authorization-software-market/"
+      },
+      {
+        "publisher": "Fortune Business Insights (AI-based)",
+        "size_usd_b": 0.7219,
+        "cagr_pct": 31.69,
+        "url": "https://www.fortunebusinessinsights.com/ai-based-prior-authorization-automation-market-118733"
+      },
+      {
+        "publisher": "Mordor Intelligence (AI-based)",
+        "size_usd_b": 1.5,
+        "cagr_pct": 19.38,
+        "url": "https://www.mordorintelligence.com/pt/industry-reports/ai-based-prior-authorization-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.075,
+  "analogs": [
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "direct",
+      "points": 17,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ],
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ]
+    }
+  ],
+  "market_score": {
+    "total": 42,
+    "size": 2,
+    "growth": 12,
+    "analog_proof": 17,
+    "yc_demand": 4,
+    "ai_shift": 0,
+    "whitespace": 7,
+    "sensitivity": {
+      "share_halved": 42,
+      "share_doubled": 46
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 48,
+    "by_part": {
+      "size": 23,
+      "growth": 3,
+      "analog_proof": 3,
+      "yc_demand": 11,
+      "ai_shift": 15,
+      "whitespace": 3
+    }
+  },
+  "yc_signal": {
+    "yc_total": 2,
+    "yc_early": 0,
+    "yc_late": 2,
+    "antler": 4,
+    "recent": 6,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.18,
+    "active_share": 1.0,
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Asteroid",
+        "cohort": "Winter 2025",
+        "status": "Active",
+        "one_liner": "The integration layer for healthcare: EHRs, payer portals & more ",
+        "source": "YC"
+      },
+      {
+        "name": "Dime",
+        "cohort": "Winter 2024",
+        "status": "Active",
+        "one_liner": "Dime automates administrative busywork at healthcare clinics",
+        "source": "YC"
+      },
+      {
+        "name": "Lyngo",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "AI receptionist for healthcare clinics",
+        "source": "Antler"
+      },
+      {
+        "name": "Grapefruit Health",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "At Grapefruit Health we are addressing the massive staffing shortage in healthcare by creating the first national workforce composed completely of clinical students (ie. social work, pharmacy, pre-med, nursing, etc.). We recruit, train, and manage these students to perform work on behalf of healthcare organizations remotely through our proprietary software. These 1M students create the opportunity for 1B unique patient touch points, and save healthcare workers over 35M hours each year.",
+        "source": "Antler"
+      },
+      {
+        "name": "Ovy Health",
+        "cohort": "Antler 2023",
+        "status": "unknown",
+        "one_liner": "A women’s health platform integrating fertility tracking, virtual care, and clinic coordination to make reproductive healthcare more accessible and personalized across Southeast Asia.",
+        "source": "Antler"
+      },
+      {
+        "name": "HealthPro",
+        "cohort": "Antler 2022",
+        "status": "unknown",
+        "one_liner": "On demand Automation platform of vetted healthcare workers for Hospitals & Clinics",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 50.0,
+    "basis": "category prior 'HC' (agent judgment) with the crowding rule applied (6 look-alikes, penalty 2)",
+    "dimension_scores": {
+      "pain_urgency": 7,
+      "budget_payment": 6,
+      "solo_feasibility": 4,
+      "distribution": 4,
+      "unit_economics": 5,
+      "differentiation": 2,
+      "technical_feasibility": 5,
+      "expansion": 6
+    }
+  },
+  "lookalike_count": 6,
+  "lookalikes": [
+    {
+      "name": "Dime",
+      "cohort": "YC Winter 2024",
+      "one_liner": "Dime automates administrative busywork at healthcare clinics"
+    },
+    {
+      "name": "Asteroid",
+      "cohort": "YC Winter 2025",
+      "one_liner": "The integration layer for healthcare: EHRs, payer portals & more "
+    },
+    {
+      "name": "Grapefruit Health",
+      "cohort": "Antler 2023",
+      "one_liner": "At Grapefruit Health we are addressing the massive staffing shortage in healthcare by creating the first national workforce composed completely of clinical students (ie. social work, pharmacy, pre-med, nursing, etc.). We recruit, train, and manage these students to perform work on behalf of healthcare organizations remotely through our proprietary software. These 1M students create the opportunity for 1B unique patient touch points, and save healthcare workers over 35M hours each year."
+    },
+    {
+      "name": "HealthPro",
+      "cohort": "Antler 2022",
+      "one_liner": "On demand Automation platform of vetted healthcare workers for Hospitals & Clinics"
+    },
+    {
+      "name": "Lyngo",
+      "cohort": "Antler 2024",
+      "one_liner": "AI receptionist for healthcare clinics"
+    },
+    {
+      "name": "Ovy Health",
+      "cohort": "Antler 2023",
+      "one_liner": "A women’s health platform integrating fertility tracking, virtual care, and clinic coordination to make reproductive healthcare more accessible and personalized across Southeast Asia."
+    }
+  ],
+  "keywords": [
+    "prior authorization",
+    "payer",
+    "clinic",
+    "healthcare"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": true,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 20886,
+  "share_of_serviceable_for_100m_arr": 1.333,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0252",
+    "CLM-0290"
+  ],
+  "source_ids": [
+    "SRC-0226",
+    "SRC-0227",
+    "SRC-0228",
+    "SRC-0309",
+    "SRC-0310"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "HC",
+  "market_rank": 73
+}

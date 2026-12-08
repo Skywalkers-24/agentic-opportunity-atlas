@@ -1,0 +1,423 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-003",
+  "title": "CodeGuard",
+  "name": "Pre-bill coding integrity agent",
+  "upgrades": "MI-044",
+  "buyer": "Coding and CDI teams at hospitals",
+  "agent_does": "reviews documentation before billing, flags missed or unsupported codes and sends clinician queries",
+  "human_gate": "a certified coder approves every change",
+  "revolution": "Coding review shifts from sampling 5% of charts to checking every chart before the bill drops.",
+  "biggest_risk": "Studies show LLMs are still weak at exact medical codes",
+  "price_usd_month": 5000,
+  "themes": [
+    "healthcare_admin"
+  ],
+  "task_type": "medical_coding_billing",
+  "keywords": [
+    "coding",
+    "cdi",
+    "documentation",
+    "icd",
+    "billing"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "enterprise",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "EHR vendors and established CDI vendors",
+    "regulation": "False Claims Act exposure; coder must approve"
+  },
+  "market": {
+    "key": "medical_coding",
+    "name": "medical coding (software and outsourced services)",
+    "median": 28.0,
+    "min": 24.41,
+    "max": 42.13,
+    "n": 4,
+    "spread_x": 1.7,
+    "cagr_median": 8.84,
+    "conservative": false,
+    "size_used": 28.0,
+    "cagr_used": 8.84,
+    "estimates": [
+      {
+        "publisher": "Precedence Research",
+        "base_year": 2025,
+        "size_usd_b": 24.41,
+        "cagr_pct": 8.49,
+        "forecast_period": "to 2034",
+        "url": "https://www.precedenceresearch.com/medical-coding-market"
+      },
+      {
+        "publisher": "Straits Research",
+        "base_year": 2025,
+        "size_usd_b": 42.13,
+        "cagr_pct": 9.2,
+        "forecast_period": "2026-2034",
+        "url": "https://straitsresearch.com/report/medical-coding-market"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "base_year": 2025,
+        "size_usd_b": 24.83,
+        "cagr_pct": 9.34,
+        "forecast_period": "2026-2031",
+        "url": "https://www.mordorintelligence.com/industry-reports/medical-coding-market"
+      },
+      {
+        "publisher": "Verified Market Research",
+        "base_year": 2025,
+        "size_usd_b": 31.17,
+        "cagr_pct": 8.1,
+        "forecast_period": "to 2033",
+        "url": "https://www.verifiedmarketresearch.com/product/medical-coding-market/"
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_rcm"
+  ],
+  "labor": [],
+  "occupations": [
+    "292072"
+  ],
+  "analogs": [
+    {
+      "key": "smarterdx",
+      "company": "SmarterDx",
+      "relevance": "direct",
+      "points": 80,
+      "funding": "New Mountain Capital took a control stake via an undisclosed strategic investment, announced Apr 2025; merged into Smarter Technologies May 2025; Axios Pro (Aug 2026) reports plan to fold it into Datavant. Aggregator multiples.vc lists USD 1.3B, unconfirmed",
+      "val_b": null,
+      "exit": true,
+      "as_of": "2025-04",
+      "does": "Clinical AI for hospital revenue integrity that reviews every patient record at discharge before billing.",
+      "how": "SmarterPrebill lets CDI and coding teams validate documented care before billing; SmarterDenials helps overturn payer denials.",
+      "unique": "Physician-founded; analyzes 100% of discharges; claims 5:1 ROI from day one across 40+ health systems.",
+      "why_funded": "Company said the investment funds platform growth and adjacent revenue cycle products; Axios Pro reports revenue rose from about USD 50M to 150M.",
+      "urls": [
+        "https://hitconsultant.net/2025/04/16/new-mountain-capital-invests-in-smarterdx-to-fuel-ai-driven-revenue-integrity/",
+        "https://www.axios.com/pro/merger-deals/2025/04/14/first-look-axios-pro-deals-ilya-sutskever-azadea-manulife",
+        "https://www.axios.com/pro/health-tech-deals/2026/08/05/smarter-datavant-new-mountain-recap-debt",
+        "https://www.newmountaincapital.com/new-mountain-capital-forms-smarter-technologies-through-combination-of-smarterdx-thoughtful-ai-and-access-healthcare/"
+      ],
+      "claim_id": "CLM-0368",
+      "source_ids": [
+        "SRC-0536",
+        "SRC-0537",
+        "SRC-0538",
+        "SRC-0539"
+      ]
+    },
+    {
+      "key": "iodine_waystar",
+      "company": "Iodine Software",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "Acquired by Waystar (Nasdaq: WAY) for USD 1.25B enterprise value from Advent-led shareholders; announced Jul 23, 2025, closed Oct 1, 2025",
+      "val_b": 1.25,
+      "exit": true,
+      "as_of": "2025-10",
+      "does": "AI clinical intelligence software for hospital clinical documentation integrity and the mid-revenue cycle.",
+      "how": "Proprietary AI models trained on data covering over a third of US inpatient discharges support accurate documentation and coding.",
+      "unique": "One of the industry's largest clinical datasets; highly recurring subscription business, per Waystar.",
+      "why_funded": "Waystar cited extending its AI into clinical intelligence, growing its addressable market over 15%, and margin accretion.",
+      "urls": [
+        "https://www.waystar.com/news/waystar-to-acquire-iodine-software-accelerating-the-ai-powered-transformation-of-healthcare-payments",
+        "https://www.waystar.com/news/waystar-closes-acquisition-of-iodine-software-extending-ai-leadership-in-healthcare-software/",
+        "https://www.beckershospitalreview.com/finance/waystar-closes-1-25b-acquisition-of-rcm-company-iodine-software/"
+      ],
+      "claim_id": "CLM-0372",
+      "source_ids": [
+        "SRC-0549",
+        "SRC-0550",
+        "SRC-0551"
+      ]
+    },
+    {
+      "key": "commure",
+      "company": "Commure",
+      "relevance": "adjacent",
+      "points": 88,
+      "funding": "USD 70M at USD 7B post-money, May 2026.",
+      "val_b": 7.0,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "AI platform for healthcare operations; agentic AI automates administrative tasks.",
+      "how": "Agents handle documentation, billing and front-office work for health systems.",
+      "unique": "Admin automation across the provider workflow, not only note-taking.",
+      "why_funded": "Administrative cost in healthcare is very large; led by General Catalyst with Sequoia.",
+      "urls": [
+        "https://www.commure.com/press-releases/commure-raises-70m-at-7b-valuation-to-transform-healthcare-operations-using-ai",
+        "https://economictimes.indiatimes.com/tech/funding/healthcare-ai-firm-commure-valued-at-7-billion-raises-70-million/articleshow/131204870.cms"
+      ],
+      "claim_id": "CLM-0290",
+      "source_ids": [
+        "SRC-0309",
+        "SRC-0310"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_36",
+    "s5_10"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_13"
+  ],
+  "research_level": "D",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "coding",
+      "cdi",
+      "documentation",
+      "icd",
+      "billing"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "medical coding (software and outsourced services): USD 28B used (median of 4); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "CAGR 8.84% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "2 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 66,
+      "abstained": false,
+      "evidence": "task medical_coding_billing: level D (1 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Iodine Software (direct): Acquired by Waystar (Nasdaq: WAY) for USD 1.25B enterprise value from Advent-led shareholders; announced Jul 23, 2025, closed Oct 1, 2025"
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "2 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 88,
+      "abstained": false,
+      "evidence": "gtm = enterprise"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "incumbent_high -8; regulation_liability_or_barrier -6; research_level_C_D_or_none -6"
+    }
+  ],
+  "panel": {
+    "mean": 86.3,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 11,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 86.3,
+    "judgments_one_notch_worse": 80.8
+  },
+  "founder_fit": {
+    "score": 52.0,
+    "basis": "carried over from MI-044 (category prior 'HC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0321",
+    "CLM-0368",
+    "CLM-0372",
+    "CLM-0290",
+    "CLM-0469",
+    "CLM-0507",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0520"
+  ],
+  "source_ids": [
+    "SRC-0309",
+    "SRC-0310",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0346",
+    "SRC-0355",
+    "SRC-0356",
+    "SRC-0357",
+    "SRC-0358",
+    "SRC-0536",
+    "SRC-0537",
+    "SRC-0538",
+    "SRC-0539",
+    "SRC-0549",
+    "SRC-0550",
+    "SRC-0551",
+    "SRC-0782",
+    "SRC-0783",
+    "SRC-0820"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 119
+}

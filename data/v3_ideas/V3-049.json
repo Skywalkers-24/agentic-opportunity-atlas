@@ -1,0 +1,469 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-049",
+  "title": "TierOne SOC",
+  "name": "Tier-1 SOC investigation agent",
+  "upgrades": "MI-055",
+  "buyer": "Security teams and MSSPs",
+  "agent_does": "investigates every alert across SIEM, EDR and identity tools, writes the reasoning, closes false positives and escalates the rest",
+  "human_gate": "analysts review closures",
+  "revolution": "Every alert gets a full investigation; analysts handle real incidents.",
+  "biggest_risk": "Crowded, platform vendors bundle",
+  "price_usd_month": 5000,
+  "themes": [
+    "security"
+  ],
+  "task_type": "security_operations",
+  "keywords": [
+    "soc",
+    "alert",
+    "triage",
+    "siem",
+    "security operations"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "suite",
+    "outcome": "throughput",
+    "volume": "daily_high",
+    "incumbent": "high",
+    "regulation": "neutral",
+    "trust": "sensitive_gated",
+    "unit": "medium",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "Microsoft and CrowdStrike security agents",
+    "regulation": "neutral"
+  },
+  "market": {
+    "key": "soar",
+    "name": "Security orchestration, automation and response",
+    "median": 2.3,
+    "min": 1.87,
+    "max": 4.04,
+    "n": 3,
+    "spread_x": 2.2,
+    "cagr_median": 15.15,
+    "conservative": false,
+    "size_used": 2.3,
+    "cagr_used": 15.15,
+    "estimates": [
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 1.87,
+        "cagr_pct": 18.82,
+        "url": "https://www.mordorintelligence.com/industry-reports/security-orchestration-automation-and-response-market",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Grand View Research",
+        "size_usd_b": 2.3,
+        "cagr_pct": 14.7,
+        "url": "https://www.grandviewresearch.com/industry-analysis/security-orchestration-automation-response-market-report",
+        "base_year": 2025
+      },
+      {
+        "publisher": "TechSci Research",
+        "size_usd_b": 4.04,
+        "cagr_pct": 15.15,
+        "url": "https://www.techsciresearch.com/report/security-orchestration-automation-and-response-market/24707.html",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [
+    "ai_security"
+  ],
+  "labor": [],
+  "occupations": [
+    "151212"
+  ],
+  "analogs": [
+    {
+      "key": "seven_ai",
+      "company": "7AI",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "USD 130M Series A at about USD 700M valuation (per company, via CRN), Dec 2025, led by Index Ventures with Blackstone Innovations Investments; total raised about USD 166M.",
+      "val_b": 0.7,
+      "exit": false,
+      "as_of": "2025-12",
+      "does": "AI agents that do repetitive security operations center work at scale.",
+      "how": "Over 40 autonomous agents handle alert triage, investigation, hunting and incident response, with humans on the loop.",
+      "unique": "Founded by Cybereason co-founders; raised what it calls the largest cybersecurity Series A.",
+      "why_funded": "Company cites an agentic security inflection point; attackers using AI push SOCs toward machine-speed defense.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20251204907769/en/",
+        "https://www.crn.com/news/security/2025/7ai-raises-130m-to-boost-agentic-powered-security-operations",
+        "https://securityweek.com/agentic-security-firm-7ai-raises-130-million",
+        "https://www.thesaasnews.com/news/7ai-raises-130m-series-a/"
+      ],
+      "claim_id": "CLM-0412",
+      "source_ids": [
+        "SRC-0674",
+        "SRC-0675",
+        "SRC-0676",
+        "SRC-0677"
+      ]
+    },
+    {
+      "key": "dropzone",
+      "company": "Dropzone AI",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 37M Series B, Jul 2025, led by Theory Ventures with Madrona, Decibel, Pioneer Square Labs and IQT; valuation not disclosed; about USD 57.4M total per Crustdata.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2025-07",
+      "does": "AI SOC analysts that autonomously investigate security alerts for security operations teams.",
+      "how": "LLM-based autonomous agents run alert investigations around the clock and integrate with existing security tools.",
+      "unique": "Reports 11x ARR growth in 2025, over 370% net revenue retention, 300+ enterprises in production.",
+      "why_funded": "Funds global expansion and new agents for threat hunting, vulnerability management and GRC as AI SOC adoption accelerates.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20250728037575/en/",
+        "https://www.dropzone.ai/newsroom/dropzone-ai-closes-2025-with-11x-arr-growth-fortune-cyber-60-recognition-and-37m-series-b",
+        "https://www.bankinfosecurity.com/dropzone-ai-gets-37m-to-build-out-cyber-ai-agent-ecosystem-a-29061"
+      ],
+      "claim_id": "CLM-0414",
+      "source_ids": [
+        "SRC-0680",
+        "SRC-0681",
+        "SRC-0682"
+      ]
+    },
+    {
+      "key": "prophet_security",
+      "company": "Prophet Security",
+      "relevance": "direct",
+      "points": 62,
+      "funding": "USD 30M Series A, Jul 2025, led by Accel with Bain Capital Ventures; then undisclosed strategic investments from Amex Ventures and Citi Ventures, Feb 2026. Valuation not disclosed.",
+      "val_b": null,
+      "exit": false,
+      "as_of": "2026-02",
+      "does": "Agentic AI SOC platform that investigates and responds to alerts, tunes detections and hunts threats.",
+      "how": "AI agents work alongside analysts, automating investigation, threat hunting, detection engineering and incident response workflows.",
+      "unique": "Claims 98.5% fewer false positives and 10x team productivity; Fortune 500 users.",
+      "why_funded": "Investors cite attackers gaining speed from generative AI and the need for faster SOC response times.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20250729681026/en/Prophet-Security-Raises-",
+        "https://ca.finance.yahoo.com/news/prophet-security-accelerates-agentic-ai-133000464.html"
+      ],
+      "claim_id": "CLM-0415",
+      "source_ids": [
+        "SRC-0683",
+        "SRC-0684"
+      ]
+    },
+    {
+      "key": "torq",
+      "company": "Torq",
+      "relevance": "direct",
+      "points": 92,
+      "funding": "USD 140M Series D at USD 1.2B, Jan 2026.",
+      "val_b": 1.2,
+      "exit": false,
+      "as_of": "2026-01",
+      "does": "Security operations automation using autonomous AI agents.",
+      "how": "Agents triage and respond to SOC alerts.",
+      "unique": "Hyper-automation for SOC workflows.",
+      "why_funded": "SOC analyst shortage and alert volume.",
+      "urls": [
+        "https://www.calcalistech.com/ctechnews/article/bkaxxwwhzx"
+      ],
+      "claim_id": "CLM-0285",
+      "source_ids": [
+        "SRC-0302"
+      ]
+    },
+    {
+      "key": "exaforce",
+      "company": "Exaforce",
+      "relevance": "direct",
+      "points": 84,
+      "funding": "USD 125M Series B at USD 725M valuation, May 2026, with HarbourVest, Peak XV, Mayfield, Khosla Ventures and Seligman Ventures; total raised USD 200M.",
+      "val_b": 0.725,
+      "exit": false,
+      "as_of": "2026-05",
+      "does": "Agentic security operations platform that detects and stops cyberattacks in real time.",
+      "how": "AI agents called Exabots plus deep data analysis automate SOC triage; natural language 'vibe hunting' for threat queries.",
+      "unique": "Claims up to 90% less manual SOC work; customers include Replit and Guardant Health.",
+      "why_funded": "Investors cite alert overload from false positives and rising AI-driven attacks that make AI SOC tools a must.",
+      "urls": [
+        "https://techcrunch.com/2026/05/12/exaforce-raises-125m-series-b-to-build-ai-for-catching-and-stopping-cyberattacks-as-they-happen",
+        "https://www.exaforce.com/press-release/exaforce-raises-125m-series-b-to-combat-ai-powered-attacks-with-real-time-security-reasoning"
+      ],
+      "claim_id": "CLM-0413",
+      "source_ids": [
+        "SRC-0678",
+        "SRC-0679"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_12",
+    "b1_13",
+    "b1_14",
+    "b1_15"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_18",
+    "c_20"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "soc",
+      "alert",
+      "triage",
+      "siem",
+      "security operations"
+    ],
+    "ai_share": null,
+    "peers": []
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "Security orchestration, automation and response: USD 2.3B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "CAGR 15.15% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "4 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task security_operations: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 60,
+      "abstained": false,
+      "evidence": "0 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "0 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Torq (direct): USD 140M Series D at USD 1.2B, Jan 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "expansion = suite"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "outcome = throughput"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "volume = daily_high"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "incumbent = high"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "regulation = neutral"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "unit = medium"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "incumbent_high -8"
+    }
+  ],
+  "panel": {
+    "mean": 88.6,
+    "min": 60,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": false
+  },
+  "robustness": {
+    "low_end_market": 87.9,
+    "judgments_one_notch_worse": 81.7
+  },
+  "founder_fit": {
+    "score": 53.5,
+    "basis": "carried over from MI-055 (category prior 'SEC' (agent judgment) with the crowding rule applied (0 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0266",
+    "CLM-0412",
+    "CLM-0414",
+    "CLM-0415",
+    "CLM-0285",
+    "CLM-0413",
+    "CLM-0447",
+    "CLM-0448",
+    "CLM-0449",
+    "CLM-0450",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0525",
+    "CLM-0527"
+  ],
+  "source_ids": [
+    "SRC-0266",
+    "SRC-0267",
+    "SRC-0268",
+    "SRC-0302",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0674",
+    "SRC-0675",
+    "SRC-0676",
+    "SRC-0677",
+    "SRC-0678",
+    "SRC-0679",
+    "SRC-0680",
+    "SRC-0681",
+    "SRC-0682",
+    "SRC-0683",
+    "SRC-0684",
+    "SRC-0761",
+    "SRC-0762",
+    "SRC-0763",
+    "SRC-0764",
+    "SRC-0783",
+    "SRC-0825",
+    "SRC-0827"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 82
+}

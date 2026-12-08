@@ -1,0 +1,366 @@
+{
+  "schema_version": "3.0",
+  "idea_id": "V3-046",
+  "title": "PatentPilot",
+  "name": "Patent drafting and prosecution agent",
+  "upgrades": "MI-053",
+  "buyer": "IP law firms and corporate IP teams",
+  "agent_does": "drafts applications from invention disclosures, answers office actions and checks prior art",
+  "human_gate": "the patent attorney signs",
+  "revolution": "Office-action responses become a fraction of today's cost.",
+  "biggest_risk": "Quality bar is high",
+  "price_usd_month": 2000,
+  "themes": [
+    "legal"
+  ],
+  "task_type": "legal_review_drafting",
+  "keywords": [
+    "patent",
+    "ip",
+    "prosecution",
+    "office action"
+  ],
+  "fields": {
+    "scope": "platform",
+    "expansion": "adjacent",
+    "outcome": "dollars",
+    "volume": "weekly",
+    "incumbent": "low",
+    "regulation": "liability",
+    "trust": "sensitive_gated",
+    "unit": "high",
+    "gtm": "midmarket",
+    "moat": "strong"
+  },
+  "notes": {
+    "incumbent": "IP software vendors",
+    "regulation": "attorney signs"
+  },
+  "market": {
+    "key": "legal_ai",
+    "name": "Legal AI software",
+    "median": 3.11,
+    "min": 2.48,
+    "max": 4.02,
+    "n": 3,
+    "spread_x": 1.6,
+    "cagr_median": 28.3,
+    "conservative": false,
+    "size_used": 3.11,
+    "cagr_used": 28.3,
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 4.02,
+        "cagr_pct": 29.4,
+        "url": "https://www.fortunebusinessinsights.com/legal-ai-software-market-111369",
+        "base_year": 2025
+      },
+      {
+        "publisher": "MarketsandMarkets",
+        "size_usd_b": 3.11,
+        "cagr_pct": 28.3,
+        "url": "https://www.marketsandmarkets.com/Market-Reports/legal-ai-software-market-88725278.html",
+        "base_year": 2025
+      },
+      {
+        "publisher": "Straits Research",
+        "size_usd_b": 2.48,
+        "cagr_pct": 10.91,
+        "url": "https://straitsresearch.com/report/ai-software-market-in-legal-industry",
+        "base_year": 2025
+      }
+    ]
+  },
+  "other_markets": [],
+  "labor": [],
+  "occupations": [
+    "231011"
+  ],
+  "analogs": [
+    {
+      "key": "harvey",
+      "company": "Harvey",
+      "relevance": "adjacent",
+      "points": 92,
+      "funding": "USD 550M at USD 15.6B, Sep 2026; USD 200M at USD 11B in Mar 2026.",
+      "val_b": 15.6,
+      "exit": false,
+      "as_of": "2026-09",
+      "does": "AI platform for law firms and legal departments.",
+      "how": "Assistants and agents for drafting, research and review, sold enterprise-wide to firms.",
+      "unique": "Vertical AI with domain workflows; four raises in 14 months.",
+      "why_funded": "Legal work is high-value, text-heavy and billed by the hour, so time saved converts to money.",
+      "urls": [
+        "https://allthingsai.org/ai-industry/companies/harvey",
+        "https://greyjournal.net/hustle/work-tech/vertical-ai-startups-rebuilding-industries-2026/"
+      ],
+      "claim_id": "CLM-0277",
+      "source_ids": [
+        "SRC-0290",
+        "SRC-0291"
+      ]
+    }
+  ],
+  "predictions_support": [
+    "b1_23",
+    "b1_24",
+    "b1_25",
+    "b1_26",
+    "b1_27"
+  ],
+  "predictions_warning": [
+    "b1_37",
+    "s5_05",
+    "s5_08",
+    "s5_09"
+  ],
+  "studies": [
+    "c_11",
+    "c_12"
+  ],
+  "research_level": "A",
+  "yc_signal": {
+    "yc_total": 1,
+    "yc_early": 1,
+    "yc_late": 0,
+    "antler": 0,
+    "recent": 0,
+    "rate_multiple": 0.0,
+    "early_per_batch": 0.12,
+    "late_per_batch": 0.0,
+    "active_share": 1.0,
+    "yc_acquired": 0,
+    "keywords_used": [
+      "patent",
+      "ip",
+      "prosecution",
+      "office action"
+    ],
+    "ai_share": 1.0,
+    "peers": [
+      {
+        "name": "Solve Intelligence",
+        "cohort": "Summer 2023",
+        "status": "Active",
+        "one_liner": "AI patent drafting, prosecution, litigation and more for legal teams.",
+        "source": "YC"
+      }
+    ]
+  },
+  "judges": [
+    {
+      "id": "J01",
+      "name": "Market sizer",
+      "asks": "Is the category large enough that USD 100M ARR is a small share of it?",
+      "score": 86,
+      "abstained": false,
+      "evidence": "Legal AI software: USD 3.11B used (median of 3); scope platform"
+    },
+    {
+      "id": "J02",
+      "name": "Labor-spend economist",
+      "asks": "How much paid human work does the agent take on or speed up?",
+      "score": null,
+      "abstained": true,
+      "evidence": "occupation job counts not sourced (BLS blocked automated access)"
+    },
+    {
+      "id": "J03",
+      "name": "Growth analyst",
+      "asks": "Is the category growing fast?",
+      "score": 96,
+      "abstained": false,
+      "evidence": "CAGR 28.3% used"
+    },
+    {
+      "id": "J04",
+      "name": "Industry analyst (Gartner, Forrester, IDC)",
+      "asks": "Do analyst predictions point at this workflow?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "5 supporting analyst predictions; 4 warnings apply"
+    },
+    {
+      "id": "J05",
+      "name": "AI research scientist",
+      "asks": "Do rigorous studies show AI performs this kind of task?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "task legal_review_drafting: level A (2 studies)"
+    },
+    {
+      "id": "J06",
+      "name": "Seed investor (YC 2020 to 2026)",
+      "asks": "Are founders and accelerators already betting on this workflow?",
+      "score": 76,
+      "abstained": false,
+      "evidence": "1 YC + 0 Antler matches"
+    },
+    {
+      "id": "J07",
+      "name": "Momentum analyst",
+      "asks": "Is company formation in this workflow accelerating?",
+      "score": 70,
+      "abstained": false,
+      "evidence": "1 YC matches, too few to measure a trend"
+    },
+    {
+      "id": "J08",
+      "name": "Growth-stage investor",
+      "asks": "Has a company doing this or something close been funded at scale?",
+      "score": 92,
+      "abstained": false,
+      "evidence": "Harvey (adjacent): USD 550M at USD 15.6B, Sep 2026; USD 200M at USD 11B in Mar 2026."
+    },
+    {
+      "id": "J09",
+      "name": "Corporate development (exits)",
+      "asks": "Are acquirers buying companies like this?",
+      "score": 72,
+      "abstained": false,
+      "evidence": "0 exits (acquired analogs and acquired YC matches)"
+    },
+    {
+      "id": "J10",
+      "name": "Scale strategist",
+      "asks": "Can it grow into a suite and travel to other countries?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "expansion = adjacent"
+    },
+    {
+      "id": "J11",
+      "name": "CFO buyer",
+      "asks": "Will finance see a number it can audit?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "outcome = dollars"
+    },
+    {
+      "id": "J12",
+      "name": "Domain operator",
+      "asks": "How often does the work happen?",
+      "score": 84,
+      "abstained": false,
+      "evidence": "volume = weekly"
+    },
+    {
+      "id": "J13",
+      "name": "Competition strategist",
+      "asks": "How crowded is the space with new entrants?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "0 matching companies since 2024"
+    },
+    {
+      "id": "J14",
+      "name": "Incumbent-risk analyst",
+      "asks": "Can a dominant platform simply add this?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "incumbent = low"
+    },
+    {
+      "id": "J15",
+      "name": "Regulatory expert",
+      "asks": "Does regulation push buyers to act, or slow the product?",
+      "score": 80,
+      "abstained": false,
+      "evidence": "regulation = liability"
+    },
+    {
+      "id": "J16",
+      "name": "Security and trust reviewer",
+      "asks": "Is the data and autonomy risk acceptable to a buyer's security team?",
+      "score": 90,
+      "abstained": false,
+      "evidence": "trust = sensitive_gated"
+    },
+    {
+      "id": "J17",
+      "name": "Unit-economics analyst",
+      "asks": "Does value per task beat model and serving cost?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "unit = high"
+    },
+    {
+      "id": "J18",
+      "name": "Go-to-market expert",
+      "asks": "Can the buyer be reached and closed?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "gtm = midmarket"
+    },
+    {
+      "id": "J19",
+      "name": "Data-moat analyst",
+      "asks": "Does each case make the product better in a way rivals cannot copy?",
+      "score": 100,
+      "abstained": false,
+      "evidence": "moat = strong"
+    },
+    {
+      "id": "J20",
+      "name": "Red-team skeptic",
+      "asks": "What kills this idea?",
+      "score": 94,
+      "abstained": false,
+      "evidence": "regulation_liability_or_barrier -6"
+    }
+  ],
+  "panel": {
+    "mean": 91.1,
+    "min": 70,
+    "n_scored": 19,
+    "n_abstained": 1,
+    "n_ge90": 13,
+    "every_judge_80_plus": false,
+    "qualifies": true
+  },
+  "robustness": {
+    "low_end_market": 89.6,
+    "judgments_one_notch_worse": 84.7
+  },
+  "founder_fit": {
+    "score": 54.5,
+    "basis": "carried over from MI-053 (category prior 'LEG' (agent judgment) with the crowding rule applied (1 look-alikes, penalty 0))"
+  },
+  "claim_ids": [
+    "CLM-0253",
+    "CLM-0277",
+    "CLM-0457",
+    "CLM-0458",
+    "CLM-0459",
+    "CLM-0460",
+    "CLM-0461",
+    "CLM-0470",
+    "CLM-0502",
+    "CLM-0505",
+    "CLM-0506",
+    "CLM-0518",
+    "CLM-0519"
+  ],
+  "source_ids": [
+    "SRC-0229",
+    "SRC-0230",
+    "SRC-0231",
+    "SRC-0290",
+    "SRC-0291",
+    "SRC-0341",
+    "SRC-0344",
+    "SRC-0345",
+    "SRC-0771",
+    "SRC-0772",
+    "SRC-0773",
+    "SRC-0774",
+    "SRC-0775",
+    "SRC-0783",
+    "SRC-0818",
+    "SRC-0819"
+  ],
+  "validation_status": "unvalidated",
+  "rubric_sha256": "5c87efc8d21b2114279dd81b4ab69c68eb4cc0752403f1ff5c25eb47f1412e0a",
+  "rank": 20
+}

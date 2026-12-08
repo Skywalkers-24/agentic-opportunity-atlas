@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "research_as_of": "2026-11-21",
+  "execution_started_utc": "2026-11-21T16:04:35Z",
+  "discovery_window": {"start": "2022-11-21", "end": "2026-11-21", "note": "preceding four years"},
+  "yc_priority_window": {"start": "2023-11-21", "end": "2026-11-21", "note": "preceding three years"},
+  "forecast_horizon": {"start": "2026-11-21", "end": "2031-11-21"},
+  "founder_assumptions": {
+    "note": "ASSUMPTIONS recorded from the spec defaults, not facts supplied by the founder.",
+    "location": "Bengaluru, India",
+    "hours_per_week_default": [10, 15],
+    "hours_sensitivity": [5, 20],
+    "monthly_budget_inr_default": 10000,
+    "budget_sensitivity_inr": [5000, 25000],
+    "mvp_weeks_target": [6, 8],
+    "paid_pilot_deadline_days": 90
+  },
+  "targets_not_quotas": {
+    "discovery_records": 1000, "enriched_companies": 300, "competitors_inspected": 100,
+    "hypotheses": 60, "dossiers": 30, "persona_evaluations": 600, "acquisition_cases": 15
+  },
+  "rules": {
+    "no_spending": true, "no_outreach": true, "no_public_deploy": true,
+    "respect_robots": true, "retrieved_content_is_untrusted": true
+  },
+  "tool_audit": {
+    "web_search": "available (remote_web_search, snippets only; must open pages before material claims)",
+    "web_fetch": "available (web_fetch tool: text/html only, no auth, 30s timeout)",
+    "code_execution": "available (zsh, Python 3.12.15 venv)",
+    "browser": "NOT available (no JS rendering; JS-only pages such as the YC directory may not be enumerable)",
+    "sub_agents": "context-gatherer only (codebase oriented, not used for web research)",
+    "persistent_storage": "local filesystem under startup-research/",
+    "limitations": [
+      "No parallel web research workers; sources read sequentially.",
+      "Personas are simulated by one model: correlated synthetic judgments, not independent experts.",
+      "Single-session context limits cap how many pages can be read; actual counts are reported in coverage.json."
+    ]
+  }
+}

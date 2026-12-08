@@ -1,0 +1,352 @@
+{
+  "yc": {
+    "source_id": "SRC-0018",
+    "dataset_total_companies": 6406,
+    "in_window_batches": [
+      "Winter 2024",
+      "Spring 2024",
+      "Summer 2024",
+      "Fall 2024",
+      "Winter 2025",
+      "Spring 2025",
+      "Summer 2025",
+      "Fall 2025",
+      "Winter 2026",
+      "Spring 2026",
+      "Summer 2026",
+      "Fall 2026"
+    ],
+    "in_window_total": 2064,
+    "in_window_b2b": 1258,
+    "in_window_non_b2b_excluded": 806,
+    "deduplicated_b2b_records": 1258,
+    "duplicates_merged": 0,
+    "b2b_ai_related_by_keyword": 1167,
+    "per_batch_all": {
+      "Winter 2024": 248,
+      "Spring 2024": 0,
+      "Summer 2024": 248,
+      "Fall 2024": 94,
+      "Winter 2025": 164,
+      "Spring 2025": 143,
+      "Summer 2025": 166,
+      "Fall 2025": 146,
+      "Winter 2026": 198,
+      "Spring 2026": 193,
+      "Summer 2026": 226,
+      "Fall 2026": 238
+    },
+    "per_batch_b2b": {
+      "Winter 2024": 155,
+      "Spring 2024": 0,
+      "Summer 2024": 161,
+      "Fall 2024": 55,
+      "Winter 2025": 103,
+      "Spring 2025": 98,
+      "Summer 2025": 113,
+      "Fall 2025": 90,
+      "Winter 2026": 126,
+      "Spring 2026": 117,
+      "Summer 2026": 118,
+      "Fall 2026": 122
+    },
+    "status_counts_b2b": {
+      "Active": 1183,
+      "Acquired": 28,
+      "Inactive": 47
+    },
+    "subindustry_counts_b2b": {
+      "B2B": 407,
+      "B2B -> Engineering, Product and Design": 261,
+      "B2B -> Infrastructure": 159,
+      "B2B -> Productivity": 61,
+      "B2B -> Operations": 55,
+      "B2B -> Supply Chain and Logistics": 46,
+      "B2B -> Security": 44,
+      "B2B -> Finance and Accounting": 43,
+      "B2B -> Sales": 39,
+      "B2B -> Marketing": 39,
+      "B2B -> Analytics": 35,
+      "B2B -> Legal": 35,
+      "B2B -> Recruiting and Talent": 13,
+      "B2B -> Retail": 11,
+      "B2B -> Human Resources": 9,
+      "B2B -> Office Management": 1
+    },
+    "note": "Denominator = publicly launched companies in yc-oss mirror; unlaunched companies unknown.",
+    "other_batches_present": [
+      "Winter 2017",
+      "Winter 2018",
+      "Winter 2019",
+      "Winter 2020",
+      "Winter 2021",
+      "Winter 2022",
+      "Winter 2023",
+      "Winter 2027"
+    ]
+  },
+  "yc_clusters_primary_inferred": {
+    "unclassified": 268,
+    "infra_devops": 234,
+    "dev_tools": 207,
+    "revops_sales": 69,
+    "security_ops": 64,
+    "finance_ops": 64,
+    "data_ops": 61,
+    "marketing": 47,
+    "legal_ops": 41,
+    "logistics_supply": 39,
+    "grc_compliance": 28,
+    "industrial_field": 27,
+    "hr_recruiting": 21,
+    "customer_support": 17,
+    "healthcare_admin": 13,
+    "voice_agents": 13,
+    "ai_reliability": 13,
+    "insurance_ops": 11,
+    "procurement_intake": 11,
+    "qa_testing": 9,
+    "documents_privacy": 1
+  },
+  "enrichment": {
+    "profile_classified": 300,
+    "selection": "round-robin across inferred clusters; AI-related first; includes Inactive/Acquired",
+    "cluster_counts_in_selection": {
+      "infra_devops": 18,
+      "data_ops": 18,
+      "dev_tools": 18,
+      "revops_sales": 18,
+      "security_ops": 18,
+      "legal_ops": 18,
+      "customer_support": 17,
+      "marketing": 18,
+      "logistics_supply": 18,
+      "qa_testing": 9,
+      "healthcare_admin": 13,
+      "hr_recruiting": 17,
+      "industrial_field": 17,
+      "finance_ops": 17,
+      "insurance_ops": 11,
+      "grc_compliance": 17,
+      "voice_agents": 13,
+      "ai_reliability": 13,
+      "procurement_intake": 11,
+      "documents_privacy": 1
+    },
+    "status_counts_in_selection": {
+      "Acquired": 20,
+      "Inactive": 30,
+      "Active": 250
+    },
+    "batch_counts_in_selection": {
+      "Fall 2024": 39,
+      "Winter 2024": 37,
+      "Spring 2025": 26,
+      "Summer 2024": 37,
+      "Spring 2026": 29,
+      "Fall 2026": 39,
+      "Summer 2025": 14,
+      "Fall 2025": 41,
+      "Winter 2025": 18,
+      "Winter 2026": 13,
+      "Summer 2026": 7
+    }
+  },
+  "targets_vs_actual": {
+    "discovery_records (dedup, YC in-window B2B)": {
+      "target": 1000,
+      "actual": 1258
+    },
+    "enriched_companies (profile-level, unverified funding)": {
+      "target": 300,
+      "actual": 300
+    },
+    "enriched_with_verified_funding": {
+      "target": "part of 300",
+      "actual": 0
+    },
+    "competitors/substitutes named across dossiers (most snippet-sourced; ideas 24-29 unsourced)": {
+      "target": 100,
+      "actual": 472
+    },
+    "competitor product/pricing pages opened in full": {
+      "target": "≥5 per top-10 idea",
+      "actual": 8,
+      "list": [
+        "Vyapar TaxOne (formerly Suvit)",
+        "Factor House (Kpow)",
+        "Factor House",
+        "Conduktor",
+        "Langfuse",
+        "pganalyze",
+        "Datadog",
+        "Accessible.org"
+      ]
+    },
+    "company/press pages opened in full (all purposes, incl. acquisitions)": {
+      "target": null,
+      "actual": 34
+    },
+    "hypotheses (30 original + 100 agentic scored, plus rejected)": {
+      "target": 60,
+      "actual": 164
+    },
+    "agentic ideas scored": {
+      "target": 100,
+      "actual": 100
+    },
+    "top 30 dossiers with persona ratings": {
+      "target": 30,
+      "actual": 30
+    },
+    "agentic ideas red-teamed with targeted searches": {
+      "target": "top tier",
+      "actual": 21
+    },
+    "persona_evaluations_initial": {
+      "target": 600,
+      "actual": 600
+    },
+    "persona_evaluations_revised": {
+      "target": "as needed",
+      "actual": 111
+    },
+    "acquisition_cases": {
+      "target": 15,
+      "actual": 18
+    },
+    "non_YC_discovery_records (Antler, provisional)": {
+      "target": "selected public universes",
+      "actual": 1085
+    },
+    "funding_events (sourced)": {
+      "target": null,
+      "actual": 8
+    },
+    "technical tests run (Presidio, field-name context, Squawk on real migrations, job-queue triage, vendor bank-change checks)": {
+      "target": "one per top option",
+      "actual": 5
+    },
+    "sources_total": {
+      "target": null,
+      "actual": 156
+    }
+  },
+  "sources_by_access": {
+    "opened": 42,
+    "blocked": 2,
+    "snippet_only": 112
+  },
+  "source_concentration_top_publishers": [
+    [
+      "Langfuse",
+      4
+    ],
+    [
+      "This project (agent-run test)",
+      4
+    ],
+    [
+      "TechCrunch",
+      3
+    ],
+    [
+      "Datadog",
+      3
+    ],
+    [
+      "dev.to",
+      3
+    ],
+    [
+      "pganalyze",
+      3
+    ],
+    [
+      "Coupa via PR Newswire",
+      2
+    ],
+    [
+      "ecorpit (blog)",
+      2
+    ]
+  ],
+  "blocked_or_failed_sources": [
+    {
+      "source_id": "SRC-0003",
+      "url": "https://www.getrilo.ai/announcement",
+      "status": "blocked",
+      "http": 402
+    },
+    {
+      "source_id": "SRC-0103",
+      "url": "https://blume.vc/startups/sector:smb-vertical-saas",
+      "status": "blocked",
+      "http": null
+    }
+  ],
+  "gaps": [
+    "Non-YC coverage: only Antler enumerated (1085 of '1,800+' claimed; HTML exposes 21 pages). Peak XV, Blume and 100X.VC portfolio URLs returned 404, and Blume's sector pages answer scripts with a Cloudflare challenge (respected, not bypassed). Indian investors, other accelerators, specialist funds and bootstrapped companies remain unenumerated.",
+    "Funding: 8 sourced funding events for competitors/acquisition cases only; the 300 enriched YC companies still have funding null with missing_reason.",
+    "Option C spike (Kpow Community Edition hands-on) NOT run: CE requires requesting a licence key (account registration), which is not authorised. Comparison relies on vendor docs/pricing pages.",
+    "YC 'B2B' classification uses YC's own industry label; B2B companies labelled Fintech/Healthcare/Industrials are undercounted (806 in-window non-B2B-labelled companies excluded).",
+    "Cluster classification of YC companies is keyword-based agent inference; 268 B2B records unclassified.",
+    "Most competitor/pricing evidence is search-snippet level (112 snippet_only vs 42 opened sources).",
+    "No buyer interviews, payment tests, or hands-on product tests were performed.",
+    "Market sizes: only the top-3 have bottom-up sizing, built on one sourced base each plus labelled assumptions; other 27 dossiers state required inputs only.",
+    "Rilo primary announcement blocked (HTTP 402); deal structure relies on TechCrunch.",
+    "Five acquisition cases remain 'unverified' (single secondary or snippet source).",
+    "Persona evaluations are rule-derived from one model's dimension scores: correlated, not independent."
+  ],
+  "denominator_note": "Percentages are not shown where the denominator (all companies worldwide) is unknown.",
+  "other_portfolios": {
+    "antler": {
+      "source_id": "SRC-0079",
+      "pages_fetched": 21,
+      "pagination_failures": [],
+      "records": 1085,
+      "claimed_portfolio_size": "1,800+ (site text)",
+      "b2b_inferred": 526,
+      "ai_related_by_keyword": 388,
+      "name_overlap_with_yc": 8,
+      "with_year": 1081,
+      "accelerator_in_window_2022plus": 932,
+      "india_located": 84,
+      "b2b_ai_india": 19,
+      "sector_counts": {
+        "Enterprise Software & SaaS": 383,
+        "ConsumerTech": 177,
+        "Fintech": 134,
+        "HealthTech & Biotech": 116,
+        "Energy & ClimateTech": 68,
+        "Real Estate & PropTech": 59,
+        "Industrials": 57,
+        "DeepTech": 42,
+        "Mobility": 33,
+        "Defence & Dual-Use": 14
+      },
+      "year_counts": {
+        "2018": 5,
+        "2019": 27,
+        "2020": 55,
+        "2021": 62,
+        "2022": 143,
+        "2023": 202,
+        "2024": 285,
+        "2025": 222,
+        "2026": 80
+      },
+      "note": "Name-only dedupe against YC. 'Year' is Antler's card year tag (cohort/investment year; meaning not documented), used as accelerator_in_window proxy (>=2022). Site claims 1,800+ but only the paginated set above is exposed in HTML; remainder unknown. B2B is inferred (sector tag or keywords)."
+    }
+  },
+  "yc_2020_2023": {
+    "records": 1178,
+    "b2b_in_2020_2023_raw": 1178,
+    "source_id": "SRC-0018"
+  },
+  "yc_full_2020_2026": {
+    "business_facing": 4202,
+    "new_records": 1766,
+    "source_id": "SRC-0018"
+  }
+}

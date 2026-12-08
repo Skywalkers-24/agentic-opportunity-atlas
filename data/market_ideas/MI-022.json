@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-022",
+  "title": "ContractWatch",
+  "name": "Event-schema change impact checks",
+  "rewrites": "IDEA-022",
+  "buyer": "Platform teams",
+  "agent_does": "scans consumers of a topic or API for the impact of a schema change and comments on the pull request",
+  "human_gate": "the owner approves",
+  "wedge_vs_analog": "No funded analog with a verified figure was found this session.",
+  "price_usd_month": 99,
+  "biggest_risk": "Schema registries add checks",
+  "category_market": {
+    "key": "dataobs",
+    "name": "Data observability",
+    "median_size_usd_b": 2.9,
+    "min_usd_b": 1.927,
+    "max_usd_b": 3.15,
+    "median_cagr_pct": 11.6,
+    "spread_x": 1.6,
+    "n_estimates": 3,
+    "confidence": "medium",
+    "estimates": [
+      {
+        "publisher": "SNS Insider",
+        "size_usd_b": 2.9,
+        "cagr_pct": 11.6,
+        "url": "https://www.snsinsider.com/reports/data-observability-market-6375"
+      },
+      {
+        "publisher": "Mordor Intelligence",
+        "size_usd_b": 3.15,
+        "cagr_pct": 11.42,
+        "url": "https://www.mordorintelligence.com/industry-reports/data-observability-market"
+      },
+      {
+        "publisher": "Spherical Insights",
+        "size_usd_b": 1.927,
+        "cagr_pct": 15.44,
+        "url": "https://www.sphericalinsights.com/reports/data-observability-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.145,
+  "analogs": [],
+  "market_score": {
+    "total": 21,
+    "size": 6,
+    "growth": 5,
+    "analog_proof": 0,
+    "yc_demand": 0,
+    "ai_shift": 0,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 17,
+      "share_doubled": 26
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 69,
+    "by_part": {
+      "size": 19,
+      "growth": 10,
+      "analog_proof": 20,
+      "yc_demand": 15,
+      "ai_shift": 15,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 0,
+    "yc_early": 0,
+    "yc_late": 0,
+    "antler": 1,
+    "recent": 1,
+    "rate_multiple": null,
+    "early_per_batch": 0.0,
+    "late_per_batch": 0.0,
+    "active_share": null,
+    "ai_share": null,
+    "peers": [
+      {
+        "name": "Konstruksi.AI",
+        "cohort": "Antler 2024",
+        "status": "unknown",
+        "one_liner": "B2B project management software for construction that help mid-sized contractor reduces accounts receivable days, lowers quality control costs, and streamlines operations using an AI trained on exclusive construction data.",
+        "source": "Antler"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 52.5,
+    "basis": "carried over from the earlier evaluation of IDEA-022; scope is now broader, so treat as an upper bound",
+    "dimension_scores": {
+      "pain_urgency": 4,
+      "budget_payment": 3,
+      "solo_feasibility": 8,
+      "distribution": 5,
+      "unit_economics": 9,
+      "differentiation": 3,
+      "technical_feasibility": 7,
+      "expansion": 3
+    }
+  },
+  "lookalike_count": 1,
+  "lookalikes": [
+    {
+      "name": "Konstruksi.AI",
+      "cohort": "Antler 2024",
+      "one_liner": "B2B project management software for construction that help mid-sized contractor reduces accounts receivable days, lowers quality control costs, and streamlines operations using an AI trained on exclusive construction data."
+    }
+  ],
+  "keywords": [
+    "kafka",
+    "schema",
+    "stream",
+    "contract"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 84176,
+  "share_of_serviceable_for_100m_arr": 0.69,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0259"
+  ],
+  "source_ids": [
+    "SRC-0247",
+    "SRC-0248",
+    "SRC-0249"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": null,
+  "market_rank": 100
+}

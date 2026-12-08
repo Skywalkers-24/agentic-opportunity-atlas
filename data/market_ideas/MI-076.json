@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.0",
+  "idea_id": "MI-076",
+  "title": "ClusterTrim",
+  "name": "Kubernetes cost cleanup with owner approval",
+  "rewrites": null,
+  "buyer": "Platform teams on EKS or GKE",
+  "agent_does": "finds idle volumes and oversized requests and opens value-file pull requests",
+  "human_gate": "owners approve",
+  "wedge_vs_analog": "Cloud FinOps is a USD 15B category; no funded analog with a verified figure was found this session.",
+  "price_usd_month": 299,
+  "biggest_risk": "Cast AI and cloud providers",
+  "category_market": {
+    "key": "finops",
+    "name": "Cloud FinOps",
+    "median_size_usd_b": 15.08,
+    "min_usd_b": 2.4,
+    "max_usd_b": 15.11,
+    "median_cagr_pct": 11.12,
+    "spread_x": 6.3,
+    "n_estimates": 3,
+    "confidence": "low",
+    "estimates": [
+      {
+        "publisher": "Fortune Business Insights",
+        "size_usd_b": 15.11,
+        "cagr_pct": 11.12,
+        "url": "https://www.fortunebusinessinsights.com/cloud-finops-market-112227"
+      },
+      {
+        "publisher": "Global Market Insights",
+        "size_usd_b": 15.08,
+        "cagr_pct": 11.0,
+        "url": "https://www.gminsights.com/industry-analysis/cloud-finops-market"
+      },
+      {
+        "publisher": "Emergen Research",
+        "size_usd_b": 2.4,
+        "cagr_pct": 17.5,
+        "url": "https://www.emergenresearch.com/industry-report/cloud-finops-market"
+      }
+    ]
+  },
+  "serviceable_pct_assumption": 5,
+  "serviceable_usd_b": 0.754,
+  "analogs": [],
+  "market_score": {
+    "total": 44,
+    "size": 16,
+    "growth": 5,
+    "analog_proof": 0,
+    "yc_demand": 12,
+    "ai_shift": 1,
+    "whitespace": 10,
+    "sensitivity": {
+      "share_halved": 39,
+      "share_doubled": 49
+    },
+    "single_estimate_haircut": false,
+    "threshold": 90
+  },
+  "qualifies": false,
+  "crowded": false,
+  "gap_to_threshold": {
+    "points_missing": 46,
+    "by_part": {
+      "size": 9,
+      "growth": 10,
+      "analog_proof": 20,
+      "yc_demand": 3,
+      "ai_shift": 14,
+      "whitespace": 0
+    }
+  },
+  "yc_signal": {
+    "yc_total": 5,
+    "yc_early": 3,
+    "yc_late": 2,
+    "antler": 0,
+    "recent": 2,
+    "rate_multiple": 0.48,
+    "early_per_batch": 0.38,
+    "late_per_batch": 0.18,
+    "active_share": 0.6,
+    "ai_share": 0.6,
+    "peers": [
+      {
+        "name": "Carrot Labs",
+        "cohort": "Winter 2026",
+        "status": "Active",
+        "one_liner": "AI Cost Management: Track and attribute AI spend across every provider",
+        "source": "YC"
+      },
+      {
+        "name": "Reason Machines",
+        "cohort": "Fall 2026",
+        "status": "Active",
+        "one_liner": "Reason is world's most effective agent on cost per task",
+        "source": "YC"
+      },
+      {
+        "name": "Dashdive",
+        "cohort": "Winter 2023",
+        "status": "Acquired",
+        "one_liner": "Break down AI and cloud costs by feature and customer",
+        "source": "YC"
+      },
+      {
+        "name": "Cloudthread",
+        "cohort": "Summer 2021",
+        "status": "Acquired",
+        "one_liner": "Eliminate Cloud Waste. Attribute and Track Savings. Engage Engineers.",
+        "source": "YC"
+      },
+      {
+        "name": "Infracost",
+        "cohort": "Winter 2021",
+        "status": "Active",
+        "one_liner": "Shift FinOps Left: Proactively Find & Fix Cloud Cost Issues",
+        "source": "YC"
+      }
+    ]
+  },
+  "founder_fit": {
+    "score": 56.0,
+    "basis": "category prior 'DEV' (agent judgment) with the crowding rule applied (2 look-alikes, penalty 0)",
+    "dimension_scores": {
+      "pain_urgency": 6,
+      "budget_payment": 5,
+      "solo_feasibility": 6,
+      "distribution": 6,
+      "unit_economics": 7,
+      "differentiation": 3,
+      "technical_feasibility": 6,
+      "expansion": 5
+    }
+  },
+  "lookalike_count": 2,
+  "lookalikes": [
+    {
+      "name": "Carrot Labs",
+      "cohort": "YC Winter 2026",
+      "one_liner": "AI Cost Management: Track and attribute AI spend across every provider"
+    },
+    {
+      "name": "Reason Machines",
+      "cohort": "YC Fall 2026",
+      "one_liner": "Reason is world's most effective agent on cost per task"
+    }
+  ],
+  "keywords": [
+    "kubernetes",
+    "cost",
+    "finops",
+    "cloud"
+  ],
+  "billion_test": {
+    "serviceable_market_at_least_1b": false,
+    "analog_valued_at_least_1b": false,
+    "category_growth_at_least_10pct": true,
+    "needs_at_most_10pct_of_serviceable_for_100m_arr": false,
+    "passes_all": false
+  },
+  "customers_for_100m_arr": 27871,
+  "share_of_serviceable_for_100m_arr": 0.133,
+  "assumptions": [
+    "Serviceable share 5% of the category is an assumption, not a measurement.",
+    "100M ARR is used as a stand-in for a USD 1B company at about 10x revenue (assumption).",
+    "YC matches are keyword inference on company self-descriptions, not a human review.",
+    "No buyer interview or payment test has been run for this idea."
+  ],
+  "claim_ids": [
+    "CLM-0250"
+  ],
+  "source_ids": [
+    "SRC-0220",
+    "SRC-0221",
+    "SRC-0222"
+  ],
+  "validation_status": "unvalidated",
+  "category_prior": "DEV",
+  "market_rank": 63
+}
